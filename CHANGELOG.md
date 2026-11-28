@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 399 entries, up to version 1.103.339. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 400 entries, up to version 1.103.340. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [22–30 November 2026](changelog/2026-11-22.md) | 195 |
+| [22–30 November 2026](changelog/2026-11-22.md) | 196 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
 | [1–7 November 2026](changelog/2026-11-01.md) | 34 |
@@ -18,6 +18,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 399 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–30 November 2026
+
+### v1.103.340 · The offline screen works on Android, and full Sydney stop boards
+<sub>29 November 2026</sub>
+
+- Android: with no signal, the app now opens the No connection screen with your saved stops' last times and the full offline timetable. Before, Android covered it with a plain "Let's get you connected" screen, so neither ever showed. Needs the latest app.
+- Offline timetable: two stops with the same name, one on each side of the road, now say where their services go ("to Port Melbourne", "to Victoria Gardens").
+- Beta map: Sydney and NSW bus, light rail and ferry stops show their full board from Transport for NSW, timetabled trips included. Before, a bus only showed while it had a live prediction.
+- The disruption alerts prompt no longer opens on top of What's new; it waits until you've closed it. On phones, the map buttons on the other cities' map stay clear of the details card.
 
 ### v1.103.339 · The other cities' map, done properly
 <sub>29 November 2026</sub>
