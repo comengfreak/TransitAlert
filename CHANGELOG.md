@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 420 entries, up to version 1.103.360. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 421 entries, up to version 1.103.361. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [22–30 November 2026](changelog/2026-11-22.md) | 216 |
+| [22–30 November 2026](changelog/2026-11-22.md) | 217 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
 | [1–7 November 2026](changelog/2026-11-01.md) | 34 |
@@ -18,6 +18,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 420 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–30 November 2026
+
+### v1.103.361 · Quiet hours you choose
+<sub>29 November 2026</sub>
+
+- Notifications: "Quiet nights" is now "Quiet hours", and you pick the hours. If you work nights and sleep through the day, set it to, say, 8 am to 4 pm. In those hours only major disruptions and a trip you're tracking come through.
+- It stays 10 pm to 6 am unless you change it, and a window can run past midnight. Find it in Settings under Smart notifications · extras.
 
 ### v1.103.360 · Your own train says City Loop
 <sub>29 November 2026</sub>
