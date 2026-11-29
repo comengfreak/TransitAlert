@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 422 entries, up to version 1.103.362. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 423 entries, up to version 1.103.363. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [22–30 November 2026](changelog/2026-11-22.md) | 218 |
+| [22–30 November 2026](changelog/2026-11-22.md) | 219 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
 | [1–7 November 2026](changelog/2026-11-01.md) | 34 |
@@ -18,6 +18,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 422 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–30 November 2026
+
+### v1.103.363 · Ghost bus flags on the first look
+<sub>29 November 2026</sub>
+
+- "Bus on the road" and "No bus seen on this trip yet" often didn't show the first time you opened a bus stop after a quiet spell. They now show straight away.
 
 ### v1.103.362 · Spot a ghost bus before you wait for it
 <sub>29 November 2026</sub>
