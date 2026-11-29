@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 421 entries, up to version 1.103.361. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 422 entries, up to version 1.103.362. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [22–30 November 2026](changelog/2026-11-22.md) | 217 |
+| [22–30 November 2026](changelog/2026-11-22.md) | 218 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
 | [1–7 November 2026](changelog/2026-11-01.md) | 34 |
@@ -18,6 +18,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 421 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–30 November 2026
+
+### v1.103.362 · Spot a ghost bus before you wait for it
+<sub>29 November 2026</sub>
+
+- Bus stop boards now say whether a real bus is out there. "Bus on the road" means a bus is sending its GPS position for that trip right now.
+- "No bus seen on this trip yet · may not come" means the trip should already have left its first stop, it's due here soon, and no bus is reporting it. It might still turn up, because some buses' trackers drop out, but it could be one of the "ghost buses" riders keep getting stranded by.
+- If the bus feed itself is having trouble, nothing is flagged rather than guessing.
 
 ### v1.103.361 · Quiet hours you choose
 <sub>29 November 2026</sub>

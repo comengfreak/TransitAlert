@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.362** | 29 Nov 2026 | Spot a ghost bus before you wait for it |
 | **1.103.361** | 29 Nov 2026 | Quiet hours you choose |
 | **1.103.360** | 29 Nov 2026 | Your own train says City Loop |
 | **1.103.359** | 29 Nov 2026 | HCMT line diagram screen |
@@ -63,7 +64,6 @@
 | **1.103.339** | 29 Nov 2026 | The other cities' map, done properly |
 | **1.103.338** | 29 Nov 2026 | Departure times at every stop interstate |
 | **1.103.337** | 29 Nov 2026 | The full timetable with no signal |
-| **1.103.336** | 28 Nov 2026 | Trip journal: no more spreadsheet import |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
