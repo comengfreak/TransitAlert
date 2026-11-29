@@ -53,17 +53,17 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.360** | 29 Nov 2026 | Your own train says City Loop |
+| **1.103.359** | 29 Nov 2026 | HCMT line diagram screen |
+| **1.103.358** | 29 Nov 2026 | HCMT destination sign on Fleet PIDS |
+| **1.103.356** | 29 Nov 2026 | HCMT destination sign looks like the real one |
+| **1.103.355** | 29 Nov 2026 | Beta really is open to everyone now |
 | **1.103.340** | 29 Nov 2026 | The offline screen works on Android, and full Sydney stop boards |
 | **1.103.339** | 29 Nov 2026 | The other cities' map, done properly |
 | **1.103.338** | 29 Nov 2026 | Departure times at every stop interstate |
 | **1.103.337** | 29 Nov 2026 | The full timetable with no signal |
 | **1.103.336** | 28 Nov 2026 | Trip journal: no more spreadsheet import |
 | **1.103.335** | 28 Nov 2026 | V/Line stations on Departure boards |
-| **1.103.334** | 28 Nov 2026 | The green tram stop screen |
-| **1.103.333** | 28 Nov 2026 | More looks for stop screens |
-| **1.103.332** | 28 Nov 2026 | Stop screens for every tram and bus stop |
-| **1.103.330** | 28 Nov 2026 | iPhone: your train's onboard screen on the lock screen, more widgets, Siri |
-| **1.103.329** | 28 Nov 2026 | iPhone app readied for the App Store; privacy policy updated |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
