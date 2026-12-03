@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 468 entries, up to version 1.103.409. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 469 entries, up to version 1.103.410. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 44 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 45 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 468 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.410 · No false "disruption updates unavailable" warning on new trips
+<sub>4 December 2026</sub>
+
+- Planning a trip showed "Disruption updates are unavailable or out of date" for the first few seconds, while the service changes were still loading. The warning now only shows when they really couldn't be loaded or are more than four minutes old.
 
 ### v1.103.409 · No pop-ups over station displays
 <sub>4 December 2026</sub>

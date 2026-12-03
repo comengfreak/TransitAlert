@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.410** | 4 Dec 2026 | No false "disruption updates unavailable" warning on new trips |
 | **1.103.409** | 4 Dec 2026 | No pop-ups over station displays |
 | **1.103.408** | 4 Dec 2026 | Live map no longer crashes on iPhone while you drag a panel |
 | **1.103.407** | 4 Dec 2026 | Every line on its own track between Flinders Street and Richmond |
@@ -63,7 +64,6 @@
 | **1.103.402** | 3 Dec 2026 | Burnley lines back on their own tracks at Richmond |
 | **1.103.401** | 3 Dec 2026 | Weather warnings are clearer and easier to use |
 | **1.103.400** | 3 Dec 2026 | Trams get their own section on Disruptions, and the boards say what's really happening |
-| **1.103.399** | 3 Dec 2026 | Train lines on the real tracks, and shared track in both colours |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
