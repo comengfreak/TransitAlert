@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.402** | 3 Dec 2026 | Burnley lines back on their own tracks at Richmond |
 | **1.103.401** | 3 Dec 2026 | Weather warnings are clearer and easier to use |
 | **1.103.400** | 3 Dec 2026 | Trams get their own section on Disruptions, and the boards say what's really happening |
 | **1.103.399** | 3 Dec 2026 | Train lines on the real tracks, and shared track in both colours |
@@ -63,7 +64,6 @@
 | **1.103.394** | 3 Dec 2026 | Satellite map |
 | **1.103.393** | 2 Dec 2026 | Sydney line filters include Metro and light rail |
 | **1.103.392** | 2 Dec 2026 | Sydney rail lines and a three-sign-in Premium limit |
-| **1.103.391** | 2 Dec 2026 | Sydney direction arrows can use observed movement |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
