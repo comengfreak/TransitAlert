@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.412** | 4 Dec 2026 | Less data with Sydney trains switched on |
 | **1.103.411** | 4 Dec 2026 | Smaller download after each update |
 | **1.103.410** | 4 Dec 2026 | No false "disruption updates unavailable" warning on new trips |
 | **1.103.409** | 4 Dec 2026 | No pop-ups over station displays |
@@ -63,7 +64,6 @@
 | **1.103.404** | 3 Dec 2026 | Frankston line trains that go quiet heading out are shown at Kananook |
 | **1.103.403** | 3 Dec 2026 | Trains that go quiet in a yard now name the yard |
 | **1.103.402** | 3 Dec 2026 | Burnley lines back on their own tracks at Richmond |
-| **1.103.401** | 3 Dec 2026 | Weather warnings are clearer and easier to use |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

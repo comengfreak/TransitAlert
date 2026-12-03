@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 470 entries, up to version 1.103.411. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 471 entries, up to version 1.103.412. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 46 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 47 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 470 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.412 · Less data with Sydney trains switched on
+<sub>4 December 2026</sub>
+
+- With Sydney and NSW trains switched on, the live map downloaded every NSW train every 20 seconds, even while you were looking at Melbourne. When the map only shows Victoria it now asks for just the NSW trains running here, like the XPT to Southern Cross. Scroll north of the Murray and the rest appear as before.
 
 ### v1.103.411 · Smaller download after each update
 <sub>4 December 2026</sub>
