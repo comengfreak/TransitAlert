@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.405** | 3 Dec 2026 | Burnley lines stay on their own tracks beside Punt Road Oval |
 | **1.103.404** | 3 Dec 2026 | Frankston line trains that go quiet heading out are shown at Kananook |
 | **1.103.403** | 3 Dec 2026 | Trains that go quiet in a yard now name the yard |
 | **1.103.402** | 3 Dec 2026 | Burnley lines back on their own tracks at Richmond |
@@ -63,7 +64,6 @@
 | **1.103.397** | 3 Dec 2026 | City Loop trains carry on past Flinders Street |
 | **1.103.396** | 3 Dec 2026 | City track map, and tidier live map labels |
 | **1.103.395** | 3 Dec 2026 | City Loop diagram for the time of day |
-| **1.103.394** | 3 Dec 2026 | Satellite map |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

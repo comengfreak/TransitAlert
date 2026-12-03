@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 463 entries, up to version 1.103.404. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 464 entries, up to version 1.103.405. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [December 2026](changelog/2026-12.md) | 39 |
+| [December 2026](changelog/2026-12.md) | 40 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 463 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## December 2026
+
+### v1.103.405 · Burnley lines stay on their own tracks beside Punt Road Oval
+<sub>3 December 2026</sub>
+
+- On the live map, part of the dark blue Belgrave, Lilydale, Alamein and Glen Waverley line between Flinders Street and Richmond crossed over the Frankston tracks onto the Caulfield tracks beside Punt Road Oval. It now stays on the Burnley tracks the whole way.
 
 ### v1.103.404 · Frankston line trains that go quiet heading out are shown at Kananook
 <sub>3 December 2026</sub>
