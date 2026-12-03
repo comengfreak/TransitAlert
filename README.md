@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.408** | 4 Dec 2026 | Live map no longer crashes on iPhone while you drag a panel |
 | **1.103.407** | 4 Dec 2026 | Every line on its own track between Flinders Street and Richmond |
 | **1.103.406** | 4 Dec 2026 | Sandringham and Racecourse lines drawn on their own tracks |
 | **1.103.405** | 3 Dec 2026 | Burnley lines stay on their own tracks beside Punt Road Oval |
@@ -63,7 +64,6 @@
 | **1.103.400** | 3 Dec 2026 | Trams get their own section on Disruptions, and the boards say what's really happening |
 | **1.103.399** | 3 Dec 2026 | Train lines on the real tracks, and shared track in both colours |
 | **1.103.398** | 3 Dec 2026 | More City Loop trains carry on, and Flinders Street in platform order |
-| **1.103.397** | 3 Dec 2026 | City Loop trains carry on past Flinders Street |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

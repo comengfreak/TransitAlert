@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 466 entries, up to version 1.103.407. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 467 entries, up to version 1.103.408. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 42 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 43 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 466 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.408 · Live map no longer crashes on iPhone while you drag a panel
+<sub>4 December 2026</sub>
+
+- The live map saved its position into the page address every time the map changed size. Dragging a panel or scrolling Safari's toolbar resized it on every frame, and after 100 of those in ten seconds Safari stopped the page with an error. The address now updates once the map settles, at most a few times a second.
+- Fixed a second error that could follow it, when the map tried to redraw after it had already closed.
+- Trains that carry on round the City Loop as their next trip (a Lilydale train going round the Loop and back out, for example) were labelled "via Metro Tunnel". Only trains that actually run through the tunnel say that now, and the whole-journey card says "same train the whole way" for the others.
 
 ### v1.103.407 · Every line on its own track between Flinders Street and Richmond
 <sub>4 December 2026</sub>
