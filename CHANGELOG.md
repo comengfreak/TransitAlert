@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 461 entries, up to version 1.103.402. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 462 entries, up to version 1.103.403. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [December 2026](changelog/2026-12.md) | 37 |
+| [December 2026](changelog/2026-12.md) | 38 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 461 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## December 2026
+
+### v1.103.403 · Trains that go quiet in a yard now name the yard
+<sub>3 December 2026</sub>
+
+- When a train drives into a stabling yard and stops reporting, the fleet tracker now says which yard ("Probably stabled at Frankston Stabling") instead of the nearest station. The X'Trapolis 2.0 tracker's "Last seen" list does the same.
+- A train that goes quiet away from any yard still shows where it was last seen, with no guess.
+- Recorded workings in fleet history now carry their line colour, on a stripe beside each run and on its TDN. Through services show both lines.
 
 ### v1.103.402 · Burnley lines back on their own tracks at Richmond
 <sub>3 December 2026</sub>
