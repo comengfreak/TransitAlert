@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 462 entries, up to version 1.103.403. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 463 entries, up to version 1.103.404. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [December 2026](changelog/2026-12.md) | 38 |
+| [December 2026](changelog/2026-12.md) | 39 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 462 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## December 2026
+
+### v1.103.404 · Frankston line trains that go quiet heading out are shown at Kananook
+<sub>3 December 2026</sub>
+
+- A Frankston line train that drops off the feed on a run towards Frankston, past Mordialloc, now reads "Probably stabled at Kananook Stabling Facility" instead of just "Edithvale". That's where X'Trapolis 2.0 Set 8005 goes after its early-afternoon run most days.
+- Trains heading towards the city, or that go quiet closer in, still show only where they were last seen.
 
 ### v1.103.403 · Trains that go quiet in a yard now name the yard
 <sub>3 December 2026</sub>

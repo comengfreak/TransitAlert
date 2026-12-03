@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.404** | 3 Dec 2026 | Frankston line trains that go quiet heading out are shown at Kananook |
 | **1.103.403** | 3 Dec 2026 | Trains that go quiet in a yard now name the yard |
 | **1.103.402** | 3 Dec 2026 | Burnley lines back on their own tracks at Richmond |
 | **1.103.401** | 3 Dec 2026 | Weather warnings are clearer and easier to use |
@@ -63,7 +64,6 @@
 | **1.103.396** | 3 Dec 2026 | City track map, and tidier live map labels |
 | **1.103.395** | 3 Dec 2026 | City Loop diagram for the time of day |
 | **1.103.394** | 3 Dec 2026 | Satellite map |
-| **1.103.393** | 2 Dec 2026 | Sydney line filters include Metro and light rail |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
