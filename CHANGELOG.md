@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 464 entries, up to version 1.103.405. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 465 entries, up to version 1.103.406. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [December 2026](changelog/2026-12.md) | 40 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 41 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -18,7 +18,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 464 entries, 
 | [May 2026](changelog/2026-05.md) | 15 |
 | [April 2026](changelog/2026-04.md) | 7 |
 
-## December 2026
+## 1–7 December 2026
+
+### v1.103.406 · Sandringham and Racecourse lines drawn on their own tracks
+<sub>4 December 2026</sub>
+
+- On the live map, the pink Sandringham line ran along the Frankston track for the last few hundred metres into Richmond. It now stays on its own track.
+- Racecourse trains were drawn on the Werribee track at North Melbourne; they're now on the Craigieburn track they actually use.
+- Pakenham trains that run via Richmond and South Yarra instead of the tunnel are now placed on the Pakenham tracks rather than the Sandringham and Frankston ones.
 
 ### v1.103.405 · Burnley lines stay on their own tracks beside Punt Road Oval
 <sub>3 December 2026</sub>
