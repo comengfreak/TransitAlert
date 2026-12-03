@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 467 entries, up to version 1.103.408. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 468 entries, up to version 1.103.409. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 43 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 44 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 467 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.409 · No pop-ups over station displays
+<sub>4 December 2026</sub>
+
+- Screens left running on their own (the TV board, Glance, the platform display and stop screens) could open with the "Turn on disruption alerts?" question or the pick-your-lines card over the departures. None of TransitAlert's prompts or cards open on those screens now.
 
 ### v1.103.408 · Live map no longer crashes on iPhone while you drag a panel
 <sub>4 December 2026</sub>
