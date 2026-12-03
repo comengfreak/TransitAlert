@@ -53,17 +53,17 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
-| **1.103.363** | 29 Nov 2026 | Ghost bus flags on the first look |
-| **1.103.362** | 29 Nov 2026 | Spot a ghost bus before you wait for it |
-| **1.103.361** | 29 Nov 2026 | Quiet hours you choose |
-| **1.103.360** | 29 Nov 2026 | Your own train says City Loop |
-| **1.103.359** | 29 Nov 2026 | HCMT line diagram screen |
-| **1.103.358** | 29 Nov 2026 | HCMT destination sign on Fleet PIDS |
-| **1.103.356** | 29 Nov 2026 | HCMT destination sign looks like the real one |
-| **1.103.355** | 29 Nov 2026 | Beta really is open to everyone now |
-| **1.103.340** | 29 Nov 2026 | The offline screen works on Android, and full Sydney stop boards |
-| **1.103.339** | 29 Nov 2026 | The other cities' map, done properly |
-| **1.103.338** | 29 Nov 2026 | Departure times at every stop interstate |
+| **1.103.401** | 3 Dec 2026 | Weather warnings are clearer and easier to use |
+| **1.103.400** | 3 Dec 2026 | Trams get their own section on Disruptions, and the boards say what's really happening |
+| **1.103.399** | 3 Dec 2026 | Train lines on the real tracks, and shared track in both colours |
+| **1.103.398** | 3 Dec 2026 | More City Loop trains carry on, and Flinders Street in platform order |
+| **1.103.397** | 3 Dec 2026 | City Loop trains carry on past Flinders Street |
+| **1.103.396** | 3 Dec 2026 | City track map, and tidier live map labels |
+| **1.103.395** | 3 Dec 2026 | City Loop diagram for the time of day |
+| **1.103.394** | 3 Dec 2026 | Satellite map |
+| **1.103.393** | 2 Dec 2026 | Sydney line filters include Metro and light rail |
+| **1.103.392** | 2 Dec 2026 | Sydney rail lines and a three-sign-in Premium limit |
+| **1.103.391** | 2 Dec 2026 | Sydney direction arrows can use observed movement |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
