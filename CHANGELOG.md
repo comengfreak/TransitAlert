@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 465 entries, up to version 1.103.406. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 466 entries, up to version 1.103.407. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 41 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 42 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 465 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.407 · Every line on its own track between Flinders Street and Richmond
+<sub>4 December 2026</sub>
+
+- On the live map, the lines between Punt Road and Richmond were squeezed together into one band that sat 20 to 40 metres off the real tracks, so Sandringham and Frankston were drawn over the Caulfield and Burnley tracks. Each line now follows its own track the whole way, including where the Caulfield Loop track crosses over the Burnley lines near Jolimont.
+- Trains on the map snap to these lines, so they sit on the right track there too.
 
 ### v1.103.406 · Sandringham and Racecourse lines drawn on their own tracks
 <sub>4 December 2026</sub>
