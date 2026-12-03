@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 469 entries, up to version 1.103.410. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 470 entries, up to version 1.103.411. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 45 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 46 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 469 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.411 · Smaller download after each update
+<sub>4 December 2026</sub>
+
+- The "What's new" card used to download TransitAlert's whole release history (about 100 KB) just to show the latest notes. It now fetches only the notes for your version, a few hundred bytes. The full history still loads if that can't be reached.
 
 ### v1.103.410 · No false "disruption updates unavailable" warning on new trips
 <sub>4 December 2026</sub>
