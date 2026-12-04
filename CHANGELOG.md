@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 474 entries, up to version 1.103.415. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 475 entries, up to version 1.103.416. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 50 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 51 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 474 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.416 · Metro to V/Line trips planned all the way
+<sub>4 December 2026</sub>
+
+- A trip from a Metro station to a V/Line-only one, such as Ringwood to Geelong, now shows the Metro train to Southern Cross, the change there and the V/Line train as one trip with one arrival time. The other way round, Geelong to Ringwood, works too. The old advice still shows if no V/Line train connects.
+- Train changes now follow your walking pace. At normal pace a change takes 4 minutes at most stations and 5 at Flinders Street and Southern Cross, and 2 minutes when the next train leaves from the same platform. Unhurried, or carrying a bike or scooter, keeps the longer 5 and 7 minutes. A Sandringham train reaching Richmond at 11:53 now connects with the 12:00 Belgrave train instead of the 12:29.
 
 ### v1.103.415 · Train times in Melbourne time on any phone
 <sub>4 December 2026</sub>
