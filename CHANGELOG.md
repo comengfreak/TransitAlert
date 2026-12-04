@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 472 entries, up to version 1.103.413. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 473 entries, up to version 1.103.414. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 48 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 49 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 472 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.414 · Geelong is just Geelong in the trip planner
+<sub>4 December 2026</sub>
+
+- Geelong, Rockbank and Springhurst showed as "Geelong Railway Station" and so on, unlike every other V/Line station. They now read like the rest.
+- Planning from a Metro station to a V/Line one with no direct train said "V/Line trains run from Southern Cross: change there for Ringwood", naming the station you start from. It now says to take a Metro train from Ringwood to Southern Cross and change there.
+- A V/Line train without a platform yet said "Platform Not yet assigned". It now says "platform not yet assigned".
 
 ### v1.103.413 · Stop names written properly, not in capitals
 <sub>4 December 2026</sub>

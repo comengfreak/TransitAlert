@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.414** | 4 Dec 2026 | Geelong is just Geelong in the trip planner |
 | **1.103.413** | 4 Dec 2026 | Stop names written properly, not in capitals |
 | **1.103.412** | 4 Dec 2026 | Less data with Sydney trains switched on |
 | **1.103.411** | 4 Dec 2026 | Smaller download after each update |
@@ -63,7 +64,6 @@
 | **1.103.406** | 4 Dec 2026 | Sandringham and Racecourse lines drawn on their own tracks |
 | **1.103.405** | 3 Dec 2026 | Burnley lines stay on their own tracks beside Punt Road Oval |
 | **1.103.404** | 3 Dec 2026 | Frankston line trains that go quiet heading out are shown at Kananook |
-| **1.103.403** | 3 Dec 2026 | Trains that go quiet in a yard now name the yard |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
