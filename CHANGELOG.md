@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 475 entries, up to version 1.103.416. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 476 entries, up to version 1.103.417. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 51 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 52 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 475 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.417 · Buses are back in the trip planner
+<sub>4 December 2026</sub>
+
+- Since 28 November the trip planner couldn't read the stops of most Melbourne buses, so it left them out. A trip from Mornington to Frankston said no bus covered the way and sent you via Baxter, when the 781, 784 and 785 go straight there. Buses from Monash, Box Hill, Werribee, Rosebud and elsewhere were affected too. They're back in trips now.
 
 ### v1.103.416 · Metro to V/Line trips planned all the way
 <sub>4 December 2026</sub>
