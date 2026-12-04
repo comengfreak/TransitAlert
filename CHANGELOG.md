@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 471 entries, up to version 1.103.412. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 472 entries, up to version 1.103.413. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 47 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 48 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 471 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.413 · Stop names written properly, not in capitals
+<sub>4 December 2026</sub>
+
+- Saved stops on Glance and the direction headings on tram stop boards were set in capitals, so street names came out as "CHEDDAR RD" or "TO MALVERN (BURKE RD)". They now read as written: "Dole Ave/Cheddar Rd", "To Malvern (Burke Rd)".
 
 ### v1.103.412 · Less data with Sydney trains switched on
 <sub>4 December 2026</sub>
