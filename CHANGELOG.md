@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 473 entries, up to version 1.103.414. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 474 entries, up to version 1.103.415. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 49 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 50 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 473 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.415 · Train times in Melbourne time on any phone
+<sub>4 December 2026</sub>
+
+- A train's "Whole journey" times and the "this train runs through" hint used the phone's own time zone, so on a phone set to Perth or overseas they were hours out while the rest of the app showed Melbourne time. They now show Melbourne time too.
+- A ride journal downloaded before 11 am was named with yesterday's date. It now uses today's date in Melbourne.
 
 ### v1.103.414 · Geelong is just Geelong in the trip planner
 <sub>4 December 2026</sub>
