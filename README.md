@@ -53,6 +53,8 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.420** | 4 Dec 2026 | Help at V/Line stations, right where you need it |
+| **1.103.419** | 4 Dec 2026 | Bus stops shown where the pole is |
 | **1.103.418** | 4 Dec 2026 | Balcombe Grammar bus stop where the bus stops |
 | **1.103.417** | 4 Dec 2026 | Buses are back in the trip planner |
 | **1.103.416** | 4 Dec 2026 | Metro to V/Line trips planned all the way |
@@ -62,8 +64,6 @@
 | **1.103.412** | 4 Dec 2026 | Less data with Sydney trains switched on |
 | **1.103.411** | 4 Dec 2026 | Smaller download after each update |
 | **1.103.410** | 4 Dec 2026 | No false "disruption updates unavailable" warning on new trips |
-| **1.103.409** | 4 Dec 2026 | No pop-ups over station displays |
-| **1.103.408** | 4 Dec 2026 | Live map no longer crashes on iPhone while you drag a panel |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

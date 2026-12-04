@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 477 entries, up to version 1.103.418. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 479 entries, up to version 1.103.420. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 53 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 55 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,21 @@ Every TransitAlert update since the first commit on 13 April 2026: 477 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.420 · Help at V/Line stations, right where you need it
+<sub>4 December 2026</sub>
+
+- Every V/Line station now has a "Help for V/Line trains" card: where to wait for help getting on (the Boarding Assistance Zone, on platforms 3A and 15A at Southern Cross), a button to call V/Line on 1800 800 007 to arrange help, and where V/Line staff are at Southern Cross.
+- It also opens that station's own 360° tour from V/Line for the 33 stations that have one, points to GoodMaps step-by-step directions at Geelong, Bendigo and Tarneit, and links V/Line's guides to what to expect.
+- V/Line trips in the planner say where to wait for boarding help at the station you leave from.
+- Also in this update: the bus stop positions from 1.103.419 are now used every time, not just the first time a stop loads.
+
+### v1.103.419 · Bus stops shown where the pole is
+<sub>4 December 2026</sub>
+
+- Every bus stop in and around Melbourne was checked against OpenStreetMap, where volunteers map each stop at its pole. About 6,400 stops the timetable placed somewhere else, sometimes in a traffic lane, a car park or out on the grass, are now shown at the pole: 1,700 of them had been 15 m to 100 m out.
+- The map, the stop card, trip plans and the stops of the bus you're following all use the new position.
+- Where the map and the timetable are more than 100 m apart, or name different stops, the timetable's position is kept: that usually means the stop has moved.
 
 ### v1.103.418 · Balcombe Grammar bus stop where the bus stops
 <sub>4 December 2026</sub>
