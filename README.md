@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.422** | 4 Dec 2026 | Help at Metro stations too |
 | **1.103.421** | 4 Dec 2026 | More help at V/Line stations |
 | **1.103.420** | 4 Dec 2026 | Help at V/Line stations, right where you need it |
 | **1.103.419** | 4 Dec 2026 | Bus stops shown where the pole is |
@@ -63,7 +64,6 @@
 | **1.103.414** | 4 Dec 2026 | Geelong is just Geelong in the trip planner |
 | **1.103.413** | 4 Dec 2026 | Stop names written properly, not in capitals |
 | **1.103.412** | 4 Dec 2026 | Less data with Sydney trains switched on |
-| **1.103.411** | 4 Dec 2026 | Smaller download after each update |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 480 entries, up to version 1.103.421. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 481 entries, up to version 1.103.422. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 56 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 57 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 480 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.422 · Help at Metro stations too
+<sub>4 December 2026</sub>
+
+- Every Metro station now has a "Help for Metro trains" card: wait at the boarding point at the end of the platform the train is heading towards, and the driver brings a ramp to the first door and asks where you're getting off. Staff help you off there, or where you change trains.
+- It covers where the wheelchair space and priority seats are, the red Customer Help Point button, the 800 mm ramp width, Transport Victoria's number and TTY line, Sunflower and the Companion Card. Flinders Street and Southern Cross also list their Travellers Aid hub, Parkville its connection help, and Stony Point line stations the conductor who helps you on.
+- V/Line trains to Warrnambool, Swan Hill, Shepparton, Albury and Bairnsdale are marked as reserved in the planner, so you know to book the wheelchair space or a seat for your assistance animal with your ticket.
 
 ### v1.103.421 · More help at V/Line stations
 <sub>4 December 2026</sub>
