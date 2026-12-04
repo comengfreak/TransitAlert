@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 482 entries, up to version 1.103.423. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 483 entries, up to version 1.103.424. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 58 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 59 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 482 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.424 · Access on your trip, before you go
+<sub>4 December 2026</sub>
+
+- A planned train trip now says if a station where you get on, change or get off has stairs only, a steep ramp, a low platform or no staff, from Metro's station list. It sits under the trip, folded away, so it's there when you need it.
+- Once the trip's trains are known, low-platform warnings only appear when your train uses the low platform: getting off at Flinders Street platform 7 warns you, platform 1 doesn't.
 
 ### v1.103.423 · What each Metro station has, on its own card
 <sub>4 December 2026</sub>
