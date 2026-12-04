@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 479 entries, up to version 1.103.420. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 480 entries, up to version 1.103.421. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 55 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 56 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 479 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.421 · More help at V/Line stations
+<sub>4 December 2026</sub>
+
+- The V/Line help card now says whether your wheelchair or scooter will fit (V/Line's size and weight limits, and the extra coach limits), that most coaches have a lift but replacement coaches may not, and which lines let you reserve an accessible space when you book.
+- It links V/Line's seating plans for each train, which show the accessible spaces and toilets, and says V/Line accepts the Victorian Companion Card, so a carer travels free.
+- Stations that hand out Sunflower lanyards, and the four with Travellers Aid, now say so on their card. There's also V/Line's free Try Before You Ride practice sessions.
 
 ### v1.103.420 · Help at V/Line stations, right where you need it
 <sub>4 December 2026</sub>
