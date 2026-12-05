@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 483 entries, up to version 1.103.424. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 485 entries, up to version 1.103.426. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 59 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 61 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,17 @@ Every TransitAlert update since the first commit on 13 April 2026: 483 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.426 · See which stations you missed
+<sub>5 December 2026</sub>
+
+- Passport: tap a line under "Network coverage by line" to see the stations you haven't stamped yet, in order from the city out. Rode the whole Frankston line and missed a few check-ins? Now you can see which ones.
+- The live map shows where trains and trams were a few minutes ago, faded, while it connects, instead of opening empty.
+
+### v1.103.425 · One question at a time
+<sub>5 December 2026</sub>
+
+- "Is TransitAlert useful?" no longer pops up the moment you close What's new, and no longer sits on top of the "Set your home station" card on the map. It waits its turn.
 
 ### v1.103.424 · Access on your trip, before you go
 <sub>4 December 2026</sub>
