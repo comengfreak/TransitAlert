@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 487 entries, up to version 1.103.428. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 488 entries, up to version 1.103.429. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 63 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 64 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 487 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.429 · Trains you can't board are off the V/Line boards
+<sub>5 December 2026</sub>
+
+- On weekends when Gippsland trains don't run, the V/Line boards at Flinders Street, Richmond and other suburban stations listed Monday's city-bound trains to Southern Cross as trains you could catch. They only let passengers off there, so you couldn't get on. They're no longer listed as trains to catch, and trains leaving the city now say again that you can't get off until Pakenham.
 
 ### v1.103.428 · Fewer pauses
 <sub>5 December 2026</sub>
