@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 485 entries, up to version 1.103.426. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 486 entries, up to version 1.103.427. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 61 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 62 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 485 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.427 · No long wait after an update
+<sub>5 December 2026</sub>
+
+- The first person to open a train's details or the V/Line map after an update no longer waits up to 20 seconds while the timetable loads. It now loads before anyone asks.
+- V/Line times and positions stay quick when the V/Line timetable refreshes twice a day, instead of pausing while it reloads.
+- Passport: VoiceOver and other screen readers now read out every check-in result, including a pending one. A pending check-in also says how it gets counted: a normal check-in within half an hour backs it up, or a review does.
 
 ### v1.103.426 · See which stations you missed
 <sub>5 December 2026</sub>
