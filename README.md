@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.428** | 5 Dec 2026 | Fewer pauses |
 | **1.103.427** | 5 Dec 2026 | No long wait after an update |
 | **1.103.426** | 5 Dec 2026 | See which stations you missed |
 | **1.103.425** | 5 Dec 2026 | One question at a time |
@@ -63,7 +64,6 @@
 | **1.103.420** | 4 Dec 2026 | Help at V/Line stations, right where you need it |
 | **1.103.419** | 4 Dec 2026 | Bus stops shown where the pole is |
 | **1.103.418** | 4 Dec 2026 | Balcombe Grammar bus stop where the bus stops |
-| **1.103.417** | 4 Dec 2026 | Buses are back in the trip planner |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

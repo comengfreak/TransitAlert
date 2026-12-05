@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 486 entries, up to version 1.103.427. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 487 entries, up to version 1.103.428. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 62 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 63 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 486 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.428 · Fewer pauses
+<sub>5 December 2026</sub>
+
+- The Metro and V/Line timetables now load in the background without holding up anything else. While they loaded, the whole app used to pause for up to 5 seconds, a few times after each update and twice a day; now the longest pause is about a quarter of a second.
 
 ### v1.103.427 · No long wait after an update
 <sub>5 December 2026</sub>
