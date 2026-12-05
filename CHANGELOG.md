@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 496 entries, up to version 1.103.437. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 497 entries, up to version 1.103.438. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 72 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 73 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 496 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.438 · Two more station screens
+<sub>6 December 2026</sub>
+
+- Departures board: every platform's next eight trains on one dark board like a big station's, each saying whether it's on time, how late, or cancelled, from the live times ("Scheduled" when there's only the timetable).
+- Line diagram: the next train's run drawn along a line, a tick where it stops, greyed where it runs past, a circle where you can change lines, and where it ends.
+- Both are in the platform display's look menu.
 
 ### v1.103.437 · Interchanges marked on a train's stops
 <sub>6 December 2026</sub>
