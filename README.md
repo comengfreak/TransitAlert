@@ -53,6 +53,8 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.432** | 6 Dec 2026 | Station screens, old and new |
+| **1.103.431** | 5 Dec 2026 | A quicker menu, and every screen in one place |
 | **1.103.430** | 5 Dec 2026 | A new look: charcoal and signal yellow |
 | **1.103.429** | 5 Dec 2026 | Trains you can't board are off the V/Line boards |
 | **1.103.428** | 5 Dec 2026 | Fewer pauses |
@@ -62,8 +64,6 @@
 | **1.103.424** | 4 Dec 2026 | Access on your trip, before you go |
 | **1.103.423** | 4 Dec 2026 | What each Metro station has, on its own card |
 | **1.103.422** | 4 Dec 2026 | Help at Metro stations too |
-| **1.103.421** | 4 Dec 2026 | More help at V/Line stations |
-| **1.103.420** | 4 Dec 2026 | Help at V/Line stations, right where you need it |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

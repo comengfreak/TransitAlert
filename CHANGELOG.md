@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 489 entries, up to version 1.103.430. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 491 entries, up to version 1.103.432. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 65 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 67 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,27 @@ Every TransitAlert update since the first commit on 13 April 2026: 489 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.432 · Station screens, old and new
+<sub>6 December 2026</sub>
+
+- The platform display draws the stopping pattern the way station screens do: a tick at each stop, stations the train runs past greyed with an arrow where the express run starts, and a foot under the station where the train ends. Long runs show "Continues to" and the last station, and the station you're at is boxed in the line's colour.
+- The headline says "Limited express" or "Express" from the train's real stopping pattern.
+- Five new looks for the platform display: Concourse cards (a card per line group, like the newer screens at the underground stations), Concourse board, Hanging platform sign, and the older "Trains from Flinders Street to:" board and platform list, which says "Not stopping at South Kensington".
+- Late at night PTV lists some Werribee and Williamstown trains twice, the same train at the same minute. Boards now show it once.
+- Trains hours away read "30 hrs" on the new screens, not "1794 min".
+- Station departure lists now show the train on later Metro trains too, not just the next one: the set the timetable plans for it, from the train running its earlier trips, marked "planned" because sets do get swapped.
+- With car numbers on, every Metro departure draws its set car by car. HCMTs now show all seven cars; the live feed only names their end cars, so the drawing was missing.
+
+### v1.103.431 · A quicker menu, and every screen in one place
+<sub>5 December 2026</sub>
+
+- The menu's everyday tools are now six big tiles, two to a row, so they're easy to tap one-handed. The page you're on is the yellow one.
+- New Screens page, from the menu: the train platform display, tram and bus stop screens near you, and a screen for each of your saved stops, for a TV, a tablet or a phone on a stand. Tram and bus stop screens used to be reachable only from a stop on Near me.
+- Sign in now appears once, at the top of the menu, instead of at the top and the bottom. The Simple mode switch is in Settings.
+- Metro trains more than a few hours away now show their usual platform, marked as usual, where every timetabled train on that line and direction uses the same one. PTV only gives Metro platforms a few hours ahead, so late-night boards had a third of their trains with none. The platform display says "Usually platform 1" for these too.
+- Bus stop screens name a bus that ends short by its last stop's place, "Hastings SC" rather than "Hastings SC/King St", the same as tram stop screens.
+- The live map draws each Metro line to the end of its track, past the last station. A train at the far end of the platform at Sunbury, Cranbourne or another terminus was drawn beyond the end of its line.
 
 ### v1.103.430 · A new look: charcoal and signal yellow
 <sub>5 December 2026</sub>
