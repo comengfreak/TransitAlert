@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 495 entries, up to version 1.103.436. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 496 entries, up to version 1.103.437. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 71 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 72 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 495 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.437 · Interchanges marked on a train's stops
+<sub>6 December 2026</sub>
+
+- Tap a train and its list of stops marks the stations where you can change to other lines with a heavier ring in the line's colour and "Change for other lines", the same stations the platform display circles. Town Hall and State Library count too: they connect underground to Flinders Street and Melbourne Central.
 
 ### v1.103.436 · The Frankston line's express track is back
 <sub>6 December 2026</sub>

@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.437** | 6 Dec 2026 | Interchanges marked on a train's stops |
 | **1.103.436** | 6 Dec 2026 | The Frankston line's express track is back |
 | **1.103.435** | 6 Dec 2026 | Frankston into the city reads as one line |
 | **1.103.434** | 6 Dec 2026 | Interchange circles on the platform display |
@@ -63,7 +64,6 @@
 | **1.103.429** | 5 Dec 2026 | Trains you can't board are off the V/Line boards |
 | **1.103.428** | 5 Dec 2026 | Fewer pauses |
 | **1.103.427** | 5 Dec 2026 | No long wait after an update |
-| **1.103.426** | 5 Dec 2026 | See which stations you missed |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
