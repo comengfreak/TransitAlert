@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 488 entries, up to version 1.103.429. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 489 entries, up to version 1.103.430. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 64 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 65 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 488 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.430 · A new look: charcoal and signal yellow
+<sub>5 December 2026</sub>
+
+- TransitAlert's default colours are now charcoal with signal yellow, like the yellow line along a platform edge, instead of blue on navy. Buttons, highlights and the loading screen all follow.
+- Prefer the old blue? Pick Classic blue in Settings → Theme. It's free. If you'd already chosen a theme, you keep it.
+- When you're signed in, free themes now save to your account and follow you to your other devices. Before, without Premium they only stayed on the device you picked them on.
 
 ### v1.103.429 · Trains you can't board are off the V/Line boards
 <sub>5 December 2026</sub>
