@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 497 entries, up to version 1.103.438. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 499 entries, up to version 1.103.440. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 73 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 75 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,18 @@ Every TransitAlert update since the first commit on 13 April 2026: 497 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.440 · No more "City (Metro Tunnel)"
+<sub>6 December 2026</sub>
+
+- PTV ends Metro Tunnel runs underground and signs them "City (Metro Tunnel)". Boards and screens now show the train it carries on as (Sunbury, Pakenham and so on), and when that can't be found yet, Town Hall, as Metro's own screens would, instead of "City (Metro Tunnel)" or "Metro Tunnel service".
+
+### v1.103.439 · Three more station screens
+<sub>6 December 2026</sub>
+
+- Portrait screen: for a tablet or TV on its side, the next train big, its stops down one tall column with interchange circles, then the three after.
+- Station clock: a round clock face with a sweeping second hand, the next four trains beside it.
+- Slim strip: one bar for the bottom of a TV or a long narrow screen, the next train and the two after.
 
 ### v1.103.438 · Two more station screens
 <sub>6 December 2026</sub>
