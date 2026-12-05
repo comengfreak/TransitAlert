@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 492 entries, up to version 1.103.433. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 495 entries, up to version 1.103.436. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 68 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 71 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,21 @@ Every TransitAlert update since the first commit on 13 April 2026: 492 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.436 · The Frankston line's express track is back
+<sub>6 December 2026</sub>
+
+- The third track beside the Frankston line between Caulfield and Moorabbin, the one express trains use in both directions, is drawn on the live map again, with the line's tracks at their real spacing there. 1.103.433 had taken it off as a duplicate.
+
+### v1.103.435 · Frankston into the city reads as one line
+<sub>6 December 2026</sub>
+
+- Frankston trains reach the city both round the City Loop and direct to Flinders Street, on two sets of tracks side by side from Richmond, so the live map showed two Frankston lines. The Loop, the way most of them go, is the line now; the direct tracks are a thin dashed line, so a train going that way is still on a line you can see.
+
+### v1.103.434 · Interchange circles on the platform display
+<sub>6 December 2026</sub>
+
+- The platform display's stopping pattern marks the stations where you can change to other lines with a circle on the line, like the station screens: Richmond, Caulfield, Clifton Hill, North Melbourne, the City Loop and the rest. Stations the train runs past don't get one.
 
 ### v1.103.433 · The Frankston line drawn as one line again
 <sub>6 December 2026</sub>
