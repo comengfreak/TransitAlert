@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 520 entries, up to version 1.103.461. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 521 entries, up to version 1.103.462. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 96 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 97 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 520 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.462 · V/Line coach works show up in your trip
+<sub>7 December 2026</sub>
+
+- When coaches replace V/Line trains on your line, Plan a trip now says so at the top, with PTV's notice. During this week's Ballarat line works, Southern Cross to Ballarat said only "No direct V/Line service found", as if nothing ran.
 
 ### v1.103.461 · Replacement buses start where the trains stop
 <sub>7 December 2026</sub>

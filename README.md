@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.462** | 7 Dec 2026 | V/Line coach works show up in your trip |
 | **1.103.461** | 7 Dec 2026 | Replacement buses start where the trains stop |
 | **1.103.460** | 7 Dec 2026 | Tap any train near you |
 | **1.103.459** | 6 Dec 2026 | Replacement buses show up in your trip |
@@ -63,7 +64,6 @@
 | **1.103.454** | 6 Dec 2026 | Trams PTV's feeds miss are back on the map |
 | **1.103.453** | 6 Dec 2026 | Trip times say what they count from |
 | **1.103.452** | 6 Dec 2026 | Trip instructions give the time at every step |
-| **1.103.451** | 6 Dec 2026 | Where to catch the replacement bus |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
