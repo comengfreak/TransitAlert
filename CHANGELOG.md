@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 510 entries, up to version 1.103.451. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 511 entries, up to version 1.103.452. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 86 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 87 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 510 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.452 · Trip instructions give the time at every step
+<sub>6 December 2026</sub>
+
+- A train through the City Loop now gives the time at each Loop station: "It stops at Flinders Street first (6:19 pm), then goes round the City Loop: Southern Cross 6:22 pm, Flagstaff 6:24 pm and Melbourne Central 6:26 pm."
+- Fixed: a train that goes to Flinders Street before the Loop was described as going round the Loop first, with its stations in the wrong order.
+- Changing trains now says when you arrive and which train you're changing to: "Change trains at Richmond: you arrive 6:09 pm, and the Frankston line train towards Frankston leaves 6:12 pm from Platform 5."
+- A train that ends partway gives its arrival time and the time and platform of the next train. Staying on the same train gives the arrival time.
+- Express trains say how many stations they skip. The live time says how late the train is running, in minutes. The Metro and V/Line trip gives the V/Line's time at the Southern Cross change.
 
 ### v1.103.451 · Where to catch the replacement bus
 <sub>6 December 2026</sub>

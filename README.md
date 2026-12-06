@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.452** | 6 Dec 2026 | Trip instructions give the time at every step |
 | **1.103.451** | 6 Dec 2026 | Where to catch the replacement bus |
 | **1.103.450** | 6 Dec 2026 | Plan from or to any stop on the map |
 | **1.103.449** | 6 Dec 2026 | Auckland boards say where the service is going |
@@ -63,7 +64,6 @@
 | **1.103.444** | 6 Dec 2026 | Lift notices on station screens |
 | **1.103.443** | 6 Dec 2026 | A shorter look menu |
 | **1.103.442** | 6 Dec 2026 | Four more station screens |
-| **1.103.441** | 6 Dec 2026 | Five more station screens |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
