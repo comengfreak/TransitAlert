@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 519 entries, up to version 1.103.460. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 520 entries, up to version 1.103.461. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 95 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 96 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 519 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.461 · Replacement buses start where the trains stop
+<sub>7 December 2026</sub>
+
+- During works like tonight's Hurstbridge and Mernda line buses (Parliament to Macleod and Reservoir), a trip that would reach the works part-way, such as Flinders Street to Jolimont, now takes the bus from the stop before. It no longer tells you to ride a train to a station inside the works.
 
 ### v1.103.460 · Tap any train near you
 <sub>7 December 2026</sub>
