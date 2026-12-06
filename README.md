@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.464** | 7 Dec 2026 | Disruptions say what changes tonight, and V/Line coaches are coaches |
 | **1.103.463** | 7 Dec 2026 | Works with a break in the middle stop showing during the break |
 | **1.103.462** | 7 Dec 2026 | V/Line coach works show up in your trip |
 | **1.103.461** | 7 Dec 2026 | Replacement buses start where the trains stop |
@@ -63,7 +64,6 @@
 | **1.103.456** | 6 Dec 2026 | Guessed addresses go to the right page |
 | **1.103.455** | 6 Dec 2026 | Trams from Yarra Trams' predictions say where they're due next |
 | **1.103.454** | 6 Dec 2026 | Trams PTV's feeds miss are back on the map |
-| **1.103.453** | 6 Dec 2026 | Trip times say what they count from |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

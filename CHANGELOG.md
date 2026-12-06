@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 522 entries, up to version 1.103.463. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 523 entries, up to version 1.103.464. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 98 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 99 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 522 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.464 · Disruptions say what changes tonight, and V/Line coaches are coaches
+<sub>7 December 2026</sub>
+
+- Lines with works starting later today now say what starts, in PTV's words: "Buses replace trains from 8:45pm" or "No City Loop trains from 9pm", instead of just "Changes from 9pm".
+- V/Line lines with coaches replacing trains now say "Coaches replace trains", not "Buses replace trains", and the notice is headed "Replacement coaches", so you look for a coach.
+- Plan a trip no longer says coach times are in PTV's notice, as they often aren't. It points you to the notice or V/Line on 1800 800 007.
+- Notices saying trains may "terminate/originate at intermediate stations" add a plain line: some trains won't run the whole line, so check the screens before you board.
 
 ### v1.103.463 · Works with a break in the middle stop showing during the break
 <sub>7 December 2026</sub>
