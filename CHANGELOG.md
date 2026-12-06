@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 511 entries, up to version 1.103.452. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 512 entries, up to version 1.103.453. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 87 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 88 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 511 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.453 · Trip times say what they count from
+<sub>6 December 2026</sub>
+
+- A trip's time now says what it counts from ("32 min from now, arriving 6:46 pm"). It includes the wait for the first train, so it used to look longer than the train ride.
+- Service changes on a trip lead with the first one ("Mordialloc Station: Major changes until further notice and 4 more changes on your lines") instead of only a count.
+- The "Fastest estimate" label is now "Quickest".
 
 ### v1.103.452 · Trip instructions give the time at every step
 <sub>6 December 2026</sub>
