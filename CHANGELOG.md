@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 500 entries, up to version 1.103.441. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 502 entries, up to version 1.103.443. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 76 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 78 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,20 @@ Every TransitAlert update since the first commit on 13 April 2026: 500 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.443 · A shorter look menu
+<sub>6 December 2026</sub>
+
+- With 26 looks, the platform display's look menu now lists eight first (platform, concourse cards, concourse board, departures board, line diagram, portrait, high contrast, service updates) and the one showing now; "More looks…" opens the rest.
+- The platform display itself could still sign a Metro Tunnel train "City (Metro Tunnel)". It says Town Hall there too, until the train it carries on as is known.
+
+### v1.103.442 · Four more station screens
+<sub>6 December 2026</sub>
+
+- Carousel: a screen for a TV left on all day, showing the concourse board, line diagram, service updates and next hour timeline in turn, 15 seconds each.
+- Arrivals board: trains coming in, where each is from, how it's running, and whether it ends here or where it goes next.
+- Line status: a tile per line group with PTV's worst current notice for it (or that none is listed) and its next two trains.
+- Teletext: the next trains as an old TV text page, in blocky capitals and eight colours.
 
 ### v1.103.441 · Five more station screens
 <sub>6 December 2026</sub>
