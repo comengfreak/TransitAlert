@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 513 entries, up to version 1.103.454. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 514 entries, up to version 1.103.455. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 89 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 90 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 513 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.455 · Trams from Yarra Trams' predictions say where they're due next
+<sub>6 December 2026</sub>
+
+- Tapping a tram placed from Yarra Trams' predictions now shows a stop it's due at and when ("Due at Egerton Rd/Dandenong Rd, stop 43 · 4 min").
 
 ### v1.103.454 · Trams PTV's feeds miss are back on the map
 <sub>6 December 2026</sub>

@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.455** | 6 Dec 2026 | Trams from Yarra Trams' predictions say where they're due next |
 | **1.103.454** | 6 Dec 2026 | Trams PTV's feeds miss are back on the map |
 | **1.103.453** | 6 Dec 2026 | Trip times say what they count from |
 | **1.103.452** | 6 Dec 2026 | Trip instructions give the time at every step |
@@ -63,7 +64,6 @@
 | **1.103.447** | 6 Dec 2026 | Sydney, Brisbane and Adelaide disruptions laid out like Melbourne's |
 | **1.103.446** | 6 Dec 2026 | Five more station screens |
 | **1.103.445** | 6 Dec 2026 | V/Line notices find their trains |
-| **1.103.444** | 6 Dec 2026 | Lift notices on station screens |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
