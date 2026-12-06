@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 512 entries, up to version 1.103.453. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 513 entries, up to version 1.103.454. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 88 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 89 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 512 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.454 · Trams PTV's feeds miss are back on the map
+<sub>6 December 2026</sub>
+
+- When a tram route has nothing in PTV's live feeds, its trams are now placed from Yarra Trams' own arrival predictions. On 6 December route 64 showed no trams while Yarra Trams listed three running. These trams are marked as estimated positions.
+- The stop PTV calls Wells St/Park St now shows as Anzac Station/Park St, stop 64a, the name on Yarra Trams' stop displays.
+- A trip's service changes put the most serious and most recent first. Notices that have been open for months with no end date go last and say how long they have been open.
 
 ### v1.103.453 · Trip times say what they count from
 <sub>6 December 2026</sub>
