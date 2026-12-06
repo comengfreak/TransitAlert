@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 518 entries, up to version 1.103.459. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 519 entries, up to version 1.103.460. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 94 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 95 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 518 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.460 · Tap any train near you
+<sub>7 December 2026</sub>
+
+- Near me: tap a train or V/Line row (or your home station's) to see that service: live status, platform and every stop. Before, only tram and bus rows could be tapped.
+- Plan a trip shows what's leaving near you before you pick where you're going, soonest first, if you've already let the app use your location. It never asks for it there.
+- Replacement buses: when the first train is after the works, the train steps are headed "Or wait for the first train after the works", so the bus is clearly the plan for now. The bus step says to allow at least 20 extra minutes, the same as the tips.
+- Train details say "To Hurstbridge · Hurstbridge line" instead of "Hurstbridge Hurstbridge", and "No live location yet" instead of "Not out on the network yet".
+- Flinders Street's card no longer says Town Hall "works either way": they're linked underground but run different lines.
 
 ### v1.103.459 · Replacement buses show up in your trip
 <sub>6 December 2026</sub>

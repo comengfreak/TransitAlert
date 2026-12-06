@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.460** | 7 Dec 2026 | Tap any train near you |
 | **1.103.459** | 6 Dec 2026 | Replacement buses show up in your trip |
 | **1.103.458** | 6 Dec 2026 | Clearer train, tram and station panels |
 | **1.103.457** | 6 Dec 2026 | Train, tram and board details agree with each other |
@@ -63,7 +64,6 @@
 | **1.103.452** | 6 Dec 2026 | Trip instructions give the time at every step |
 | **1.103.451** | 6 Dec 2026 | Where to catch the replacement bus |
 | **1.103.450** | 6 Dec 2026 | Plan from or to any stop on the map |
-| **1.103.449** | 6 Dec 2026 | Auckland boards say where the service is going |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
