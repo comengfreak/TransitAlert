@@ -53,6 +53,10 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.449** | 6 Dec 2026 | Auckland boards say where the service is going |
+| **1.103.448** | 6 Dec 2026 | Disruptions say which section and why |
+| **1.103.447** | 6 Dec 2026 | Sydney, Brisbane and Adelaide disruptions laid out like Melbourne's |
+| **1.103.446** | 6 Dec 2026 | Five more station screens |
 | **1.103.445** | 6 Dec 2026 | V/Line notices find their trains |
 | **1.103.444** | 6 Dec 2026 | Lift notices on station screens |
 | **1.103.443** | 6 Dec 2026 | A shorter look menu |
@@ -60,10 +64,6 @@
 | **1.103.441** | 6 Dec 2026 | Five more station screens |
 | **1.103.440** | 6 Dec 2026 | No more "City (Metro Tunnel)" |
 | **1.103.439** | 6 Dec 2026 | Three more station screens |
-| **1.103.438** | 6 Dec 2026 | Two more station screens |
-| **1.103.437** | 6 Dec 2026 | Interchanges marked on a train's stops |
-| **1.103.436** | 6 Dec 2026 | The Frankston line's express track is back |
-| **1.103.435** | 6 Dec 2026 | Frankston into the city reads as one line |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
