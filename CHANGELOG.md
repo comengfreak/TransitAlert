@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 517 entries, up to version 1.103.458. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 518 entries, up to version 1.103.459. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 93 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 94 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 517 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.459 · Replacement buses show up in your trip
+<sub>6 December 2026</sub>
+
+- When buses replace trains on part of your trip, Plan a trip now lays it out step by step: train to Dandenong, replacement bus from Dandenong to Officer, and the train again if there's more. Before, it showed one train ride that wasn't running and left the buses in a notice.
+- If the first train through is after the works finish (say 5:17 am), it says so, and still shows the bus for going sooner.
+- New in Settings → Notifications: App updates. One "What's new" note a week, Saturday morning, never one per update. It's off until you turn it on.
+- Release notes got a bit more fun: each update gets its own emoji and a conductor's call ("Fresh out of the depot", "Ding ding!").
 
 ### v1.103.458 · Clearer train, tram and station panels
 <sub>6 December 2026</sub>
