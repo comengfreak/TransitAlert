@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 514 entries, up to version 1.103.455. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 515 entries, up to version 1.103.456. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 90 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 91 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 514 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.456 · Guessed addresses go to the right page
+<sub>6 December 2026</sub>
+
+- transit-alert.com/departures, /disruptions, /plan and /map now open Departure boards, Disruptions, Plan a trip and the live map instead of "No such page".
 
 ### v1.103.455 · Trams from Yarra Trams' predictions say where they're due next
 <sub>6 December 2026</sub>
