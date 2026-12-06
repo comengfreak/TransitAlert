@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 525 entries, up to version 1.103.466. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 526 entries, up to version 1.103.467. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 101 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 102 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 525 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.467 · Alerts say what actually happened
+<sub>7 December 2026</sub>
+
+- Last night, Craigieburn line riders were told "service cancelled" twice when trains were running up to 15 minutes late after debris got caught in the overhead wires. Metro's live notices that start with "Delays up to" are now pushed as delays.
+- Ambulance and other emergency calls are pushed as an "emergency services request", not a "police request".
+- V/Line alerts and reminders say "coaches replace trains" when it's coaches.
 
 ### v1.103.466 · Frankston line no longer says buses replace trains while trains run
 <sub>7 December 2026</sub>
