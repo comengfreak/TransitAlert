@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 499 entries, up to version 1.103.440. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 500 entries, up to version 1.103.441. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 75 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 76 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 499 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.441 · Five more station screens
+<sub>6 December 2026</sub>
+
+- High contrast: yellow on black, very large and bold, for low vision or reading from far away.
+- Next hour timeline: every train in the next 60 minutes on a time axis, a row per line group, so gaps in the service show at a glance.
+- Trains and service updates: the next trains beside PTV's current notices for the station's lines (and the station itself), worst first.
+- Countdown ring: the next train's minutes in a ring that empties over its last 20 minutes.
+- Pocket screen: a small square with the next two trains, for a little second screen or an old phone.
 
 ### v1.103.440 · No more "City (Metro Tunnel)"
 <sub>6 December 2026</sub>

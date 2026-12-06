@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.441** | 6 Dec 2026 | Five more station screens |
 | **1.103.440** | 6 Dec 2026 | No more "City (Metro Tunnel)" |
 | **1.103.439** | 6 Dec 2026 | Three more station screens |
 | **1.103.438** | 6 Dec 2026 | Two more station screens |
@@ -63,7 +64,6 @@
 | **1.103.433** | 6 Dec 2026 | The Frankston line drawn as one line again |
 | **1.103.432** | 6 Dec 2026 | Station screens, old and new |
 | **1.103.431** | 5 Dec 2026 | A quicker menu, and every screen in one place |
-| **1.103.430** | 5 Dec 2026 | A new look: charcoal and signal yellow |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
