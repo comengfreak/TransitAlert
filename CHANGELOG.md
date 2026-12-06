@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 526 entries, up to version 1.103.467. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 527 entries, up to version 1.103.468. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 102 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 103 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 526 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.468 · Cancellation alerts name the train
+<sub>7 December 2026</sub>
+
+- A cancelled train's alert now says which one: "Frankston line: 9:37am from Frankston cancelled", not "Frankston line: service cancelled". On a busy morning, three alerts with the same title looked like one alert sent three times.
 
 ### v1.103.467 · Alerts say what actually happened
 <sub>7 December 2026</sub>

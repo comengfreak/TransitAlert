@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.468** | 7 Dec 2026 | Cancellation alerts name the train |
 | **1.103.467** | 7 Dec 2026 | Alerts say what actually happened |
 | **1.103.466** | 7 Dec 2026 | Frankston line no longer says buses replace trains while trains run |
 | **1.103.465** | 7 Dec 2026 | Guessed addresses go straight to the right page |
@@ -63,7 +64,6 @@
 | **1.103.460** | 7 Dec 2026 | Tap any train near you |
 | **1.103.459** | 6 Dec 2026 | Replacement buses show up in your trip |
 | **1.103.458** | 6 Dec 2026 | Clearer train, tram and station panels |
-| **1.103.457** | 6 Dec 2026 | Train, tram and board details agree with each other |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
