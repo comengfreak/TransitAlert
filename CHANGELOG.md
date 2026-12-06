@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 516 entries, up to version 1.103.457. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 517 entries, up to version 1.103.458. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 92 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 93 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,17 @@ Every TransitAlert update since the first commit on 13 April 2026: 516 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.458 · Clearer train, tram and station panels
+<sub>6 December 2026</sub>
+
+- Trains are named "the 9:00 pm from Flinders Street" instead of "the 9:00 pm Flinders Street service", which read like the destination.
+- A train's current trip shows its live end time, the same as the arrival line under it.
+- Tram and bus stop boards say "To" before each destination: "Departing Flagstaff Station" read like a tram leaving Flagstaff.
+- A station's alert box no longer leads with works at other stations (Richmond's showed Mordialloc and car park closures). Those are folded under "notices about other stations on these lines".
+- V/Line rows on station boards drop PTV's route name, which reads both ways and named towns the train doesn't reach, and only give the timetable time when the train is running late or early.
+- Trams placed from Yarra Trams' predictions say whether they have steps.
+- The badge next to a train's carriages says "planned set" rather than just "planned".
 
 ### v1.103.457 · Train, tram and board details agree with each other
 <sub>6 December 2026</sub>
