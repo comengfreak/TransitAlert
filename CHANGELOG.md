@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 524 entries, up to version 1.103.465. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 525 entries, up to version 1.103.466. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 100 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 101 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 524 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.466 · Frankston line no longer says buses replace trains while trains run
+<sub>7 December 2026</sub>
+
+- A PTV note at Mordialloc says where replacement buses will leave from during works on 8 to 16 December. The app took it as buses replacing trains now, so Disruptions showed the Frankston line as "Buses replace trains" all day today while trains ran normally. Notes about where replacement buses board are now station changes. The works themselves still show on their own dates.
 
 ### v1.103.465 · Guessed addresses go straight to the right page
 <sub>7 December 2026</sub>
