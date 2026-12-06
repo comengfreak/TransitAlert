@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.457** | 6 Dec 2026 | Train, tram and board details agree with each other |
 | **1.103.456** | 6 Dec 2026 | Guessed addresses go to the right page |
 | **1.103.455** | 6 Dec 2026 | Trams from Yarra Trams' predictions say where they're due next |
 | **1.103.454** | 6 Dec 2026 | Trams PTV's feeds miss are back on the map |
@@ -63,7 +64,6 @@
 | **1.103.449** | 6 Dec 2026 | Auckland boards say where the service is going |
 | **1.103.448** | 6 Dec 2026 | Disruptions say which section and why |
 | **1.103.447** | 6 Dec 2026 | Sydney, Brisbane and Adelaide disruptions laid out like Melbourne's |
-| **1.103.446** | 6 Dec 2026 | Five more station screens |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

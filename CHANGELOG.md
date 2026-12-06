@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 515 entries, up to version 1.103.456. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 516 entries, up to version 1.103.457. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 91 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 92 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,16 @@ Every TransitAlert update since the first commit on 13 April 2026: 515 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.457 · Train, tram and board details agree with each other
+<sub>6 December 2026</sub>
+
+- A train's "min late" at the top now matches its stop list. A Mernda train read 4 min late above stops that all said 3 min late.
+- "Arrives at Mernda at 10:00 pm" now gives the live time when there is one ("10:03 pm (timetable 10:00 pm)").
+- A Sandringham train to Southern Cross was labelled "Alamein line" on station boards. Trains ending in the city no longer get another line's name.
+- Tapping a tram with no GPS on a stop board opens the tram already on the map, instead of a second estimate somewhere else.
+- Trams with no stop list now still say how late they are, and say once (not twice) that the stops aren't published.
+- Plainer wording: "not the kind of tram the timetable listed" instead of a note about allocation and verification, and the warning box is headed "Heads up" rather than "Data quality".
 
 ### v1.103.456 · Guessed addresses go to the right page
 <sub>6 December 2026</sub>
