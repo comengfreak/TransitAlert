@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 508 entries, up to version 1.103.449. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 509 entries, up to version 1.103.450. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 84 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 85 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 508 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.450 · Plan from or to any stop on the map
+<sub>6 December 2026</sub>
+
+- Tram and bus stops on the map now have Plan from here and Plan to here, and stations have Plan to here as well as Plan from here.
+- Disruptions: an incident happening now shows when it was last updated ("updated 12 min ago"), so you can tell a fresh notice from an old one.
 
 ### v1.103.449 · Auckland boards say where the service is going
 <sub>6 December 2026</sub>
