@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 529 entries, up to version 1.103.470. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 530 entries, up to version 1.103.471. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 105 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 529 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.471 · Geelong and Shepparton bus notices stay with their riders
+<sub>7 December 2026</sub>
+
+- "All bus routes" in your alert settings means Melbourne's buses, and now says so. This morning a Geelong route 23 diversion and a Shepparton stop closure were aimed at everyone on the default settings. A town's bus notices now go only to riders who picked that route.
+- V/Line's times read the way you'd say them: "the 9:40am Southern Cross to Traralgon", not "09:40am".
 
 ### v1.103.470 · Easier-to-read notice link on the coach card
 <sub>7 December 2026</sub>
