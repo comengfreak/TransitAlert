@@ -53,6 +53,7 @@
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.470** | 7 Dec 2026 | Easier-to-read notice link on the coach card |
 | **1.103.469** | 7 Dec 2026 | Alerts reach the right riders and finish their sentences |
 | **1.103.468** | 7 Dec 2026 | Cancellation alerts name the train |
 | **1.103.467** | 7 Dec 2026 | Alerts say what actually happened |
@@ -63,7 +64,6 @@
 | **1.103.462** | 7 Dec 2026 | V/Line coach works show up in your trip |
 | **1.103.461** | 7 Dec 2026 | Replacement buses start where the trains stop |
 | **1.103.460** | 7 Dec 2026 | Tap any train near you |
-| **1.103.459** | 6 Dec 2026 | Replacement buses show up in your trip |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
