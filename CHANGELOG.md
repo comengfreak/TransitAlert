@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 527 entries, up to version 1.103.468. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 528 entries, up to version 1.103.469. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [1–7 December 2026](changelog/2026-12-01.md) | 103 |
+| [1–7 December 2026](changelog/2026-12-01.md) | 104 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
 | [8–14 November 2026](changelog/2026-11-08.md) | 42 |
@@ -19,6 +19,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 527 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 1–7 December 2026
+
+### v1.103.469 · Alerts reach the right riders and finish their sentences
+<sub>7 December 2026</sub>
+
+- Some PTV notices come with no route attached, like "Due to heavy traffic, Route 477 services are experiencing delays". They went to everyone following network-wide notices, titled "Network". They now go to the route or V/Line line the notice names, under its name.
+- Alerts no longer stop mid-sentence at "Select services may…". They show whole sentences, and Metro's stock lines are shorter: "Some trains may start or end part-way", "Trains may wait at stations or between them".
+- Bus diversions read "buses are diverting and won't stop at …" instead of PTV's "services is doing a diversion and will not servicing stops".
+- The 40-minute reminder for City Loop changes says "No City Loop in 40 min", not "Works start".
+- The service panel no longer risks saying "line line" after a train line's name.
 
 ### v1.103.468 · Cancellation alerts name the train
 <sub>7 December 2026</sub>
