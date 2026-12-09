@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 538 entries, up to version 1.103.479. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 541 entries, up to version 1.103.482. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 8 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 11 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -20,6 +20,24 @@ Every TransitAlert update since the first commit on 13 April 2026: 538 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.482 · Up and down tracks for the Sandringham, Werribee and Williamstown line at Southern Cross; every line on Delays
+<sub>9 December 2026</sub>
+
+- Live map: through Southern Cross the pink line's up and down tracks sat on top of each other on one track. They now run side by side on the two Through Suburban tracks, with Frankston beside them.
+- Delays right now: every row has its line's colour, and the Trains and V/Line tabs list every line, with the quiet ones at the bottom as "No live trains" instead of missing.
+
+### v1.103.481 · Alerts look like real phone notifications, even with the app open; a calmer Plan a trip
+<sub>9 December 2026</sub>
+
+- In the iPhone and Android apps, an alert that arrives while TransitAlert is open now shows as a normal phone notification (it was a plain grey pop-up). Tap it to open what it's about.
+- "Send me a test notification" now sends it after 10 seconds, so you can lock your phone and see it arrive the way real alerts do.
+- Plan a trip: the options are quieter and easier to read. Plain labels ("Travel by", "Avoid riding through", "Which train", "Metro or V/Line"), no outlined pills or ON/OFF badges, and the option you've picked is filled in with a tick.
+
+### v1.103.480 · A bus waiting at your stop no longer flips to "already passed"
+<sub>9 December 2026</sub>
+
+- Following a bus, tram or train, a late one sitting near your stop could flip between "This bus has already passed" and "At your stop now" as its GPS position wandered (a 630 at Begonia Rd/Gardenvale Rd). It now only says passed once it has moved on towards the next stop.
 
 ### v1.103.479 · Notifications one tap away; the Werribee, Williamstown and Sandringham line joined up at Southern Cross
 <sub>9 December 2026</sub>

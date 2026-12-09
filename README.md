@@ -57,6 +57,9 @@ The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join th
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.482** | 9 Dec 2026 | Up and down tracks for the Sandringham, Werribee and Williamstown line at Southern Cross; every line on Delays |
+| **1.103.481** | 9 Dec 2026 | Alerts look like real phone notifications, even with the app open; a calmer Plan a trip |
+| **1.103.480** | 9 Dec 2026 | A bus waiting at your stop no longer flips to "already passed" |
 | **1.103.479** | 9 Dec 2026 | Notifications one tap away; the Werribee, Williamstown and Sandringham line joined up at Southern Cross |
 | **1.103.478** | 9 Dec 2026 | Metro lines run through Southern Cross's real platforms; iPhone notifications switched on |
 | **1.103.477** | 9 Dec 2026 | Trains stay on the line through the city; no install card in the app |
@@ -65,9 +68,6 @@ The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join th
 | **1.103.474** | 9 Dec 2026 | The Overland on the boards, every country platform at Southern Cross |
 | **1.103.473** | 9 Dec 2026 | A clearer next step when no reset email arrives |
 | **1.103.472** | 9 Dec 2026 | The iPhone app keeps clear of the Dynamic Island |
-| **1.103.471** | 7 Dec 2026 | Geelong and Shepparton bus notices stay with their riders |
-| **1.103.470** | 7 Dec 2026 | Easier-to-read notice link on the coach card |
-| **1.103.469** | 7 Dec 2026 | Alerts reach the right riders and finish their sentences |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
