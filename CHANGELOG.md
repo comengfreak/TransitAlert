@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 541 entries, up to version 1.103.482. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 542 entries, up to version 1.103.483. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 11 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 12 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -20,6 +20,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 541 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.483 · Late buses stay on the board until they reach your stop; followed buses stay on the road
+<sub>9 December 2026</sub>
+
+- A late bus no longer disappears from the board once its timetable time passes. If its live GPS shows it hasn't reached your stop yet, it stays listed as "Running late · still on its way, about 600 m away".
+- Trams and buses with no live time yet stayed on the board for only 90 seconds after their timetable time. They now stay as long as they could still be coming (10 minutes), matching the rest of the app.
+- Following a bus or tram, its route line used to be cut at the nearest corner of the road, which on long straight roads could be hundreds of metres away. It then drew a straight line through houses to the bus. It's now cut at the bus's spot on the road.
 
 ### v1.103.482 · Up and down tracks for the Sandringham, Werribee and Williamstown line at Southern Cross; every line on Delays
 <sub>9 December 2026</sub>

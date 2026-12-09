@@ -57,6 +57,7 @@ The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join th
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.483** | 9 Dec 2026 | Late buses stay on the board until they reach your stop; followed buses stay on the road |
 | **1.103.482** | 9 Dec 2026 | Up and down tracks for the Sandringham, Werribee and Williamstown line at Southern Cross; every line on Delays |
 | **1.103.481** | 9 Dec 2026 | Alerts look like real phone notifications, even with the app open; a calmer Plan a trip |
 | **1.103.480** | 9 Dec 2026 | A bus waiting at your stop no longer flips to "already passed" |
@@ -67,7 +68,6 @@ The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join th
 | **1.103.475** | 9 Dec 2026 | Southern Cross platform tracks joined up, and a tidier phone menu |
 | **1.103.474** | 9 Dec 2026 | The Overland on the boards, every country platform at Southern Cross |
 | **1.103.473** | 9 Dec 2026 | A clearer next step when no reset email arrives |
-| **1.103.472** | 9 Dec 2026 | The iPhone app keeps clear of the Dynamic Island |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
