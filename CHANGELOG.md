@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 532 entries, up to version 1.103.473. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 536 entries, up to version 1.103.477. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 2 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 6 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -20,6 +20,31 @@ Every TransitAlert update since the first commit on 13 April 2026: 532 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.477 · Trains stay on the line through the city; no install card in the app
+<sub>9 December 2026</sub>
+
+- In the city the train lines follow the track diagram's lanes, which can sit a little way from the track the trains' GPS follows. Trains just past that distance were left at their raw position and slid across corners. They now stay on their line, and Mernda trains use the Clifton Hill line's lanes through the Loop, which they share.
+- The iPhone and Android apps no longer show the "Use TransitAlert like an app: Add to Home Screen" card. It's only for Safari.
+
+### v1.103.476 · Metro tracks at Southern Cross back on the track diagram
+<sub>9 December 2026</sub>
+
+- 1.103.475 moved the Metro lines at Southern Cross towards the surveyed tracks, but that bent them out of line and made them hard to follow. They're back on the city track diagram's lanes, one per group of lines, the same as the Track map. The country platform tracks and the phone menu from 1.103.475 stay.
+
+### v1.103.475 · Southern Cross platform tracks joined up, and a tidier phone menu
+<sub>9 December 2026</sub>
+
+- The ten country platform tracks now join the V/Line lines they fan out from, instead of starting in mid-air.
+- On phones the menu is now a floating panel clear of the status bar, notch or Dynamic Island and the home bar, a little narrower, with rounded corners. Everything in it is the same, and it still scrolls to the bottom.
+
+### v1.103.474 · The Overland on the boards, every country platform at Southern Cross
+<sub>9 December 2026</sub>
+
+- The Overland, Journey Beyond's Melbourne–Adelaide train, now shows on the boards at Southern Cross, North Shore (Geelong), Ararat, Stawell, Horsham, Dimboola and Nhill, as a regional train rather than V/Line. It runs four days a week: to Adelaide on Mondays and Fridays, to Melbourne on Thursdays and Sundays. The times come from Journey Beyond's published timetable, with no live tracking. Book with Journey Beyond: myki isn't accepted.
+- Dimboola and Nhill only have coach stops in PTV's data, so the Overland is listed on the coach stop's board, with a note that it boards at the station. The coaches to Ararat for train connections still show beside it.
+- At Southern Cross the map now draws all ten terminating tracks at the country platforms (1–8) to their buffer stops, instead of one line that stopped short.
+- The heritage page lists Steamrail's next trips: Tocumwal Trekker (23 January), Diesel Rail & Sail (21 February), Diesel Eureka Express (6 March) and the Bendigo Easter Festival train (28 March).
 
 ### v1.103.473 · A clearer next step when no reset email arrives
 <sub>9 December 2026</sub>

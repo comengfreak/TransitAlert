@@ -57,6 +57,10 @@ The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join th
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.477** | 9 Dec 2026 | Trains stay on the line through the city; no install card in the app |
+| **1.103.476** | 9 Dec 2026 | Metro tracks at Southern Cross back on the track diagram |
+| **1.103.475** | 9 Dec 2026 | Southern Cross platform tracks joined up, and a tidier phone menu |
+| **1.103.474** | 9 Dec 2026 | The Overland on the boards, every country platform at Southern Cross |
 | **1.103.473** | 9 Dec 2026 | A clearer next step when no reset email arrives |
 | **1.103.472** | 9 Dec 2026 | The iPhone app keeps clear of the Dynamic Island |
 | **1.103.471** | 7 Dec 2026 | Geelong and Shepparton bus notices stay with their riders |
@@ -64,10 +68,6 @@ The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join th
 | **1.103.469** | 7 Dec 2026 | Alerts reach the right riders and finish their sentences |
 | **1.103.468** | 7 Dec 2026 | Cancellation alerts name the train |
 | **1.103.467** | 7 Dec 2026 | Alerts say what actually happened |
-| **1.103.466** | 7 Dec 2026 | Frankston line no longer says buses replace trains while trains run |
-| **1.103.465** | 7 Dec 2026 | Guessed addresses go straight to the right page |
-| **1.103.464** | 7 Dec 2026 | Disruptions say what changes tonight, and V/Line coaches are coaches |
-| **1.103.463** | 7 Dec 2026 | Works with a break in the middle stop showing during the break |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
