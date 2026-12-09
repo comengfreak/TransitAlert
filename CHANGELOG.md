@@ -1,12 +1,12 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 536 entries, up to version 1.103.477. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 538 entries, up to version 1.103.479. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 6 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 8 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -20,6 +20,21 @@ Every TransitAlert update since the first commit on 13 April 2026: 536 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.479 · Notifications one tap away; the Werribee, Williamstown and Sandringham line joined up at Southern Cross
+<sub>9 December 2026</sub>
+
+- Notifications now have their own entry in the menu, next to Settings, and open straight to the notification settings.
+- When notifications are off, a big "Turn on notifications" button sits at the top of them. If the iPhone is blocking them, a button opens TransitAlert's page in iPhone Settings.
+- With notifications on, "Send me a test notification" sends one to your phone straight away, so you can check they arrive with the app closed.
+- The pink Werribee, Williamstown and Sandringham line had a 40 m gap in the middle of Southern Cross. It now runs unbroken along the platform.
+- Get the app: big buttons for the Android app on Google Play and the iPhone app beta on TestFlight. The Android app file for phones without Play is rebuilt from the current app (it was months old).
+
+### v1.103.478 · Metro lines run through Southern Cross's real platforms; iPhone notifications switched on
+<sub>9 December 2026</sub>
+
+- Through Southern Cross the Metro lines curved across the station, up to 90 m from the real tracks, so trains on platforms 9 to 14 sat beside the lines. Each line now runs straight along its own real track (the Through Suburban tracks and the three City Loop tracks), in the same order as the track diagram, and joins the diagram again either side of the station.
+- Notifications in the iPhone app can now be turned on. The server was missing Apple's notification key, which gave "App notifications aren't set up on the server yet".
 
 ### v1.103.477 · Trains stay on the line through the city; no install card in the app
 <sub>9 December 2026</sub>

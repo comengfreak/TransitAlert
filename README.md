@@ -51,12 +51,14 @@
 
 ## iPhone beta
 
-The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join the beta](https://testflight.apple.com/join/KkPm6WMd) (iPhone, 25 places). It opens TransitAlert in the app, with the live map, departures, alerts and saved stops. Home Screen widgets, the trip Live Activity on the Lock Screen and Dynamic Island, and the Apple Watch app are coming in the next beta builds.
+The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join the beta](https://testflight.apple.com/join/KkPm6WMd) (iPhone, 25 places). It opens TransitAlert in the app, with the live map, departures, alerts and saved stops. Notifications work in the app (turn them on from the menu, then send yourself a test). Home Screen widgets, the trip Live Activity on the Lock Screen and Dynamic Island, and the Apple Watch app are coming in the next beta builds.
 
 ## Latest updates
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.479** | 9 Dec 2026 | Notifications one tap away; the Werribee, Williamstown and Sandringham line joined up at Southern Cross |
+| **1.103.478** | 9 Dec 2026 | Metro lines run through Southern Cross's real platforms; iPhone notifications switched on |
 | **1.103.477** | 9 Dec 2026 | Trains stay on the line through the city; no install card in the app |
 | **1.103.476** | 9 Dec 2026 | Metro tracks at Southern Cross back on the track diagram |
 | **1.103.475** | 9 Dec 2026 | Southern Cross platform tracks joined up, and a tidier phone menu |
@@ -66,8 +68,6 @@ The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join th
 | **1.103.471** | 7 Dec 2026 | Geelong and Shepparton bus notices stay with their riders |
 | **1.103.470** | 7 Dec 2026 | Easier-to-read notice link on the coach card |
 | **1.103.469** | 7 Dec 2026 | Alerts reach the right riders and finish their sentences |
-| **1.103.468** | 7 Dec 2026 | Cancellation alerts name the train |
-| **1.103.467** | 7 Dec 2026 | Alerts say what actually happened |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
