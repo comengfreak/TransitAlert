@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://transit-alert.com"><img alt="Open the web app" src="https://img.shields.io/badge/Open%20the%20app-transit--alert.com-16B4E8?style=for-the-badge"></a>
   <a href="https://transit-alert.com/play?from=github"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Download-1FA34A?style=for-the-badge&logo=googleplay&logoColor=white"></a>
-  <img alt="iPhone app: coming soon" src="https://img.shields.io/badge/iPhone-Coming%20soon-555555?style=for-the-badge&logo=apple&logoColor=white">
+  <a href="https://testflight.apple.com/join/KkPm6WMd"><img alt="iPhone beta on TestFlight" src="https://img.shields.io/badge/iPhone-TestFlight%20beta-0D96F6?style=for-the-badge&logo=apple&logoColor=white"></a>
   <a href="https://www.instagram.com/transit.alert/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@transit.alert-F178AF?style=for-the-badge&logo=instagram&logoColor=white"></a>
 </p>
 
@@ -49,10 +49,16 @@
 
 **♿ For everyone.** Step-free routes, lift outages, low-floor tram stops, stop details from riders' own reports, Simple mode, full keyboard and screen reader support, large tap targets, and nine languages: English, 简体中文, 繁體中文, Tiếng Việt, Ελληνικά, Italiano, हिन्दी, Español and Français.
 
+## iPhone beta
+
+The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join the beta](https://testflight.apple.com/join/KkPm6WMd) (iPhone, 25 places). It opens TransitAlert in the app, with the live map, departures, alerts and saved stops. Home Screen widgets, the trip Live Activity on the Lock Screen and Dynamic Island, and the Apple Watch app are coming in the next beta builds.
+
 ## Latest updates
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.473** | 9 Dec 2026 | A clearer next step when no reset email arrives |
+| **1.103.472** | 9 Dec 2026 | The iPhone app keeps clear of the Dynamic Island |
 | **1.103.471** | 7 Dec 2026 | Geelong and Shepparton bus notices stay with their riders |
 | **1.103.470** | 7 Dec 2026 | Easier-to-read notice link on the coach card |
 | **1.103.469** | 7 Dec 2026 | Alerts reach the right riders and finish their sentences |
@@ -62,8 +68,6 @@
 | **1.103.465** | 7 Dec 2026 | Guessed addresses go straight to the right page |
 | **1.103.464** | 7 Dec 2026 | Disruptions say what changes tonight, and V/Line coaches are coaches |
 | **1.103.463** | 7 Dec 2026 | Works with a break in the middle stop showing during the break |
-| **1.103.462** | 7 Dec 2026 | V/Line coach works show up in your trip |
-| **1.103.461** | 7 Dec 2026 | Replacement buses start where the trains stop |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
