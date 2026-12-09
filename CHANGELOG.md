@@ -5,12 +5,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 548 entries, 
 ## Milestones
 
 - **13 April 2026**: First commit.
+- **22 September 2026**: Google Play developer account verified.
 - **30 October 2026**: Android beta: the first app download (version 1.102).
+- **3 November 2026**: Google Play accepts TransitAlert for production.
+- **6 November 2026**: TransitAlert's Google Play listing gets its content rating and goes live.
 - **7 November 2026**: Work on the iPhone app starts.
-- **22 November 2026**: Android app submitted to Google Play.
+- **22 November 2026**: New Google Play listing and screenshots.
 - **29 November 2026**: Apple developer account set up, ready for the App Store.
 - **8 December 2026**: iPhone beta sent to Apple for TestFlight review.
-- **9 December 2026**: iPhone beta open to testers on TestFlight, with notifications switched on.
+- **9 December 2026**: iPhone beta open to testers on TestFlight, with notifications, widgets, the Live Activity and an Apple Watch app.
 
 ## Every week and month
 
