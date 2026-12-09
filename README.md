@@ -51,23 +51,27 @@
 
 ## iPhone beta
 
-The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join the beta](https://testflight.apple.com/join/KkPm6WMd) (iPhone, 25 places). It opens TransitAlert in the app, with the live map, departures, alerts and saved stops. Notifications work in the app (turn them on from the menu, then send yourself a test). Home Screen widgets, the trip Live Activity on the Lock Screen and Dynamic Island, and the Apple Watch app are coming in the next beta builds.
+The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join the beta](https://testflight.apple.com/join/KkPm6WMd) (iPhone, 25 places). It opens TransitAlert in the app, with the live map, departures, alerts and saved stops. Notifications work in the app (turn them on from the menu, then send yourself a test). The latest beta builds also include Home Screen widgets, your trip as a Live Activity on the Lock Screen and in the Dynamic Island (next station and stops left), and an Apple Watch app.
+
+### Apple Watch
+
+The Watch app shows the next services at your saved stops, synced from your iPhone. It loads departures straight from transit-alert.com, so it keeps working on the Watch's own Wi-Fi or cellular when your phone isn't nearby. Watch face complications and the Smart Stack show the next service at a saved stop, and on watchOS the trip Live Activity appears in the Smart Stack too. The Watch app is still in beta, so tell us if something looks wrong.
 
 ## Latest updates
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.489** | 9 Dec 2026 | On your locked bus, the trip says where to get off; your stops stand out on the map |
+| **1.103.488** | 9 Dec 2026 | Shorter arriving alerts; no "you might miss this one" once you're at the stop |
+| **1.103.487** | 9 Dec 2026 | Your trip: no stations dropped early, the bus bay, and Plan a trip shows the trip you're on |
+| **1.103.486** | 9 Dec 2026 | iPhone Live Activity and Dynamic Island show your trip again; the journey card says when you're at a platform |
+| **1.103.485** | 9 Dec 2026 | "Your train is arriving, 2 stops away", a follow-my-vehicle button, and more rider reports |
+| **1.103.484** | 9 Dec 2026 | Delays: the whole network at a glance |
 | **1.103.483** | 9 Dec 2026 | Late buses stay on the board until they reach your stop; followed buses stay on the road |
 | **1.103.482** | 9 Dec 2026 | Up and down tracks for the Sandringham, Werribee and Williamstown line at Southern Cross; every line on Delays |
 | **1.103.481** | 9 Dec 2026 | Alerts look like real phone notifications, even with the app open; a calmer Plan a trip |
 | **1.103.480** | 9 Dec 2026 | A bus waiting at your stop no longer flips to "already passed" |
 | **1.103.479** | 9 Dec 2026 | Notifications one tap away; the Werribee, Williamstown and Sandringham line joined up at Southern Cross |
-| **1.103.478** | 9 Dec 2026 | Metro lines run through Southern Cross's real platforms; iPhone notifications switched on |
-| **1.103.477** | 9 Dec 2026 | Trains stay on the line through the city; no install card in the app |
-| **1.103.476** | 9 Dec 2026 | Metro tracks at Southern Cross back on the track diagram |
-| **1.103.475** | 9 Dec 2026 | Southern Cross platform tracks joined up, and a tidier phone menu |
-| **1.103.474** | 9 Dec 2026 | The Overland on the boards, every country platform at Southern Cross |
-| **1.103.473** | 9 Dec 2026 | A clearer next step when no reset email arrives |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

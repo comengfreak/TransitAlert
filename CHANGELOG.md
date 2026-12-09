@@ -1,12 +1,22 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 542 entries, up to version 1.103.483. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 548 entries, up to version 1.103.489. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+
+## Milestones
+
+- **13 April 2026**: First commit.
+- **30 October 2026**: Android beta: the first app download (version 1.102).
+- **7 November 2026**: Work on the iPhone app starts.
+- **22 November 2026**: Android app submitted to Google Play.
+- **29 November 2026**: Apple developer account set up, ready for the App Store.
+- **8 December 2026**: iPhone beta sent to Apple for TestFlight review.
+- **9 December 2026**: iPhone beta open to testers on TestFlight, with notifications switched on.
 
 ## Every week and month
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 12 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 18 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -20,6 +30,51 @@ Every TransitAlert update since the first commit on 13 April 2026: 542 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.489 · On your locked bus, the trip says where to get off; your stops stand out on the map
+<sub>9 December 2026</sub>
+
+- Locked onto a bus and on it? Once it leaves the departure board, the trip card says "Get off at Confait Ct/Telford Dr". It no longer says the next bus is in 33 minutes or that your bus has gone.
+- Bus and tram stops now sit above the journey line, and the stops where you get on and off are drawn larger in yellow.
+- Your own location dot sits above the journey line.
+
+### v1.103.488 · Shorter arriving alerts; no "you might miss this one" once you're at the stop
+<sub>9 December 2026</sub>
+
+- Arriving alerts fit on a lock screen: "🚌 839 in 4 min" then "Berwick Station · 8:42 pm", with the right icon for a bus, tram or train.
+- Once you're at the stop for your next leg, the trip card no longer warns that you might miss the bus you locked, even as it pulls in.
+
+### v1.103.487 · Your trip: no stations dropped early, the bus bay, and Plan a trip shows the trip you're on
+<sub>9 December 2026</sub>
+
+- The trip card no longer skips a station early. When the live feed jumped a stop ahead, it read "Between Hallam → Berwick" while the train hadn't reached Narre Warren yet. The train's GPS now decides.
+- On a phone the trip card takes about half the screen at most, so your train stays in view above it.
+- Open Plan a trip with a trip under way and it's at the top, with Show on map and End trip.
+- A bus leg shows its interchange bay where the timetable says which one ("Berwick Station · Bay G").
+- Already on your locked bus? No more "you might miss this one". If it left without you, it says you've missed it and shows the next one.
+- During works where trains start and end at South Yarra, outbound Pakenham and Cranbourne trains show South Yarra as their start instead of Sunbury.
+
+### v1.103.486 · iPhone Live Activity and Dynamic Island show your trip again; the journey card says when you're at a platform
+<sub>9 December 2026</sub>
+
+- A journey started in Plan a trip locked onto the train by PTV's run number, which the live feed never matches. So the Live Activity and Dynamic Island said "Live updates unavailable" for the whole trip, with no next station or stops left. It now follows the train you locked onto.
+- While your train sits at a platform, the journey card says "Now at Caulfield · 4 stops to Berwick" instead of "Between" two stations. Moving, it adds how many stops to go.
+
+### v1.103.485 · "Your train is arriving, 2 stops away", a follow-my-vehicle button, and more rider reports
+<sub>9 December 2026</sub>
+
+- On a journey or with Remind me set, you now get "Your Frankston train is arriving" about 3 minutes out, with how many stops away it is and the platform.
+- On iPhone, the Live Activity moves to the next station as soon as your train passes one, even with the phone locked. It also shows how many stops are left.
+- A new yellow button beside the GPS button follows the vehicle you're on: your journey's train, the one you're following, or the train or tram your GPS puts you on. The GPS button still shows where you are, so on foot it works as before.
+- Ride stamps now need you to be moving with the vehicle, so you can't stamp a train from the platform before you get on.
+- More things to report on board, in clear groups: skipping stops, standing room only, broken seats or windows, Myki readers not working, medical emergencies, no announcements, lifts out of order, and Authorised Officers checking tickets, getting on or helping passengers. Always travel with a valid ticket: top up before you go and ask staff if you're unsure.
+- Sharing a journey once you're on board now sends a link that follows your actual train, tram or bus live.
+- The X'Trapolis destination sign spells the words out ("FLINDERS STREET VIA LOOP") and scrolls them, like the real sign. Thanks Lachlan for the draft.
+
+### v1.103.484 · Delays: the whole network at a glance
+<sub>9 December 2026</sub>
+
+- Delays right now opens with every mode side by side (trains, trams, buses, V/Line, each with how many are within 5 minutes of the timetable) and the five most delayed lines and routes across all of them. Tap one to jump to its list.
 
 ### v1.103.483 · Late buses stay on the board until they reach your stop; followed buses stay on the road
 <sub>9 December 2026</sub>
