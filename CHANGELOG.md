@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 601 entries, up to version 1.103.542. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 602 entries, up to version 1.103.543. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 601 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 71 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 72 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 601 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.543 · Your phone finds the tram when nothing else can
+<sub>11 December 2026</sub>
+
+- Some trams late at night send no GPS and can't be placed by TramTracker or PTV, so the iPhone trip display sat on Waiting for live stops. While a trip display is running and the app is open, your phone's location now helps: once you're moving at tram speed, TransitAlert works out which service you're on and follows its stop times for the rest of the trip, even after you lock the phone.
+- Your location is only sent during a trip you started, only with the permission you already gave for Near me, and is kept in memory for that trip only. It's never stored.
+- Trips planned in Plan a trip also fall back to the service you picked, if the tram itself can't be found.
 
 ### v1.103.542 · Trams to Royal Children's Hospital get their stops
 <sub>11 December 2026</sub>
