@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 573 entries, up to version 1.103.514. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 575 entries, up to version 1.103.516. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 573 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 43 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 45 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,17 @@ Every TransitAlert update since the first commit on 13 April 2026: 573 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.516 · Say what the Authorised Officers are doing, and if they were rough
+<sub>10 December 2026</sub>
+
+- On a train, tram or bus, "What's happening?" now also has "Authorised Officers writing fines" and "Authorised Officers being rude or rough".
+- Picking or seeing "rude or rough" reminds you officers must show their ID card if you ask, and links to how to complain or challenge a fine.
+
+### v1.103.515 · Ride safe on tram and bus trips too
+<sub>10 December 2026</sub>
+
+- The Ride safe reminders only showed on trips with a train in them, so a tram-only trip (where looking for cars before stepping off matters most) had none. They now show on every trip.
 
 ### v1.103.514 · Late trams stay on the board until they reach your stop
 <sub>10 December 2026</sub>

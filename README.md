@@ -61,6 +61,8 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.516** | 10 Dec 2026 | Say what the Authorised Officers are doing, and if they were rough |
+| **1.103.515** | 10 Dec 2026 | Ride safe on tram and bus trips too |
 | **1.103.514** | 10 Dec 2026 | Late trams stay on the board until they reach your stop |
 | **1.103.513** | 10 Dec 2026 | Locked trams show their stops; the filters match the buttons |
 | **1.103.512** | 10 Dec 2026 | EDI Comeng destination sign redrawn from real photos |
@@ -70,8 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.508** | 10 Dec 2026 | SmartTrack named when bus tracking is down |
 | **1.103.507** | 10 Dec 2026 | Bus tracking down since 7:20am, said everywhere |
 | **1.103.506** | 10 Dec 2026 | Live buses down: caught with fewer trips listed too |
-| **1.103.505** | 10 Dec 2026 | Live buses down: said even when the feed keeps ticking |
-| **1.103.504** | 10 Dec 2026 | Says when live buses are down; coaches are coaches |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
