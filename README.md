@@ -61,17 +61,17 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.542** | 11 Dec 2026 | Trams to Royal Children's Hospital get their stops |
+| **1.103.541** | 11 Dec 2026 | Late-night trips follow tonight's tram, every time |
+| **1.103.540** | 11 Dec 2026 | Late-night trips follow tonight's tram |
+| **1.103.539** | 11 Dec 2026 | Stops for trams without GPS, take two |
+| **1.103.538** | 11 Dec 2026 | Trams without GPS get their stops more reliably |
+| **1.103.537** | 11 Dec 2026 | iPhone trip display keeps going when the tram has no GPS |
 | **1.103.536** | 11 Dec 2026 | More trams on the map when their GPS is missing |
 | **1.103.535** | 10 Dec 2026 | Type a tram number and it's found |
 | **1.103.534** | 10 Dec 2026 | Platform screens are quicker to set up |
 | **1.103.533** | 10 Dec 2026 | Already on board? Tap I'm on this. And cast the screens to a TV |
 | **1.103.532** | 10 Dec 2026 | Steamrail tours in your calendar |
-| **1.103.531** | 10 Dec 2026 | Nearby stops on your Apple Watch |
-| **1.103.530** | 10 Dec 2026 | Your starred vehicles on Apple Watch, and fairer V/Line uptime |
-| **1.103.529** | 10 Dec 2026 | The Status page lists past live tracking outages |
-| **1.103.528** | 10 Dec 2026 | A “My vehicles” widget for your starred trains, trams and buses |
-| **1.103.527** | 10 Dec 2026 | Shared links say what they are |
-| **1.103.526** | 10 Dec 2026 | A welcome email when you get Premium |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

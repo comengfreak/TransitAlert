@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 595 entries, up to version 1.103.536. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 601 entries, up to version 1.103.542. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 595 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 65 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 71 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,39 @@ Every TransitAlert update since the first commit on 13 April 2026: 595 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.542 · Trams to Royal Children's Hospital get their stops
+<sub>11 December 2026</sub>
+
+- TramTracker writes Royal Children's Hospital and PTV writes Royal Childrens Hospital, so trams without GPS heading there were never matched to their service. An apostrophe no longer matters.
+
+### v1.103.541 · Late-night trips follow tonight's tram, every time
+<sub>11 December 2026</sub>
+
+- 1.103.540 fixed some late-night trips but sent others to last night's tram. The lock screen now uses whichever day's service is actually running now.
+
+### v1.103.540 · Late-night trips follow tonight's tram
+<sub>11 December 2026</sub>
+
+- PTV reuses service numbers every day, so after midnight a trip locked in Plan a trip could show tomorrow night's tram on the iPhone lock screen. It now uses tonight's.
+
+### v1.103.539 · Stops for trams without GPS, take two
+<sub>11 December 2026</sub>
+
+- The match added in 1.103.538 only looked at trams that had already passed nearby, so most trams without GPS still had no stops. It now looks at the trams due around the time TramTracker gives.
+
+### v1.103.538 · Trams without GPS get their stops more reliably
+<sub>11 December 2026</sub>
+
+- A tram placed from TramTracker is now matched to its service by the stop it's due at next and when, not just roughly where it should be. Route 64 trams running off timetable showed no stops, and the iPhone lock screen sat on Waiting for live stops.
+- When only the timetable is known for your tram, the lock screen says Timetabled times instead of Live updates unavailable, and still shows your stops and arrival time.
+
+### v1.103.537 · iPhone trip display keeps going when the tram has no GPS
+<sub>11 December 2026</sub>
+
+- On iPhone, the trip display on the lock screen and Dynamic Island said Live updates unavailable and Waiting for live stops for the whole trip when your tram wasn't sending GPS, which most of route 16 wasn't on 10 December. It now follows the tram where TramTracker places it, with its next stop and when you get to yours.
+- If the tram can't be placed at all but you locked onto it in Plan a trip, it uses that service's own stop times from PTV, live where PTV has them.
+- The Dynamic Island's title now reads Tram 64 instead of being cut off at Tram…
 
 ### v1.103.536 · More trams on the map when their GPS is missing
 <sub>11 December 2026</sub>
