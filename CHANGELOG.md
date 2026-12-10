@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 576 entries, up to version 1.103.517. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 577 entries, up to version 1.103.518. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 576 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 46 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 47 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 576 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.518 · Your lock screen shows the rest of your journey
+<sub>10 December 2026</sub>
+
+- The iPhone lock screen and Dynamic Island only knew about the tram or train you were on. They now show what comes next too: "Then: Walk 900 m to Malvern → Train 2:31pm from Malvern (Pakenham line)". When you get off, it says what to do next. Comes with the next iPhone build; it also shows on an Apple Watch's Smart Stack.
+- Trams and buses now say "Next stop" there instead of "Next station".
 
 ### v1.103.517 · The HCMT and EDi Comeng train screens are free
 <sub>10 December 2026</sub>

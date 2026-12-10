@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.518** | 10 Dec 2026 | Your lock screen shows the rest of your journey |
 | **1.103.517** | 10 Dec 2026 | The HCMT and EDi Comeng train screens are free |
 | **1.103.516** | 10 Dec 2026 | Say what the Authorised Officers are doing, and if they were rough |
 | **1.103.515** | 10 Dec 2026 | Ride safe on tram and bus trips too |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.510** | 10 Dec 2026 | Interchanges on the HCMT line diagram |
 | **1.103.509** | 10 Dec 2026 | Siemens destination sign redrawn from real photos |
 | **1.103.508** | 10 Dec 2026 | SmartTrack named when bus tracking is down |
-| **1.103.507** | 10 Dec 2026 | Bus tracking down since 7:20am, said everywhere |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
