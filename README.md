@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.535** | 10 Dec 2026 | Type a tram number and it's found |
 | **1.103.534** | 10 Dec 2026 | Platform screens are quicker to set up |
 | **1.103.533** | 10 Dec 2026 | Already on board? Tap I'm on this. And cast the screens to a TV |
 | **1.103.532** | 10 Dec 2026 | Steamrail tours in your calendar |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.527** | 10 Dec 2026 | Shared links say what they are |
 | **1.103.526** | 10 Dec 2026 | A welcome email when you get Premium |
 | **1.103.525** | 10 Dec 2026 | Favourite trains: "out of Frankston Stabling, starting a run" |
-| **1.103.524** | 10 Dec 2026 | Your lock screen counts down to your tram or train, with delays and disruptions |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

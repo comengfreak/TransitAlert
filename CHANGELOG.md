@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 593 entries, up to version 1.103.534. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 594 entries, up to version 1.103.535. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 593 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 63 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 64 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 593 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.535 · Type a tram number and it's found
+<sub>10 December 2026</sub>
+
+- Searching a tram's fleet number (like 3528) found nothing if Trams were switched off on the map. It now finds the tram whatever the map is showing, and opening it shows it on the map.
+- A tram that isn't running right now still comes up, with its class. Tap it to see where it was last seen.
 
 ### v1.103.534 · Platform screens are quicker to set up
 <sub>10 December 2026</sub>
