@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 611 entries, up to version 1.103.552. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 612 entries, up to version 1.103.553. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 611 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 81 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 82 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 611 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.553 · Late-night help, and no false alarms when you lose signal
+<sub>11 December 2026</sub>
+
+- Planning a trip late at night when nothing's running, or when the best option is a 40-minute walk or a 45-minute wait, the planner now says so and suggests a taxi or rideshare instead of quietly offering the walk.
+- Lose signal mid-trip (a tunnel, a black spot) and your trip card says it's on timetable and last-known times, instead of warning that you've missed your tram or that it's left the board based on data that stopped updating.
 
 ### v1.103.552 · Cast the platform screen from its corner; your trip says which route
 <sub>11 December 2026</sub>
