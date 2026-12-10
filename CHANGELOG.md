@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 548 entries, up to version 1.103.489. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 571 entries, up to version 1.103.512. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 548 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 18 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 41 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,138 @@ Every TransitAlert update since the first commit on 13 April 2026: 548 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.512 · EDI Comeng destination sign redrawn from real photos
+<sub>10 December 2026</sub>
+
+- The EDI Comeng front sign now looks like the real one: pale green LED dots in normal case ("City Loop", "Flinders Street"), not amber capitals. Drawn from 41 photos of the sign Lachlan sent in. Thanks Lachlan!
+- Fleet PIDS has an EDI Comeng "Outside the train" preview with every sign from those photos, "Not In Service" and "Special" included.
+
+### v1.103.511 · Outages shown when zoomed out; the dashed line explained
+<sub>10 December 2026</sub>
+
+- Zoomed out, the map doesn't load buses, so it said "Live" while SmartTrack was down. It now says SmartTrack is down at any zoom, if you have buses switched on.
+- Tap a dashed line on the map (next to the Upfield line, for one) to see what it is: a second way some of that line's trains reach the city. Before, only a mouse hover said so. Lachlan asked.
+
+### v1.103.510 · Interchanges on the HCMT line diagram
+<sub>10 December 2026</sub>
+
+- The HCMT onboard line diagram marks interchanges with a ring, as on the train: Caulfield, Town Hall, Footscray, Sunshine and the rest. Lachlan's idea.
+- The website no longer calls Premium "invite-only". It says where to get it: a one-off A$2 in the Android app.
+
+### v1.103.509 · Siemens destination sign redrawn from real photos
+<sub>10 December 2026</sub>
+
+- The Siemens front sign now looks like the real one: white mixed-case lettering with a soft glow ("Flinders Street", "Flemington Racecourse"), not amber capitals. Drawn from 35 photos of the sign Lachlan sent in.
+- Fleet PIDS has a Siemens "Outside the train" preview with every destination from those photos.
+
+### v1.103.508 · SmartTrack named when bus tracking is down
+<sub>10 December 2026</sub>
+
+- Bus tracking outages now name the system riders know: "SmartTrack bus tracking down since 7:20am" on the map, Disruptions and the Status page.
+
+### v1.103.507 · Bus tracking down since 7:20am, said everywhere
+<sub>10 December 2026</sub>
+
+- Transport Victoria's live bus tracking has been out since about 7:20am: their feed still updates, but with one bus in it instead of about a thousand. The map, Disruptions and the Status page now say when the tracking went down ("Bus tracking down since 7:20am").
+- The Status page counted the bus feed as up because its clock kept ticking. A feed that's on time but nearly empty now counts as down there too.
+
+### v1.103.506 · Live buses down: caught with fewer trips listed too
+<sub>10 December 2026</sub>
+
+- 1.103.505's check waited for 100 running trips, but this morning's bus feed listed only 35 alongside its one bus. It now compares the two: far fewer vehicles than running trips means the tracking is down.
+
+### v1.103.505 · Live buses down: said even when the feed keeps ticking
+<sub>10 December 2026</sub>
+
+- This morning's bus feed kept sending updates with just one bus in them, so 1.103.504's check (a feed that stops updating) didn't catch it. When a live feed lists far more running trips than vehicles, the app now says Transport Victoria's tracking is down.
+
+### v1.103.504 · Says when live buses are down; coaches are coaches
+<sub>10 December 2026</sub>
+
+- This morning Transport Victoria's live bus feed stopped updating. The map just showed no buses, with nothing to say why. Now, when a live feed stops updating, the map and the Delays page say Transport Victoria's live tracking is down and timetables still work.
+- V/Line notices where coaches replace trains are now headed "Coaches replace trains" on the map's alert card and on Disruptions, not "Buses replace trains".
+
+### v1.103.503 · HCMT destination sign matches the real one
+<sub>9 December 2026</sub>
+
+- The HCMT's destination sign on the train card now looks like the one on the train, from Lachlan's recordings: soft green with a glow, the destination first and then "Via Metro Tunnel", each fading up and down in turn. Thanks Lachlan!
+
+### v1.103.502 · One line for a Metro Tunnel closure in alert summaries
+<sub>9 December 2026</sub>
+
+- PTV posts one Metro Tunnel closure as a Sunbury notice and a separate Cranbourne & Pakenham one. Alert summaries now put them together: "Sunbury, Cranbourne & Pakenham — works", and the heading reads "Affected: Sunbury, Cranbourne, Pakenham" without the stray "line".
+
+### v1.103.501 · Plan a trip shows where you are; plainer progress
+<sub>9 December 2026</sub>
+
+- Plan a trip's map shows you as a blue dot (when location is already allowed), with a Near me button that zooms to you and the nearest station, stop or bay you board at, and says how far it is.
+- Between stops, the train card and your journey now say "just left", "a quarter of the way", "halfway", "most of the way" or "almost there", not "about 40% of the way".
+
+### v1.103.500 · Faster live map and boards
+<sub>9 December 2026</sub>
+
+- Live buses, trains, trams and V/Line no longer wait on Transport Victoria's feed when it's slow. Some map refreshes were taking 5 to 18 seconds. The app now answers straight away with the copy from a few seconds ago while the newest one loads.
+- Departure boards work the same way, so a board no longer stalls for several seconds every time its times are refreshed.
+- Fixed an error on the station and stop screens on iPhone when the screen's keep-awake was released.
+
+### v1.103.499 · Journeys end by themselves when you arrive
+<sub>9 December 2026</sub>
+
+- A journey that finishes with a walk now ends on its own when you reach the end of that walk, instead of waiting for you to tap End.
+- The purple bus interchange screen keeps the station's trains on screen at the bottom, and only lettered bays (Bay A, Bay G) open in that look.
+
+### v1.103.498 · "Change here for" only names lines going your way
+<sub>9 December 2026</sub>
+
+- On a city-bound Pakenham train, Caulfield now says "Change here for Frankston", not Cranbourne too: the Cranbourne line split off at Dandenong, behind you. Every interchange works this way, in both directions, and lines that only part ways inside the City Loop or the tunnel aren't counted.
+
+### v1.103.497 · Trip card keeps up with your train: no more next stop behind you
+<sub>9 December 2026</sub>
+
+- A rider at Carnegie was told the next stop was Murrumbeena. The train's reported position can be minutes old, and the card trusted it. Now it only steps back on a fresh position, and once you're on board your own phone's GPS keeps it with you: at a platform it says "Now at Carnegie", and between stations it names the one ahead.
+
+### v1.103.496 · A bus interchange screen like the purple one at Berwick
+<sub>9 December 2026</sub>
+
+- Stop screen has a new look for buses, Bus interchange (purple), modelled on the bay displays at stations like Berwick: route, destination, scheduled and departing times, the clock, and the station's next trains along the bottom.
+- Opening the stop screen for a lettered bay from Near you goes straight to that look, titled with the bay.
+
+### v1.103.495 · Earlier stops go back to where the train started; new iPhone widgets
+<sub>9 December 2026</sub>
+
+- "Show prior stops" goes all the way back to where the train started, through the Metro Tunnel too: a Sunbury-to-Pakenham train lists every stop from Sunbury, even when no timetable for it was found.
+- iPhone beta: two new widgets, Stops grid (your saved stops as tiles, like the Android widget) and Platform screen (a saved station's next train, the way the platform display shows it). They come with the next TestFlight build.
+
+### v1.103.494 · "Change here for Cranbourne and Frankston"; how late sits beside the time
+<sub>9 December 2026</sub>
+
+- A train's stop list names the lines you can change to at each interchange ("Change here for Cranbourne and Frankston" at Caulfield) instead of "Change for other lines".
+- When a train is running late or early, the difference ("+3 min") sits on the left beside each stop's time.
+
+### v1.103.493 · Sunbury, Cranbourne and Pakenham works on one card
+<sub>9 December 2026</sub>
+
+- The three lines run through the Metro Tunnel as one, so works notices covering the same hours now share one disruption card on the map instead of two or three.
+
+### v1.103.492 · Tap a train to open that train; trip card no longer hides under the alert
+<sub>9 December 2026</sub>
+
+- On the departures near you, tapping a train opens that actual train on the map. If it hasn't set off yet, you're told where it's waiting and when it leaves, instead of a timetable popup.
+- "Show live bus on map" opens the bus you locked onto, not whichever one on the route is closest.
+- Arriving alerts name a train by where it's going ("Train to South Yarra in 3 min"), works turnbacks included, not by its line.
+- With a disruption alert showing, the trip card stays below it and at most half the screen. Its header no longer lets the stop list show through while you scroll.
+
+### v1.103.491 · Less flashing when you zoom the map
+<sub>9 December 2026</sub>
+
+- A rider said zooming made the map flash black. While the next zoom level loads, the gaps now show the map's own colour, and more of the old map stays on screen until the new one arrives.
+
+### v1.103.490 · Walks follow the streets, with turns and the real time left
+<sub>9 December 2026</sub>
+
+- Walks on Plan a trip follow footpaths and streets instead of a straight line through people's houses.
+- On the walk you're doing to your destination, the trip card shows the distance left along the streets, when you'll get there, and the next turns ("Turn left onto Gloucester Avenue · 510 m").
 
 ### v1.103.489 · On your locked bus, the trip says where to get off; your stops stand out on the map
 <sub>9 December 2026</sub>
