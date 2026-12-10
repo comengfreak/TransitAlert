@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 594 entries, up to version 1.103.535. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 595 entries, up to version 1.103.536. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 594 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 64 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 65 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 594 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.536 · More trams on the map when their GPS is missing
+<sub>11 December 2026</sub>
+
+- Yarra Trams' GPS feed often misses trams, especially at night. Tonight route 16 showed one tram while seven were running. The app already filled empty routes from TramTracker's stop times; it now does it for every route, so a route with one tram on GPS still shows the rest, marked as estimated.
+- Typing the number of one of those trams finds it too (3528 on route 16 to Kew, for one), marked EST rather than LIVE, and it opens on the map even with Trams switched off.
+- You can tap I'm on this on an estimated tram as well. If its position drops out mid-trip, your trip carries on from the timetable instead of saying you missed it.
 
 ### v1.103.535 · Type a tram number and it's found
 <sub>10 December 2026</sub>
