@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 587 entries, up to version 1.103.528. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 589 entries, up to version 1.103.530. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 587 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 57 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 59 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,18 @@ Every TransitAlert update since the first commit on 13 April 2026: 587 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.530 · Your starred vehicles on Apple Watch, and fairer V/Line uptime
+<sub>10 December 2026</sub>
+
+- The Apple Watch app lists your starred trains, trams and buses under your saved stops: which line each is running on and where, or where it’s parked. Comes with the next iPhone beta build.
+- The Status page stopped logging a 10-minute V/Line “outage” every morning. V/Line’s feed starts about 4:34am on weekdays and just before 6am at weekends, so TransitAlert now waits until then before judging it.
+
+### v1.103.529 · The Status page lists past live tracking outages
+<sub>10 December 2026</sub>
+
+- transit-alert.com/status now shows the last week of live tracking outages: which feed, when it went down and came back, how long it lasted and how it failed. For example, today’s SmartTrack bus outage from 7:20am to 2:56pm, when the feed had almost no buses in it.
+- A feed that drops out every few minutes shows as one outage, and a feed that didn’t restart after its normal overnight pause counts from when it should have restarted, not from the middle of the night. Jury 522 asked for this.
 
 ### v1.103.528 · A “My vehicles” widget for your starred trains, trams and buses
 <sub>10 December 2026</sub>

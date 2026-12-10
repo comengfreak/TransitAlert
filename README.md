@@ -61,6 +61,8 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.530** | 10 Dec 2026 | Your starred vehicles on Apple Watch, and fairer V/Line uptime |
+| **1.103.529** | 10 Dec 2026 | The Status page lists past live tracking outages |
 | **1.103.528** | 10 Dec 2026 | A “My vehicles” widget for your starred trains, trams and buses |
 | **1.103.527** | 10 Dec 2026 | Shared links say what they are |
 | **1.103.526** | 10 Dec 2026 | A welcome email when you get Premium |
@@ -70,8 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.522** | 10 Dec 2026 | A notification when live tracking goes down, and when it's back |
 | **1.103.521** | 10 Dec 2026 | Buses say when SmartTrack is catching up |
 | **1.103.520** | 10 Dec 2026 | Getting the new iPhone build out |
-| **1.103.519** | 10 Dec 2026 | Waypoints along your train, and tidy tram stop names |
-| **1.103.518** | 10 Dec 2026 | Your lock screen shows the rest of your journey |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
