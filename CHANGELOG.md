@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 583 entries, up to version 1.103.524. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 587 entries, up to version 1.103.528. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 583 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 53 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 57 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,28 @@ Every TransitAlert update since the first commit on 13 April 2026: 583 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.528 · A “My vehicles” widget for your starred trains, trams and buses
+<sub>10 December 2026</sub>
+
+- Add the new My vehicles widget to your iPhone home screen or lock screen to see where your starred vehicles are: which line they’re running on and where, or which yard they’re sitting in. Tap one to open it on the map.
+- Needs the next iPhone app update. Open the Fleet page once after updating so the widget knows your favourites.
+
+### v1.103.527 · Shared links say what they are
+<sub>10 December 2026</sub>
+
+- Send someone a trip or a live tram, train or bus and the preview in iMessage, WhatsApp or Messenger now names it: “Follow this Route 86 tram to Bundoora RMIT live” or “Flinders Street → Box Hill”, instead of a generic TransitAlert card.
+- A journey from a street address only shows the suburb in the preview, never the address.
+
+### v1.103.526 · A welcome email when you get Premium
+<sub>10 December 2026</sub>
+
+- Whether you buy Premium on iPhone or Android or someone gives it to you, you get one email saying it's on, what's included, and where to start.
+
+### v1.103.525 · Favourite trains: "out of Frankston Stabling, starting a run"
+<sub>10 December 2026</sub>
+
+- When a train you starred comes out, the notification says where it had been sitting and the run it's starting: "X'Trapolis 2.0 Set 5 is out of Frankston Stabling · Starting a run: Frankston 3:42pm → Flinders Street (Frankston line). First run in 3 days." If it wasn't in a yard, it says what it's running.
 
 ### v1.103.524 · Your lock screen counts down to your tram or train, with delays and disruptions
 <sub>10 December 2026</sub>

@@ -61,6 +61,10 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.528** | 10 Dec 2026 | A “My vehicles” widget for your starred trains, trams and buses |
+| **1.103.527** | 10 Dec 2026 | Shared links say what they are |
+| **1.103.526** | 10 Dec 2026 | A welcome email when you get Premium |
+| **1.103.525** | 10 Dec 2026 | Favourite trains: "out of Frankston Stabling, starting a run" |
 | **1.103.524** | 10 Dec 2026 | Your lock screen counts down to your tram or train, with delays and disruptions |
 | **1.103.523** | 10 Dec 2026 | Tap a train near you to see your platform's next trains |
 | **1.103.522** | 10 Dec 2026 | A notification when live tracking goes down, and when it's back |
@@ -68,10 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.520** | 10 Dec 2026 | Getting the new iPhone build out |
 | **1.103.519** | 10 Dec 2026 | Waypoints along your train, and tidy tram stop names |
 | **1.103.518** | 10 Dec 2026 | Your lock screen shows the rest of your journey |
-| **1.103.517** | 10 Dec 2026 | The HCMT and EDi Comeng train screens are free |
-| **1.103.516** | 10 Dec 2026 | Say what the Authorised Officers are doing, and if they were rough |
-| **1.103.515** | 10 Dec 2026 | Ride safe on tram and bus trips too |
-| **1.103.514** | 10 Dec 2026 | Late trams stay on the board until they reach your stop |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
