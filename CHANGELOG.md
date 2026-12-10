@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 575 entries, up to version 1.103.516. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 576 entries, up to version 1.103.517. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 575 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 45 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 46 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 575 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.517 · The HCMT and EDi Comeng train screens are free
+<sub>10 December 2026</sub>
+
+- Fleet PIDS (the screens inside the trains) was Premium only, behind a sign-in wall. The HCMT and EDi Comeng screens are now free for everyone, live data included, no account needed. The other fleets show a small note instead of a whole-page wall.
+- On iPhone, Fleet PIDS was missing from the menu altogether. It's back, with the two free fleets.
 
 ### v1.103.516 · Say what the Authorised Officers are doing, and if they were rough
 <sub>10 December 2026</sub>
