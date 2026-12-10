@@ -61,17 +61,17 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.524** | 10 Dec 2026 | Your lock screen counts down to your tram or train, with delays and disruptions |
+| **1.103.523** | 10 Dec 2026 | Tap a train near you to see your platform's next trains |
+| **1.103.522** | 10 Dec 2026 | A notification when live tracking goes down, and when it's back |
+| **1.103.521** | 10 Dec 2026 | Buses say when SmartTrack is catching up |
+| **1.103.520** | 10 Dec 2026 | Getting the new iPhone build out |
 | **1.103.519** | 10 Dec 2026 | Waypoints along your train, and tidy tram stop names |
 | **1.103.518** | 10 Dec 2026 | Your lock screen shows the rest of your journey |
 | **1.103.517** | 10 Dec 2026 | The HCMT and EDi Comeng train screens are free |
 | **1.103.516** | 10 Dec 2026 | Say what the Authorised Officers are doing, and if they were rough |
 | **1.103.515** | 10 Dec 2026 | Ride safe on tram and bus trips too |
 | **1.103.514** | 10 Dec 2026 | Late trams stay on the board until they reach your stop |
-| **1.103.513** | 10 Dec 2026 | Locked trams show their stops; the filters match the buttons |
-| **1.103.512** | 10 Dec 2026 | EDI Comeng destination sign redrawn from real photos |
-| **1.103.511** | 10 Dec 2026 | Outages shown when zoomed out; the dashed line explained |
-| **1.103.510** | 10 Dec 2026 | Interchanges on the HCMT line diagram |
-| **1.103.509** | 10 Dec 2026 | Siemens destination sign redrawn from real photos |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

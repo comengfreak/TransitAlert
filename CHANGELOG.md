@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 578 entries, up to version 1.103.519. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 583 entries, up to version 1.103.524. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 578 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 48 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 53 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,34 @@ Every TransitAlert update since the first commit on 13 April 2026: 578 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.524 · Your lock screen counts down to your tram or train, with delays and disruptions
+<sub>10 December 2026</sub>
+
+- Before you're on board, the Live Activity is about catching it: "Catch it at Malvern Rd/Glenferrie Rd", a countdown to when it reaches your stop, and how far off it is ("2 stops away · 4 min late"). Once you're on, it switches to the next stop as before.
+- A late service shows an orange "4 MIN LATE" tag, and a disruption on your route shows underneath ("Route 72: trams diverted"), on the lock screen and in the Dynamic Island.
+- The new look needs the next iPhone beta build; the countdown data starts with this update.
+- On "departures near you", a direction that uses more than one platform lists each train's platform.
+
+### v1.103.523 · Tap a train near you to see your platform's next trains
+<sub>10 December 2026</sub>
+
+- On "departures near you", tapping a Metro train now opens that station's board with the train's direction first ("Platform 1 · To the city": the next few trains that way), then the next few the other way. Tap any train there to open that train. Jury 522 voted 6–0 for it.
+
+### v1.103.522 · A notification when live tracking goes down, and when it's back
+<sub>10 December 2026</sub>
+
+- New "Live tracking outages" notification: when SmartTrack bus tracking, or Metro, Yarra Trams or V/Line live tracking, goes down, you get one note ("SmartTrack bus tracking is down · Down since 7:18am, timetable times still work"), and one more when it's back. Nothing in between, and Quiet hours are respected. On for new devices; turn it on under Notifications if you already have them set up.
+
+### v1.103.521 · Buses say when SmartTrack is catching up
+<sub>10 December 2026</sub>
+
+- After today's SmartTrack outage, Transport Victoria's bus tracking came back with only a handful of buses while it clears a backlog, and the map called that "live" over an empty city. In the daytime, when the whole state's feed has under 100 buses, the map now says SmartTrack is catching up and only some buses are showing. Timetable times still work.
+
+### v1.103.520 · Getting the new iPhone build out
+<sub>10 December 2026</sub>
+
+- Behind the scenes: the iPhone app's build settings are fixed, so the next TestFlight build (journey steps and tidy stop names on your lock screen) can go out.
 
 ### v1.103.519 · Waypoints along your train, and tidy tram stop names
 <sub>10 December 2026</sub>
