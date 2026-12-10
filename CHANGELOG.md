@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 612 entries, up to version 1.103.553. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 613 entries, up to version 1.103.554. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 612 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 82 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 83 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 612 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.554 · New widgets: Disruptions and Nearby; the Watch plans trips on its own
+<sub>11 December 2026</sub>
+
+- New Disruptions widget for iPhone and Android: delays, cancellations and buses or coaches replacing trains across Melbourne. Choose everything, or just Metro trains, trams, buses, V/Line or replacement buses. Bus stop closures and works are listed, but they don't make the count.
+- New Nearby widget for iPhone: the next services from the stops closest to wherever you are, no saving needed.
+- Apple Watch: Get there plans a tram or bus trip from where you're standing to any saved stop (walk, wait, ride, arrive), and Disruptions shows what's wrong on the network, all without your phone. There's a Disruptions complication for the watch face too.
+- Widgets, the Watch and the lock-screen trip stay free. These arrive with the next TestFlight and Android update.
 
 ### v1.103.553 · Late-night help, and no false alarms when you lose signal
 <sub>11 December 2026</sub>
