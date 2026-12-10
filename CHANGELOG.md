@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 607 entries, up to version 1.103.548. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 608 entries, up to version 1.103.549. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 607 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 77 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 78 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 607 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.549 · I'm on this works on every live tram
+<sub>11 December 2026</sub>
+
+- Trams the map follows by GPS often come without a trip id, and that hid the I'm on this button on them. Without it you couldn't start a trip from the tram, so there was no lock-screen trip either. Every live tram with its stops now has the button, and the trip keeps the tram's run so the lock screen still has stops if the tram drops off the map.
 
 ### v1.103.548 · iPhone lock screen: your tram's route, colour and destination
 <sub>11 December 2026</sub>
