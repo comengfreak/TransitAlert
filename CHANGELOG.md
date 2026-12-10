@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 603 entries, up to version 1.103.544. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 604 entries, up to version 1.103.545. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 603 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 73 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 74 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 603 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.545 · Trip card readable with larger text
+<sub>11 December 2026</sub>
+
+- With larger text on a phone, the trip card squeezed Next tram in 6 min at Luna Park/The Esplanade into a column a word or two wide beside its buttons. The buttons now move under the text when they don't fit.
 
 ### v1.103.544 · Stamp and report on trams without GPS
 <sub>11 December 2026</sub>
