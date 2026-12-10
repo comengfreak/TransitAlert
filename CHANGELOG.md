@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 591 entries, up to version 1.103.532. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 592 entries, up to version 1.103.533. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 591 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 61 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 62 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 591 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.533 · Already on board? Tap I'm on this. And cast the screens to a TV
+<sub>10 December 2026</sub>
+
+- Most people open the app after they've got on. Open any live tram, bus or V/Line train on the map and tap I'm on this, then pick the stop you're getting off at. Your trip starts straight away: a countdown to your stop, a warning as it comes up next (on trams, a reminder to look for cars), and Plan the rest from there for your next connection. Metro trains are next.
+- The platform screen, the stop screen and the TV board have a Cast button. In Chrome on a computer it sends the screen straight to a Chromecast or Google TV. Anywhere else it shows the link to open in the TV's browser and how to mirror your phone to an Apple TV or Android TV.
+- Fixed: once your stop's time had passed, the trip card said “Get off in 1 min ago”. It now just says Get off at your stop.
 
 ### v1.103.532 · Steamrail tours in your calendar
 <sub>10 December 2026</sub>
