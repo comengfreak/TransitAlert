@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.555** | 11 Dec 2026 | TransitAlert for Wear OS watches |
 | **1.103.554** | 11 Dec 2026 | New widgets: Disruptions and Nearby; the Watch plans trips on its own |
 | **1.103.553** | 11 Dec 2026 | Late-night help, and no false alarms when you lose signal |
 | **1.103.552** | 11 Dec 2026 | Cast the platform screen from its corner; your trip says which route |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.547** | 11 Dec 2026 | Tram trips no longer end a stop early |
 | **1.103.546** | 11 Dec 2026 | Your trip knows you're on the tram |
 | **1.103.545** | 11 Dec 2026 | Trip card readable with larger text |
-| **1.103.544** | 11 Dec 2026 | Stamp and report on trams without GPS |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
