@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 590 entries, up to version 1.103.531. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 591 entries, up to version 1.103.532. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 590 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 60 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 61 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 590 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.532 · Steamrail tours in your calendar
+<sub>10 December 2026</sub>
+
+- Every Steamrail tour on the Heritage trains page, and on the stations they leave from, has an Add to calendar button. It adds the day to your phone's calendar with a reminder at 6pm the night before. Asked for on TikTok: “If you track steamrail tours I will use it”.
+- Heritage trains aren't in any live feed, so there's no live position for them. If you see one running, post it in Sightings so people further down the line know.
 
 ### v1.103.531 · Nearby stops on your Apple Watch
 <sub>10 December 2026</sub>

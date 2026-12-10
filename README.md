@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.532** | 10 Dec 2026 | Steamrail tours in your calendar |
 | **1.103.531** | 10 Dec 2026 | Nearby stops on your Apple Watch |
 | **1.103.530** | 10 Dec 2026 | Your starred vehicles on Apple Watch, and fairer V/Line uptime |
 | **1.103.529** | 10 Dec 2026 | The Status page lists past live tracking outages |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.524** | 10 Dec 2026 | Your lock screen counts down to your tram or train, with delays and disruptions |
 | **1.103.523** | 10 Dec 2026 | Tap a train near you to see your platform's next trains |
 | **1.103.522** | 10 Dec 2026 | A notification when live tracking goes down, and when it's back |
-| **1.103.521** | 10 Dec 2026 | Buses say when SmartTrack is catching up |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
