@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 604 entries, up to version 1.103.545. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 605 entries, up to version 1.103.546. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 604 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 74 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 75 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 604 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.546 · Your trip knows you're on the tram
+<sub>11 December 2026</sub>
+
+- Locked to a tram you got on somewhere other than the planned stop, the trip card still said Next tram in 5 min at Luna Park while you rode it. Moving along that tram's line, past where the ride starts and the right way, now counts as on board: the card counts down to getting off instead.
+- Some trams' GPS ids are long internal numbers, which showed as Locked to tram 0316505146661004. The tram's real number is used now.
 
 ### v1.103.545 · Trip card readable with larger text
 <sub>11 December 2026</sub>
