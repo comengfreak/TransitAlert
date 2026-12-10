@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.544** | 11 Dec 2026 | Stamp and report on trams without GPS |
 | **1.103.543** | 11 Dec 2026 | Your phone finds the tram when nothing else can |
 | **1.103.542** | 11 Dec 2026 | Trams to Royal Children's Hospital get their stops |
 | **1.103.541** | 11 Dec 2026 | Late-night trips follow tonight's tram, every time |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.536** | 11 Dec 2026 | More trams on the map when their GPS is missing |
 | **1.103.535** | 10 Dec 2026 | Type a tram number and it's found |
 | **1.103.534** | 10 Dec 2026 | Platform screens are quicker to set up |
-| **1.103.533** | 10 Dec 2026 | Already on board? Tap I'm on this. And cast the screens to a TV |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

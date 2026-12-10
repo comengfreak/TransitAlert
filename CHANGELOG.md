@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 602 entries, up to version 1.103.543. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 603 entries, up to version 1.103.544. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 602 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 72 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 73 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 602 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.544 · Stamp and report on trams without GPS
+<sub>11 December 2026</sub>
+
+- Stamp ride said Couldn't stamp this tram on trams shown from TramTracker because their GPS is missing. They can now be stamped, and they're collected under their fleet number like any other tram. You still need to be on board and moving with it.
+- On this service now reports work on those trams too, instead of waiting on a position the GPS feed doesn't have.
 
 ### v1.103.543 · Your phone finds the tram when nothing else can
 <sub>11 December 2026</sub>
