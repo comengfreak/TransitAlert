@@ -61,17 +61,17 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
-| **1.103.489** | 9 Dec 2026 | On your locked bus, the trip says where to get off; your stops stand out on the map |
-| **1.103.488** | 9 Dec 2026 | Shorter arriving alerts; no "you might miss this one" once you're at the stop |
-| **1.103.487** | 9 Dec 2026 | Your trip: no stations dropped early, the bus bay, and Plan a trip shows the trip you're on |
-| **1.103.486** | 9 Dec 2026 | iPhone Live Activity and Dynamic Island show your trip again; the journey card says when you're at a platform |
-| **1.103.485** | 9 Dec 2026 | "Your train is arriving, 2 stops away", a follow-my-vehicle button, and more rider reports |
-| **1.103.484** | 9 Dec 2026 | Delays: the whole network at a glance |
-| **1.103.483** | 9 Dec 2026 | Late buses stay on the board until they reach your stop; followed buses stay on the road |
-| **1.103.482** | 9 Dec 2026 | Up and down tracks for the Sandringham, Werribee and Williamstown line at Southern Cross; every line on Delays |
-| **1.103.481** | 9 Dec 2026 | Alerts look like real phone notifications, even with the app open; a calmer Plan a trip |
-| **1.103.480** | 9 Dec 2026 | A bus waiting at your stop no longer flips to "already passed" |
-| **1.103.479** | 9 Dec 2026 | Notifications one tap away; the Werribee, Williamstown and Sandringham line joined up at Southern Cross |
+| **1.103.514** | 10 Dec 2026 | Late trams stay on the board until they reach your stop |
+| **1.103.513** | 10 Dec 2026 | Locked trams show their stops; the filters match the buttons |
+| **1.103.512** | 10 Dec 2026 | EDI Comeng destination sign redrawn from real photos |
+| **1.103.511** | 10 Dec 2026 | Outages shown when zoomed out; the dashed line explained |
+| **1.103.510** | 10 Dec 2026 | Interchanges on the HCMT line diagram |
+| **1.103.509** | 10 Dec 2026 | Siemens destination sign redrawn from real photos |
+| **1.103.508** | 10 Dec 2026 | SmartTrack named when bus tracking is down |
+| **1.103.507** | 10 Dec 2026 | Bus tracking down since 7:20am, said everywhere |
+| **1.103.506** | 10 Dec 2026 | Live buses down: caught with fewer trips listed too |
+| **1.103.505** | 10 Dec 2026 | Live buses down: said even when the feed keeps ticking |
+| **1.103.504** | 10 Dec 2026 | Says when live buses are down; coaches are coaches |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

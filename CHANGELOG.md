@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 571 entries, up to version 1.103.512. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 573 entries, up to version 1.103.514. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 571 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 41 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 43 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,20 @@ Every TransitAlert update since the first commit on 13 April 2026: 571 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.514 · Late trams stay on the board until they reach your stop
+<sub>10 December 2026</sub>
+
+- A late tram no longer vanishes from the stop's board once its timetable time passes. If its live GPS shows it hasn't reached your stop yet, it stays listed as "Running late · still on its way", with how far away it is, the same as late buses. Trams are matched by the fleet number PTV gives each run.
+- Your trip on the iPhone lock screen named the tram's destination as "Destination updating". It now shows where the tram is going. ("Next stop" instead of "Next station" for trams and buses comes with the next iPhone build.)
+
+### v1.103.513 · Locked trams show their stops; the filters match the buttons
+<sub>10 December 2026</sub>
+
+- Lock a tram on a trip and its stops now show. Before, every locked tram said "Live stops for this tram aren't available yet" and the iPhone Dynamic Island only said "Waiting…": the app never sent where the tram was, and sent its class ("B2") instead of its fleet number ("2022").
+- Tram GPS is often poor, so once you're on board your phone's GPS counts the stops left. It only decides you're on board after your phone has stayed with the tram while you both moved, so a tram pulling in beside you at the stop doesn't count.
+- Ride safe: every trip plan ends with a few short reminders. Hold on, because trams and buses can brake suddenly. Look for cars before getting off a tram in the road. Touch on and off. When your stop is next on a tram, the trip card says to check for cars before you step off.
+- Turn Trains (or Trams, Buses, V/Line) off with the buttons at the top and the Filters panel now shows that network as off, instead of every line ticked and "Filters All". Ticking a line in it turns that network back on.
 
 ### v1.103.512 · EDI Comeng destination sign redrawn from real photos
 <sub>10 December 2026</sub>
