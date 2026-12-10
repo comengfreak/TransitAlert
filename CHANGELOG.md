@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 589 entries, up to version 1.103.530. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 590 entries, up to version 1.103.531. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 589 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 59 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 60 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 589 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.531 · Nearby stops on your Apple Watch
+<sub>10 December 2026</sub>
+
+- The Apple Watch app has a Nearby screen: the stops and stations within about 500 m, closest first, with their routes and how far away they are. Tap one for its live departures, no saved stop needed. It checks your location once when you open it.
+- Comes with the next iPhone beta build.
 
 ### v1.103.530 · Your starred vehicles on Apple Watch, and fairer V/Line uptime
 <sub>10 December 2026</sub>
