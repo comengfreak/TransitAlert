@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 605 entries, up to version 1.103.546. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 606 entries, up to version 1.103.547. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 605 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 75 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 76 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 605 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.547 · Tram trips no longer end a stop early
+<sub>11 December 2026</sub>
+
+- A tram or bus ride counted as finished once you were within 200 m of your stop. Tram stops can be 250 m apart, so it ended as you left the stop before yours (Elmhurst Rd for Hawthorn Rd/Balaclava Rd). It's 80 m for trams and buses now; train stations keep 200 m.
+- A late tram could also end your trip early, because it passed its timetabled time at your stop while you were still on board. Only a live estimate counts now, on the trip card and on the iPhone lock screen.
 
 ### v1.103.546 · Your trip knows you're on the tram
 <sub>11 December 2026</sub>
