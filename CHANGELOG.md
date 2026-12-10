@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 577 entries, up to version 1.103.518. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 578 entries, up to version 1.103.519. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 577 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 47 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 48 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 577 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.519 · Waypoints along your train, and tidy tram stop names
+<sub>10 December 2026</sub>
+
+- Plan a trip: tap "Show waypoints" on the map to see the junctions, tunnel portals, viaducts, yards and signal boxes your train passes, with what each one is ("Caulfield junction · Frankston line splits from the Pakenham and Cranbourne lines"). Tap again for every crossover and level crossing too, and again to hide them. "Along the way" lists them in the order you pass them. From OpenStreetMap.
+- On your lock screen and trip display, tram stops read "Dandenong Rd/Hawthorn Rd" instead of "48A-Dandenong Rd/Hawthorn Rd" or "Hawthorn Rd/Dandenong Rd #48", and your stop is recognised whichever way round PTV names it, so "stops left" counts properly.
 
 ### v1.103.518 · Your lock screen shows the rest of your journey
 <sub>10 December 2026</sub>
