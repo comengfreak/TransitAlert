@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 610 entries, up to version 1.103.551. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 611 entries, up to version 1.103.552. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 610 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 80 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 81 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 610 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.552 · Cast the platform screen from its corner; your trip says which route
+<sub>11 December 2026</sub>
+
+- The platform screen has a cast button in the bottom corner beside the clock, so you can put it on a TV without opening the options first (a rider's idea).
+- Your trip said Next tram in 6 min at Luna Park without saying which tram. It now says Next route 16 tram, or the bus number for a bus.
 
 ### v1.103.551 · On the tram you locked? The trip card knows
 <sub>11 December 2026</sub>
