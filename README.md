@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.548** | 11 Dec 2026 | iPhone lock screen: your tram's route, colour and destination |
 | **1.103.547** | 11 Dec 2026 | Tram trips no longer end a stop early |
 | **1.103.546** | 11 Dec 2026 | Your trip knows you're on the tram |
 | **1.103.545** | 11 Dec 2026 | Trip card readable with larger text |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.540** | 11 Dec 2026 | Late-night trips follow tonight's tram |
 | **1.103.539** | 11 Dec 2026 | Stops for trams without GPS, take two |
 | **1.103.538** | 11 Dec 2026 | Trams without GPS get their stops more reliably |
-| **1.103.537** | 11 Dec 2026 | iPhone trip display keeps going when the tram has no GPS |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

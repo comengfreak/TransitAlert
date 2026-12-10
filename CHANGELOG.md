@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 606 entries, up to version 1.103.547. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 607 entries, up to version 1.103.548. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 606 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 76 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 77 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 606 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.548 · iPhone lock screen: your tram's route, colour and destination
+<sub>11 December 2026</sub>
+
+- The trip on your iPhone lock screen now shows Route 64 in route 64's own colour. It used plain blue whenever the tram couldn't be found, and the generic tram colour even when it could.
+- When the tram couldn't be found, the title said Destination updating. It now uses where your trip says the tram is going (East Brighton/Hawthorn Rd), and shows the tram's number instead of repeating the whole leg name.
+- Coming in the next iPhone test build: the route, where it's going and the next stop each get their own line, so nothing is cut short with …, and light route colours like route 16's get dark text.
 
 ### v1.103.547 · Tram trips no longer end a stop early
 <sub>11 December 2026</sub>
