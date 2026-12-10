@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 613 entries, up to version 1.103.554. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 614 entries, up to version 1.103.555. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 613 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 83 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 84 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 613 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.555 · TransitAlert for Wear OS watches
+<sub>11 December 2026</sub>
+
+- A TransitAlert app for Wear OS watches (Pixel Watch, Galaxy Watch and others): your saved stops' live boards, Nearby stops, Get there (tram or bus from where you're standing to a saved stop), Disruptions with replacement buses, and your starred vehicles.
+- It works on the watch's own Wi-Fi or LTE when your phone isn't with you. Your saved stops and starred vehicles come across from the Android app.
+- Free, like the Apple Watch app. It arrives with the next Google Play update.
+- My vehicles widgets no longer say "Stopped at near …" for a vehicle parked away from a station.
 
 ### v1.103.554 · New widgets: Disruptions and Nearby; the Watch plans trips on its own
 <sub>11 December 2026</sub>
