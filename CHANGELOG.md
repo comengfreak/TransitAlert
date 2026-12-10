@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 609 entries, up to version 1.103.550. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 610 entries, up to version 1.103.551. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 609 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 79 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 80 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 609 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.551 · On the tram you locked? The trip card knows
+<sub>11 December 2026</sub>
+
+- Riding the tram you locked, the card could still say Next tram in 12 min, and warn that your tram had left PTV's departure board, which it had, with you on it. Now when your phone is with the locked tram (twice, at least 15 seconds apart) and away from the stop you got on at, you're on board: no departed warning, and the card counts down to your stop.
 
 ### v1.103.550 · Lock screen counts your stops
 <sub>11 December 2026</sub>

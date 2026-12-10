@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.551** | 11 Dec 2026 | On the tram you locked? The trip card knows |
 | **1.103.550** | 11 Dec 2026 | Lock screen counts your stops |
 | **1.103.549** | 11 Dec 2026 | I'm on this works on every live tram |
 | **1.103.548** | 11 Dec 2026 | iPhone lock screen: your tram's route, colour and destination |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.543** | 11 Dec 2026 | Your phone finds the tram when nothing else can |
 | **1.103.542** | 11 Dec 2026 | Trams to Royal Children's Hospital get their stops |
 | **1.103.541** | 11 Dec 2026 | Late-night trips follow tonight's tram, every time |
-| **1.103.540** | 11 Dec 2026 | Late-night trips follow tonight's tram |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
