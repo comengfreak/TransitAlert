@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 621 entries, up to version 1.103.562. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 622 entries, up to version 1.103.563. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 621 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 91 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 92 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 621 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.563 · X'Trapolis 2.0 screens, redrawn from real photos
+<sub>11 December 2026</sub>
+
+- Fleet PIDS: the X'Trapolis 2.0 screens now follow a rider's photos of carriage 8105. The ceiling screen shows the destination in a line-coloured box with "Stopping all stations" underneath, and "Now arriving at" as the train pulls in. The strip above the doors lists every station ahead along the line, with open circles where other lines meet, and "To Carrum · Stopping all stations" and the clock along the bottom.
+- It follows a live X'Trapolis 2.0 when one is reporting. Otherwise it shows the photos' own trip, Flinders Street to Carrum.
 
 ### v1.103.562 · Platform screen fits on a phone
 <sub>11 December 2026</sub>
