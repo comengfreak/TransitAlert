@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 622 entries, up to version 1.103.563. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 623 entries, up to version 1.103.564. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 622 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 92 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 93 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 622 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.564 · X'Trapolis 100 screen in Fleet PIDS
+<sub>11 December 2026</sub>
+
+- Fleet PIDS now has the original X'Trapolis 100 too. Its orange LED sign follows a live X'Trapolis 100: "The next station is Burnley", where it runs express, and "Arriving" as it pulls in. Long messages scroll across.
+- We don't have photos of the real screen yet, so this is a best guess and says so. Send us photos and we'll match it.
 
 ### v1.103.563 · X'Trapolis 2.0 screens, redrawn from real photos
 <sub>11 December 2026</sub>

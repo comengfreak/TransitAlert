@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.564** | 11 Dec 2026 | X'Trapolis 100 screen in Fleet PIDS |
 | **1.103.563** | 11 Dec 2026 | X'Trapolis 2.0 screens, redrawn from real photos |
 | **1.103.562** | 11 Dec 2026 | Platform screen fits on a phone |
 | **1.103.561** | 11 Dec 2026 | Half of Premium is now free |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.556** | 11 Dec 2026 | Live Activities for everyone, and quicker to move on |
 | **1.103.555** | 11 Dec 2026 | TransitAlert for Wear OS watches |
 | **1.103.554** | 11 Dec 2026 | New widgets: Disruptions and Nearby; the Watch plans trips on its own |
-| **1.103.553** | 11 Dec 2026 | Late-night help, and no false alarms when you lose signal |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
