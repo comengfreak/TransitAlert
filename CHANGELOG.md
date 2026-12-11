@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 618 entries, up to version 1.103.559. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 619 entries, up to version 1.103.560. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 618 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 88 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 89 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 618 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.560 · The original Siemens sign, from before the refurb
+<sub>11 December 2026</sub>
+
+- Fleet PIDS: the Siemens screen has a "Before the mid-life refurb" switch that shows the original sign, matched to Lachlan's photos of 50 real signs: blocky green pixel letters on a fine LED grid, with city trains in capitals run into "viaCITY" ("SANDRINGHAMviaCITY"). Live Siemens trains keep the refurbished white sign.
 
 ### v1.103.559 · Hurstbridge scrolls on the X'Trapolis sign, like the train
 <sub>11 December 2026</sub>
