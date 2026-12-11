@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 632 entries, up to version 1.103.573. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 635 entries, up to version 1.103.576. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 632 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 102 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 105 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,34 @@ Every TransitAlert update since the first commit on 13 April 2026: 632 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.576 · Live Activities draw your actual train, tram or bus, and say "Now arriving"
+<sub>11 December 2026</sub>
+
+- The Live Activity and Dynamic Island now show our own drawings from the loading screen: your actual EDI Comeng, X'Trapolis, Siemens, HCMT or VLocity, E-class or W-class tram, or hybrid or electric bus, instead of Apple's stock icons. Your vehicle rides the stop track to where you are.
+- Once your train is within 500 m of the next station: "Now arriving at Glen Huntly". At your own stop: "Now arriving · your stop · get off here", with an alert. You still get "Ormond is next" one stop before.
+- The HCMT drawing has its proper raked black nose, yellow band and grey cab, matched to photos. It's on the loading screen too.
+- Once you're on board, alerts about catching that service stop: no more "Train to Flinders Street in 3 min" while you're already on it. "Your stop is next", cancellations and change warnings still come.
+- A bus or tram you didn't lock is picked up when you're moving along its route at bus speed (walking beside it doesn't count). And if the live feed couldn't follow your bus, the ride ends once you're well away from its route, so the walk home starts.
+- Made by Tyler Noble-Day (@comengfreak), now in the menu, with an Acknowledgement of Country. The About page has the full acknowledgement and a note that TransitAlert is for everyone.
+- The drawn train on the Live Activity has its set number under it.
+- iPhone widgets and the Live Activity: long station names and statuses shrink to fit instead of being cut off with "…" (Apple doesn't let widgets scroll text).
+- V/Line: a train on the map without GPS (position estimated) now links to its row on the station's departure board, "On the map · position estimated". Tap it to jump to the train. Matched by the service's own trip and run number on the same line, never just by which train is closest.
+- Freight times show without signing in, in one box: the next planned freight at the top, tap a train for its details.
+
+### v1.103.575 · Live Activities say when your train is at a station, how long it's been there, and when it left
+<sub>11 December 2026</sub>
+
+- On a Frankston train the Live Activity kept "Next: Kananook" after the train had left it. A station stayed "next" until 30 seconds after PTV's estimate, however late that was. The next station now comes from the train's own live feed and GPS.
+- At a platform it says "At Kananook" with a timer counting how long the train has been there. When it pulls out: "Departed Kananook 8:24" for two minutes, counting down to the next station. A train running express through a station is never shown as at it.
+- Metro's station codes in the Dynamic Island, where names were cut off: "FKN → OMD" instead of "Franks…", and the codes on the between-stations bar. The next station is always written in full. Off by default: turn them on in Settings → Live Activity.
+- Caught a different train from the one you planned? Once you lock it, the planned train's alerts stop. You got "Platform change" for the 8:26 while on the 8:11.
+- The trip card finds a train locked by PTV's run number (from 1.103.574).
+
+### v1.103.574 · The trip card finds your locked train too
+<sub>11 December 2026</sub>
+
+- A train locked from Plan a trip showed "Locked to selected service" and "Waiting for live stopping pattern…" the whole ride. The lock held PTV's run number (952986), which the card couldn't turn into the train number (4986) the live feed uses. It can now, so the card shows your train, its stopping pattern and where it is.
 
 ### v1.103.573 · Train Live Activities follow your train even if you didn't lock it
 <sub>11 December 2026</sub>
