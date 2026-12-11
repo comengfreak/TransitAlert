@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 628 entries, up to version 1.103.569. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 629 entries, up to version 1.103.570. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 628 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 98 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 99 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 628 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.570 · Bus legs no longer say "No live departures found" when buses are due
+<sub>11 December 2026</sub>
+
+- A rider waiting for the 788 at Balcombe Grammar School saw "No live departures found" with buses due. The plan said "towards Frankston Station/Young St", PTV says "Frankston Railway Station/Young St", and the names had to match exactly. They're now compared without "Railway", and a bus heading to Frankston Station counts.
 
 ### v1.103.569 · Locked buses show their real fleet number
 <sub>11 December 2026</sub>
