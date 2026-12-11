@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 619 entries, up to version 1.103.560. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 620 entries, up to version 1.103.561. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 619 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 89 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 90 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 619 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.561 · Half of Premium is now free
+<sub>11 December 2026</sub>
+
+- Free for everyone now, no sign-in needed: every Fleet PIDS screen (Siemens, Alstom Comeng, X'Trapolis 2.0 and V/Line, not just HCMT and EDi Comeng), Passing through (expresses and altered trains about to run through your station), and all 10 retro themes (Metro, Connex, Comeng, MET, VicRail and more). Live Activities have been free since 1.103.556.
+- Premium keeps spotter alerts for more than one follow, two weeks of vehicle history, and real train numbers and workings.
 
 ### v1.103.560 · The original Siemens sign, from before the refurb
 <sub>11 December 2026</sub>
