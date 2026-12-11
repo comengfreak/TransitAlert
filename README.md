@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.573** | 11 Dec 2026 | Train Live Activities follow your train even if you didn't lock it |
 | **1.103.572** | 11 Dec 2026 | Train Live Activities find your train from Plan a trip |
 | **1.103.571** | 11 Dec 2026 | Your bus's next stop is right, even when its GPS is behind |
 | **1.103.570** | 11 Dec 2026 | Bus legs no longer say "No live departures found" when buses are due |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.565** | 11 Dec 2026 | Live Activity from your first step, with the whole stopping pattern |
 | **1.103.564** | 11 Dec 2026 | X'Trapolis 100 screen in Fleet PIDS |
 | **1.103.563** | 11 Dec 2026 | X'Trapolis 2.0 screens, redrawn from real photos |
-| **1.103.562** | 11 Dec 2026 | Platform screen fits on a phone |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
