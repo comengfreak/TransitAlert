@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 620 entries, up to version 1.103.561. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 621 entries, up to version 1.103.562. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 620 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 90 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 91 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 620 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.562 · Platform screen fits on a phone
+<sub>11 December 2026</sub>
+
+- On a phone, the next trains under the platform screen no longer write the destination over a long stopping pattern ("Stops all stations via the Metro Tunnel · Plat 3"). The pattern now sits on its own line under the destination.
 
 ### v1.103.561 · Half of Premium is now free
 <sub>11 December 2026</sub>
