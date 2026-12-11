@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 614 entries, up to version 1.103.555. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 615 entries, up to version 1.103.556. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 614 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 84 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 85 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 614 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.556 · Live Activities for everyone, and quicker to move on
+<sub>11 December 2026</sub>
+
+- The lock-screen trip (Live Activity and Dynamic Island on iPhone, the trip notification on Android) no longer needs you to sign in. Tap Start journey in the planner, or I'm on this on a tram, train or bus, and it's on your lock screen straight away.
+- It updates about every 20 seconds instead of every minute, so Next station, the countdown and Your stop is next move on soon after the tram or train does, even with the phone locked.
+- TestFlight builds now come with notes on what's new and what to try.
+- Android beta app (the APK from the install page): when a newer one is out, the app tells you and gives you a Download button. Install it over the old one; your saved stops stay.
 
 ### v1.103.555 · TransitAlert for Wear OS watches
 <sub>11 December 2026</sub>
