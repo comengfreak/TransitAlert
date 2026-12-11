@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 636 entries, up to version 1.103.577. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 638 entries, up to version 1.103.579. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 636 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 106 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 108 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,21 @@ Every TransitAlert update since the first commit on 13 April 2026: 636 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.579 · Get-off alarms, and widgets that open what you tapped
+<sub>12 December 2026</sub>
+
+- Get-off alarms: on a planned trip in the iPhone or Android app, your phone sounds an alarm 3 minutes before your stop (or where you change) and again when it's due, even with no signal or the phone asleep. They go by the timetable, so check where you are before you get off. Turn them off in Settings.
+- If riders reported Authorised Officers on your train, tram or bus in the last 30 minutes, the Live Activity says so, with a reminder to touch on your myki. It only ever comes from riders' reports on that service.
+- Tapping a widget now opens what it shows: a stop widget opens that stop, Line status opens the alert, Nearby opens Near me. They used to open the app wherever you'd left it, and lock screen widgets seemed to do nothing.
+- New lock screen button: Near me, one tap to the stops around you.
+- Widgets show TransitAlert's own train, tram and bus drawings in place of the stock icons, and My Vehicles shows the actual train type.
+
+### v1.103.578 · Live Activities show your platform, and say what you're on
+<sub>11 December 2026</sub>
+
+- While you wait, the Live Activity shows your platform in a little box like the station screens ("PLAT 3"). Once you're on, it shows the platform you'll arrive at ("ARRIVES PLAT 10"). Only when the platform is known from the live feed or V/Line, never guessed.
+- Once you're on board, the top line says what you're on: "You're on VLocity · Set 38", "You're on HCMT · Set 28".
 
 ### v1.103.577 · The trip planner map fills with your trip
 <sub>11 December 2026</sub>
