@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 615 entries, up to version 1.103.556. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 616 entries, up to version 1.103.557. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 615 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 85 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 86 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 615 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.557 · The X'Trapolis sign looks like the real one
+<sub>11 December 2026</sub>
+
+- The X'Trapolis destination sign is matched to Lachlan's photos of 16 real signs (Lilydale, Mernda, Belgrave, Clifton Hill and more): the train's softer orange, heavy narrower capitals set closer together, and a fine LED grid with a warm glow, instead of yellow-orange letters spaced wide apart on a coarse dot.
 
 ### v1.103.556 · Live Activities for everyone, and quicker to move on
 <sub>11 December 2026</sub>
