@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 616 entries, up to version 1.103.557. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 617 entries, up to version 1.103.558. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 616 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 86 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 87 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 616 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.558 · Long X'Trapolis destinations scroll like the real sign
+<sub>11 December 2026</sub>
+
+- From Lachlan's recordings of the X'Trapolis sign: longer names such as Montmorency, Sandringham, Diamond Creek and Upper Ferntree Gully now scroll across from the right even when they'd fit, as the train does, and about twice as fast as before. Shorter names like Camberwell and Clifton Hill stay still.
 
 ### v1.103.557 · The X'Trapolis sign looks like the real one
 <sub>11 December 2026</sub>
