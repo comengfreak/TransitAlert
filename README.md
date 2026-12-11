@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.561** | 11 Dec 2026 | Half of Premium is now free |
 | **1.103.560** | 11 Dec 2026 | The original Siemens sign, from before the refurb |
 | **1.103.559** | 11 Dec 2026 | Hurstbridge scrolls on the X'Trapolis sign, like the train |
 | **1.103.558** | 11 Dec 2026 | Long X'Trapolis destinations scroll like the real sign |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.553** | 11 Dec 2026 | Late-night help, and no false alarms when you lose signal |
 | **1.103.552** | 11 Dec 2026 | Cast the platform screen from its corner; your trip says which route |
 | **1.103.551** | 11 Dec 2026 | On the tram you locked? The trip card knows |
-| **1.103.550** | 11 Dec 2026 | Lock screen counts your stops |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
