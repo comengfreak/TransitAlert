@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.582** | 12 Dec 2026 | Ask Siri for Near me or to plan a trip |
 | **1.103.581** | 12 Dec 2026 | Special trains to follow |
 | **1.103.580** | 12 Dec 2026 | Report liveries |
 | **1.103.579** | 12 Dec 2026 | Get-off alarms, and widgets that open what you tapped |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.574** | 11 Dec 2026 | The trip card finds your locked train too |
 | **1.103.573** | 11 Dec 2026 | Train Live Activities follow your train even if you didn't lock it |
 | **1.103.572** | 11 Dec 2026 | Train Live Activities find your train from Plan a trip |
-| **1.103.571** | 11 Dec 2026 | Your bus's next stop is right, even when its GPS is behind |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
