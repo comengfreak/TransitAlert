@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 630 entries, up to version 1.103.571. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 631 entries, up to version 1.103.572. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 630 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 100 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 101 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 630 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.572 · Train Live Activities find your train from Plan a trip
+<sub>11 December 2026</sub>
+
+- A train trip from Plan a trip (Frankston to Ormond) sat on "Waiting for live stops" and "Live updates unavailable" the whole ride. The trip carried PTV's run number (952990) and the live feed calls the same train 02-FKN-…-4990, so they never matched. Both hold the train number, so the Live Activity now finds your train by it.
+- If your train isn't sending GPS, the Live Activity uses the train planned from your station, then that run's own stop times, instead of waiting all trip.
 
 ### v1.103.571 · Your bus's next stop is right, even when its GPS is behind
 <sub>11 December 2026</sub>
