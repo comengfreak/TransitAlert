@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 639 entries, up to version 1.103.580. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 640 entries, up to version 1.103.581. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 639 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 109 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 110 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 639 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.581 · Special trains to follow
+<sub>12 December 2026</sub>
+
+- No favourites yet? The Favourites tab in Fleet now suggests the special ones to start with: the X'Trapolis in Aboriginal artwork, the two Ride with Pride Siemens, and the Sprinters still in the old V/Line colours. Star one and you'll be told when it's out.
 
 ### v1.103.580 · Report liveries
 <sub>12 December 2026</sub>
