@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.577** | 11 Dec 2026 | The trip planner map fills with your trip |
 | **1.103.576** | 11 Dec 2026 | Live Activities draw your actual train, tram or bus, and say "Now arriving" |
 | **1.103.575** | 11 Dec 2026 | Live Activities say when your train is at a station, how long it's been there, and when it left |
 | **1.103.574** | 11 Dec 2026 | The trip card finds your locked train too |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.569** | 11 Dec 2026 | Locked buses show their real fleet number |
 | **1.103.568** | 11 Dec 2026 | Your whole ride as a line of stops on the lock screen |
 | **1.103.567** | 11 Dec 2026 | Bus Live Activity no longer stuck on "Waiting for live stops" |
-| **1.103.566** | 11 Dec 2026 | How long you wait to change |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

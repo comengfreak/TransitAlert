@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 635 entries, up to version 1.103.576. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 636 entries, up to version 1.103.577. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 635 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 105 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 106 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 635 entries, 
 
 ## 8–14 December 2026
 
+### v1.103.577 · The trip planner map fills with your trip
+<sub>11 December 2026</sub>
+
+- Plan a trip: the map was always zoomed too far out. It fitted your trip but rounded the zoom down a whole level, so the trip could fill only half the map. It now zooms in quarter steps, so the trip fills the map, and on a phone the map opens a bit taller.
+- V/Line: at Sunshine the board said the 10:21 pm was going to Bacchus Marsh while the map said Wendouree, for the same train. Run 8159 goes to Bacchus Marsh on some days and Wendouree on others. The map now uses the stops the live feed reports, then the exact trip the train is running, instead of whichever day's copy came first.
+
 ### v1.103.576 · Live Activities draw your actual train, tram or bus, and say "Now arriving"
 <sub>11 December 2026</sub>
 
@@ -46,6 +52,8 @@ Every TransitAlert update since the first commit on 13 April 2026: 635 entries, 
 - The drawn train on the Live Activity has its set number under it.
 - iPhone widgets and the Live Activity: long station names and statuses shrink to fit instead of being cut off with "…" (Apple doesn't let widgets scroll text).
 - V/Line: a train on the map without GPS (position estimated) now links to its row on the station's departure board, "On the map · position estimated". Tap it to jump to the train. Matched by the service's own trip and run number on the same line, never just by which train is closest.
+- V/Line Live Activity: on a Traralgon train without GPS it said "Waiting for live stops" the whole ride, while the map was showing that very train. It now follows the train the same way the map does: GPS when there is one, its estimated position from live stop times when there isn't, matched by its own trip and run number.
+- A Live Activity for a trip that never got going (still "Walk to …" or "Waiting for live stops" two hours in, and well past its planned time) now ends by itself instead of sitting on your lock screen for hours.
 - Freight times show without signing in, in one box: the next planned freight at the top, tap a train for its details.
 
 ### v1.103.575 · Live Activities say when your train is at a station, how long it's been there, and when it left
