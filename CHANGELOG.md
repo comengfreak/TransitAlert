@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 626 entries, up to version 1.103.567. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 627 entries, up to version 1.103.568. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 626 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 96 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 97 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 626 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.568 · Your whole ride as a line of stops on the lock screen
+<sub>11 December 2026</sub>
+
+- Across the top of the iPhone Live Activity: a dot for every stop from where you got on to your stop, like the route map over a train door.
+- The line fills up to the stop you just passed, and the gap you're in fills by itself between the two stops. The next stop is white, and your stop is the ringed dot at the end with your arrival time.
+- Buses and trams count the stops they had already passed before the app found them, so the line starts where you got on.
 
 ### v1.103.567 · Bus Live Activity no longer stuck on "Waiting for live stops"
 <sub>11 December 2026</sub>
