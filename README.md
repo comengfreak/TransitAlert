@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.558** | 11 Dec 2026 | Long X'Trapolis destinations scroll like the real sign |
 | **1.103.557** | 11 Dec 2026 | The X'Trapolis sign looks like the real one |
 | **1.103.556** | 11 Dec 2026 | Live Activities for everyone, and quicker to move on |
 | **1.103.555** | 11 Dec 2026 | TransitAlert for Wear OS watches |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.550** | 11 Dec 2026 | Lock screen counts your stops |
 | **1.103.549** | 11 Dec 2026 | I'm on this works on every live tram |
 | **1.103.548** | 11 Dec 2026 | iPhone lock screen: your tram's route, colour and destination |
-| **1.103.547** | 11 Dec 2026 | Tram trips no longer end a stop early |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
