@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 623 entries, up to version 1.103.564. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 624 entries, up to version 1.103.565. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 623 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 93 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 94 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 623 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.565 · Live Activity from your first step, with the whole stopping pattern
+<sub>11 December 2026</sub>
+
+- The iPhone Live Activity starts as soon as you start a journey. Walking to the stop, it says when to leave, counts down to your bus, and shows the next one if you miss it. It does the same while you wait to connect.
+- On board it shows the station you just passed, the next one, and a bar that fills between them. Below that are the next stops with times, ending at yours, plus the train, tram or bus type.
+- Fixed "Next: Kananook" between Bentleigh and Patterson. Metro's live feed sometimes leaves stops out, so we fill them in from the timetable with the live delay carried over. Those times show with a ~.
+- Departure alerts are only sent for the leg you still have to catch. A bus you've already finished won't alert you again.
+- Walking directions now cross main roads at traffic lights or a pedestrian crossing where there's one nearby. They tell you where to cross, and warn you when there's nowhere safe mapped.
 
 ### v1.103.564 · X'Trapolis 100 screen in Fleet PIDS
 <sub>11 December 2026</sub>
