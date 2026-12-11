@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 638 entries, up to version 1.103.579. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 639 entries, up to version 1.103.580. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 638 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 108 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 109 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 638 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.580 · Report liveries
+<sub>12 December 2026</sub>
+
+- Spotted a train, tram or bus in a special livery, like a wrap, an all-over ad or heritage colours? Tap "Spotted a special livery?" on it, or on its page in the fleet list. It goes to the review queue like any fleet correction, and the fleet list now always shows a Livery line, with "Not known yet" until someone tells us.
+- Android beta testers: the update to 1.103.579 is ready in the app.
 
 ### v1.103.579 · Get-off alarms, and widgets that open what you tapped
 <sub>12 December 2026</sub>
