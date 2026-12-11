@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 625 entries, up to version 1.103.566. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 626 entries, up to version 1.103.567. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 625 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 95 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 96 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 625 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.567 · Bus Live Activity no longer stuck on "Waiting for live stops"
+<sub>11 December 2026</sub>
+
+- If the live feed can't match your bus, the Live Activity now follows the bus that left your stop at the planned time. It shows that bus's stops and times, live where PTV has them.
+- If that doesn't work either, it uses your phone's location to find the bus you're on, as it already did for trams.
 
 ### v1.103.566 · How long you wait to change
 <sub>11 December 2026</sub>
