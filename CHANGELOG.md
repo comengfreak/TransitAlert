@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 629 entries, up to version 1.103.570. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 630 entries, up to version 1.103.571. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 629 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 99 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 100 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 629 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.571 · Your bus's next stop is right, even when its GPS is behind
+<sub>11 December 2026</sub>
+
+- On the 788 round Mornington the app said "next Surrey St/Main St" while the bus showed The Bays Hospital. Its GPS was about a minute old, and that loop passes Surrey St twice a minute apart. The next stop now only ever moves forward, so a late position can't send it back or ahead to the other visit.
+- When you're on board and your phone's location is newer than the bus's, your phone places the bus. The app sends your location every 10 seconds while it's open (was 25), and the bus card refreshes every 10 seconds (was 20).
+- The bus card shows the stop you just passed, ticked and greyed, above the next one.
+- A walk to the stop ends when you're at the stop (within 60 m), not 150 m away, and not because the bus you locked drove past.
+- Icons instead of emoji on the trip card and journey planner: done, locked, warnings, walking, fares and accessibility.
 
 ### v1.103.570 · Bus legs no longer say "No live departures found" when buses are due
 <sub>11 December 2026</sub>
