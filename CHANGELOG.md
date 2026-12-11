@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 624 entries, up to version 1.103.565. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 625 entries, up to version 1.103.566. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 624 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 94 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 95 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 624 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.566 · How long you wait to change
+<sub>11 December 2026</sub>
+
+- On a journey with a change, the iPhone lock screen now shows the wait: "CHANGE 11 min wait · Bus 788 5:31 at Frankston". It's worked out from when you'll really get off, plus the walk between stops.
+- If the connection you planned leaves before you can get there, it says so in orange and gives the next one instead.
+- In the app, the journey card has the wait on its own line too: "11 min wait at Frankston: Bus 788 leaves 5:31pm".
 
 ### v1.103.565 · Live Activity from your first step, with the whole stopping pattern
 <sub>11 December 2026</sub>
