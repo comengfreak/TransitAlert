@@ -61,6 +61,9 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.576** | 11 Dec 2026 | Live Activities draw your actual train, tram or bus, and say "Now arriving" |
+| **1.103.575** | 11 Dec 2026 | Live Activities say when your train is at a station, how long it's been there, and when it left |
+| **1.103.574** | 11 Dec 2026 | The trip card finds your locked train too |
 | **1.103.573** | 11 Dec 2026 | Train Live Activities follow your train even if you didn't lock it |
 | **1.103.572** | 11 Dec 2026 | Train Live Activities find your train from Plan a trip |
 | **1.103.571** | 11 Dec 2026 | Your bus's next stop is right, even when its GPS is behind |
@@ -69,9 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.568** | 11 Dec 2026 | Your whole ride as a line of stops on the lock screen |
 | **1.103.567** | 11 Dec 2026 | Bus Live Activity no longer stuck on "Waiting for live stops" |
 | **1.103.566** | 11 Dec 2026 | How long you wait to change |
-| **1.103.565** | 11 Dec 2026 | Live Activity from your first step, with the whole stopping pattern |
-| **1.103.564** | 11 Dec 2026 | X'Trapolis 100 screen in Fleet PIDS |
-| **1.103.563** | 11 Dec 2026 | X'Trapolis 2.0 screens, redrawn from real photos |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
