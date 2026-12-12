@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 643 entries, up to version 1.103.584. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 644 entries, up to version 1.103.585. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 643 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 113 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 114 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 643 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.585 · Each line's own notice at Southern Cross
+<sub>12 December 2026</sub>
+
+- Southern Cross board: an empty Regional Trains group now shows each line's own notice with its name, like "Swan Hill Line: Coaches replace trains" and "Bendigo and Echuca lines: Service changes". Before, one line's coach notice could read as if it covered the whole group.
 
 ### v1.103.584 · Southern Cross says why a line has no trains
 <sub>12 December 2026</sub>
