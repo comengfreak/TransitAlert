@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 655 entries, up to version 1.103.596. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 658 entries, up to version 1.103.599. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 655 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 125 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 128 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,25 @@ Every TransitAlert update since the first commit on 13 April 2026: 655 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.599 · One data credit per city on the map
+<sub>13 December 2026</sub>
+
+- Live map: after the map changed to Darwin, the credit line at the bottom named both Transport Victoria and the NT Government. It now names only the city you're looking at.
+- Plan a trip: when the replacement bus is a whole step, the note above the steps says the bus times are PTV's replacement timetable, instead of saying the times don't include the bus.
+
+### v1.103.598 · Darwin and Alice Springs, for everyone
+<sub>13 December 2026</sub>
+
+- Live map: pick Darwin / Palmerston or Alice Springs from the City menu at the top. Every bus stop is on the map; tap one for its next buses from the NT timetable, in local time.
+- In Darwin or Alice Springs the map changes to that city by itself when it finds you there, and back to Melbourne when you're home.
+- The menu says which tools are Melbourne only (trip planner, boards, disruptions) while you're on another city's map.
+- Darwin's stop times read "Palmerston" and "Casuarina via Parap & Museum" instead of "8 PALMERSTON".
+
+### v1.103.597 · Trip steps say "replacement bus" when trains aren't running
+<sub>13 December 2026</sub>
+
+- Plan a trip: when buses replace trains over a whole step, its instructions now say "Take the replacement bus", "the next buses are…" and "I missed this bus", instead of describing a train that isn't running.
 
 ### v1.103.596 · "Get home" says so on phones
 <sub>12 December 2026</sub>
