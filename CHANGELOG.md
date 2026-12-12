@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 651 entries, up to version 1.103.592. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 652 entries, up to version 1.103.593. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 651 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 121 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 122 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 651 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.593 · Bus replacement sections go dotted on the map
+<sub>12 December 2026</sub>
+
+- Live map: where buses replace trains ("between West Footscray and Watergardens"), that stretch of the line is now dotted, and goes back to solid where trains run again. Tap it for the notice. Thanks to the rider at Tottenham who suggested it.
+- Disruptions: each train line's card now shows how late its trains are running right now, from the trains' own live times ("Mostly on time · 1 train 9 min late").
 
 ### v1.103.592 · Warns when your connecting bus is the last one for hours
 <sub>12 December 2026</sub>
