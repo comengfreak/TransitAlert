@@ -61,6 +61,8 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.595** | 12 Dec 2026 | Get home in one tap |
+| **1.103.594** | 12 Dec 2026 | A weekly email with what's new |
 | **1.103.593** | 12 Dec 2026 | Bus replacement sections go dotted on the map |
 | **1.103.592** | 12 Dec 2026 | Warns when your connecting bus is the last one for hours |
 | **1.103.591** | 12 Dec 2026 | Switch to the other station in one tap |
@@ -70,8 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.587** | 12 Dec 2026 | Town Hall: change here for Flinders Street |
 | **1.103.586** | 12 Dec 2026 | Start your journey even before every connection is confirmed |
 | **1.103.585** | 12 Dec 2026 | Each line's own notice at Southern Cross |
-| **1.103.584** | 12 Dec 2026 | Southern Cross says why a line has no trains |
-| **1.103.583** | 12 Dec 2026 | Send us a photo of a train's screen |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

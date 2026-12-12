@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 652 entries, up to version 1.103.593. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 654 entries, up to version 1.103.595. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 652 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 122 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 124 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,16 @@ Every TransitAlert update since the first commit on 13 April 2026: 652 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.595 · Get home in one tap
+<sub>12 December 2026</sub>
+
+- Live map: with a home station set, a new "Get home" button plans the trip from where you are to home. You get the last train tonight, a warning if your bus is the last for hours, and walking or taxi options if a connection has already gone.
+
+### v1.103.594 · A weekly email with what's new
+<sub>12 December 2026</sub>
+
+- If you have an account, you'll get one short email on Sundays listing that week's changes, and you can reply to it with ideas or problems. Nothing in a week without changes, and every email has a one-click unsubscribe.
 
 ### v1.103.593 · Bus replacement sections go dotted on the map
 <sub>12 December 2026</sub>
