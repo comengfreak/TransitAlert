@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 649 entries, up to version 1.103.590. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 651 entries, up to version 1.103.592. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 649 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 119 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 121 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,16 @@ Every TransitAlert update since the first commit on 13 April 2026: 649 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.592 · Warns when your connecting bus is the last one for hours
+<sub>12 December 2026</sub>
+
+- Plan a trip: when the bus or tram after your train is the last one before a long gap, the trip says so, with when the next one runs, so you know not to miss your train.
+
+### v1.103.591 · Switch to the other station in one tap
+<sub>12 December 2026</sub>
+
+- Plan a trip: in "Other ways to finish", a suggestion like "Get off at Narre Warren instead" now has a "Switch to this way" button when the planner has that route, so your journey, alerts and Live Activity follow it.
 
 ### v1.103.590 · Live Activity follows your phone when the train's GPS lags
 <sub>12 December 2026</sub>
