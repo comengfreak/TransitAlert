@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 642 entries, up to version 1.103.583. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 643 entries, up to version 1.103.584. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 642 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 112 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 113 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 642 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.584 · Southern Cross says why a line has no trains
+<sub>12 December 2026</sub>
+
+- Southern Cross board: when coaches replace a V/Line line's trains, its group no longer just disappears from Regional Trains. It says "No trains listed" with PTV's own notice, like "Coaches replace trains for part of the journey", linked to the details. This weekend that's the Geelong, Warrnambool, Bendigo, Swan Hill, Seymour and Shepparton lines.
 
 ### v1.103.583 · Send us a photo of a train's screen
 <sub>12 December 2026</sub>
