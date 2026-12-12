@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 644 entries, up to version 1.103.585. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 646 entries, up to version 1.103.587. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 644 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 114 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 116 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,17 @@ Every TransitAlert update since the first commit on 13 April 2026: 644 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.587 · Town Hall: change here for Flinders Street
+<sub>12 December 2026</sub>
+
+- Stopping patterns: Town Hall now says "Change here for Flinders Street lines (underground link)", because it's joined to Flinders Street underground. State Library does the same for Melbourne Central.
+
+### v1.103.586 · Start your journey even before every connection is confirmed
+<sub>12 December 2026</sub>
+
+- Plan a trip: "Start journey" no longer refuses with "Journey connections aren't confirmed yet". It starts straight away so the walk to your station and your train are guided, and tells you which part isn't confirmed. Add trip card works the same way.
+- When there's no bus or tram after your train at all, it now says so ("No bus 828 you can catch after your train gets in at 9:25 pm") instead of "isn't confirmed yet".
 
 ### v1.103.585 · Each line's own notice at Southern Cross
 <sub>12 December 2026</sub>
