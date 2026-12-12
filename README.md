@@ -61,6 +61,8 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.592** | 12 Dec 2026 | Warns when your connecting bus is the last one for hours |
+| **1.103.591** | 12 Dec 2026 | Switch to the other station in one tap |
 | **1.103.590** | 12 Dec 2026 | Live Activity follows your phone when the train's GPS lags |
 | **1.103.589** | 12 Dec 2026 | No bus at your station? Other ways to finish |
 | **1.103.588** | 12 Dec 2026 | No bus after your train? Walk the last bit instead |
@@ -70,8 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.584** | 12 Dec 2026 | Southern Cross says why a line has no trains |
 | **1.103.583** | 12 Dec 2026 | Send us a photo of a train's screen |
 | **1.103.582** | 12 Dec 2026 | Ask Siri for Near me or to plan a trip |
-| **1.103.581** | 12 Dec 2026 | Special trains to follow |
-| **1.103.580** | 12 Dec 2026 | Report liveries |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
