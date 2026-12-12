@@ -61,6 +61,9 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.590** | 12 Dec 2026 | Live Activity follows your phone when the train's GPS lags |
+| **1.103.589** | 12 Dec 2026 | No bus at your station? Other ways to finish |
+| **1.103.588** | 12 Dec 2026 | No bus after your train? Walk the last bit instead |
 | **1.103.587** | 12 Dec 2026 | Town Hall: change here for Flinders Street |
 | **1.103.586** | 12 Dec 2026 | Start your journey even before every connection is confirmed |
 | **1.103.585** | 12 Dec 2026 | Each line's own notice at Southern Cross |
@@ -69,9 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.582** | 12 Dec 2026 | Ask Siri for Near me or to plan a trip |
 | **1.103.581** | 12 Dec 2026 | Special trains to follow |
 | **1.103.580** | 12 Dec 2026 | Report liveries |
-| **1.103.579** | 12 Dec 2026 | Get-off alarms, and widgets that open what you tapped |
-| **1.103.578** | 11 Dec 2026 | Live Activities show your platform, and say what you're on |
-| **1.103.577** | 11 Dec 2026 | The trip planner map fills with your trip |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

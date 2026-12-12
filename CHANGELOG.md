@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 646 entries, up to version 1.103.587. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 649 entries, up to version 1.103.590. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 646 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 116 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 119 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,21 @@ Every TransitAlert update since the first commit on 13 April 2026: 646 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.590 · Live Activity follows your phone when the train's GPS lags
+<sub>12 December 2026</sub>
+
+- On a train, the Live Activity could sit on "At Westall, dwelling" after you'd reached Springvale, because the train's own position was behind. Now your phone's location (while the app is open and you've been moving with the train) places the train when it's newer, so the station, "dwelling" and stops-to-go stay right. The train's GPS is still used whenever it's up to date.
+
+### v1.103.589 · No bus at your station? Other ways to finish
+<sub>12 December 2026</sub>
+
+- Plan a trip: when no bus runs after your train, a new "Other ways to finish" card checks the other stations your train stops at near your destination for a bus that's still running ("Get off at Narre Warren instead: bus 828 at 9:31 pm"), alongside walking and a taxi or rideshare.
+
+### v1.103.588 · No bus after your train? Walk the last bit instead
+<sub>12 December 2026</sub>
+
+- Plan a trip: late at night the planner could pick a bus that had already stopped for the night. Once it finds there's no bus after your train, it now offers "Walk from Berwick instead · 2.3 km (~30 min)". One tap swaps the bus for the walk, and the journey is confirmed and ready to start.
 
 ### v1.103.587 · Town Hall: change here for Flinders Street
 <sub>12 December 2026</sub>
