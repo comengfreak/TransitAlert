@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 674 entries, up to version 1.103.615. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 677 entries, up to version 1.103.618. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 674 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 144 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 147 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,24 @@ Every TransitAlert update since the first commit on 13 April 2026: 674 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.618 · Sharper X'Trapolis 2.0 and HCMT details
+<sub>13 December 2026</sub>
+
+- X'Trapolis 2.0: the yellow outline and black mask now run down the whole front, with the headlights below, and the driver's door wears the triangle pattern.
+- HCMT: blue triangle pattern at the car ends like the real trains, a cab door and side window behind the front, and windows split into separate panes.
+
+### v1.103.617 · Full-length X'Trapolis 2.0 and HCMT, and terms of use
+<sub>13 December 2026</sub>
+
+- The X'Trapolis 2.0 is now drawn as its whole 6-car set and the HCMT as all 7 cars, with the details checked against photos: the cab cameras, the 2.0's yellow-framed windscreen, driver's door and yellow-framed doors, and the HCMT's charcoal body.
+- New terms of use, under Settings → About → Terms: what you can do with TransitAlert, what you can't (copying, scraping or reselling it, or using it to harass people or post false reports), and your rights under Australian Consumer Law.
+
+### v1.103.616 · The X'Trapolis 2.0 gets its own drawing
+<sub>13 December 2026</sub>
+
+- The newest trains (X'Trapolis 2.0, on the Upfield, Craigieburn and Frankston lines) now look like themselves on the iPhone lock screen and Dynamic Island: blue faceted cab, the big windscreen framed in yellow, silver body with blue doors. Before, they borrowed the older X'Trapolis drawing.
+- They also turn up now and then on the loading screen.
 
 ### v1.103.615 · Your line colours, everywhere
 <sub>13 December 2026</sub>
