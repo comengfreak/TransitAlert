@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 677 entries, up to version 1.103.618. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 678 entries, up to version 1.103.619. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 677 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 147 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 148 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 677 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.619 · Draw your own replacement-bus stretch
+<sub>13 December 2026</sub>
+
+- Settings → My replacement buses: pick a line and two stations (Upwey to Tecoma, say) and the live map draws that stretch dotted, like PTV's replacement buses. Tap it to remove it. It's only on your phone and doesn't change trip plans or alerts. Thanks to the rider who suggested it.
 
 ### v1.103.618 · Sharper X'Trapolis 2.0 and HCMT details
 <sub>13 December 2026</sub>
