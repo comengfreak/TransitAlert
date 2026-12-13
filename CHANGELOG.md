@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 684 entries, up to version 1.103.625. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 685 entries, up to version 1.103.626. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 684 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 154 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 155 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 684 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.626 · Terms of use, accepted before you start
+<sub>14 December 2026</sub>
+
+- The first time you open TransitAlert on a device, it shows the terms of use to read to the end and accept. A bar shows how far through you are, and Decline says plainly what that means. You're asked again only when the terms change. TV and station screens keep running without it.
+- The welcome tour names your lines ("Alamein, Belgrave, Glen Waverley, Lilydale") instead of railway group names like "Burnley group".
 
 ### v1.103.625 · V/Line boards say when coaches replace trains
 <sub>14 December 2026</sub>
