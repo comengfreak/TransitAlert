@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 663 entries, up to version 1.103.604. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 665 entries, up to version 1.103.606. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 663 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 133 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 135 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,16 @@ Every TransitAlert update since the first commit on 13 April 2026: 663 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.606 · City stations: your platform first
+<sub>13 December 2026</sub>
+
+- At Flinders Street, Southern Cross and the City Loop stations, the board now puts the platform you last opened a train on at the top, marked "your usual". No more scrolling past eight platforms to reach yours.
+
+### v1.103.605 · Disruptions: real problems stand out
+<sub>13 December 2026</sub>
+
+- Metro line cards no longer say "station notice" when the only notice is a lift, car park or entrance change. Nearly every line had it, so the lines with buses or works were harder to spot. Open a line to see its station notices.
 
 ### v1.103.604 · Departure boards: your next train first
 <sub>13 December 2026</sub>
