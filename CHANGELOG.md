@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 667 entries, up to version 1.103.608. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 668 entries, up to version 1.103.609. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 667 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 137 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 138 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 667 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.609 · A calmer map the first time you open it
+<sub>13 December 2026</sub>
+
+- The first time you open TransitAlert on a phone, the disruption banner is one line while the "Just the basics?" card is showing, so you can see the map between them. Tap the banner for the whole notice.
+- Fixed: someone opening TransitAlert for the very first time got a "What's new" popup about changes they'd never seen, and never the "Just the basics?" offer. The app now tells a new rider from a returning one properly.
 
 ### v1.103.608 · Trip planner: each step in two lines
 <sub>13 December 2026</sub>
