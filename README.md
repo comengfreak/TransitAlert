@@ -61,6 +61,8 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.625** | 14 Dec 2026 | V/Line boards say when coaches replace trains |
+| **1.103.624** | 14 Dec 2026 | Adelaide for everyone, and draw your replacement bus from the map |
 | **1.103.623** | 14 Dec 2026 | X'Trapolis 2.0 always in the map filter |
 | **1.103.622** | 14 Dec 2026 | My replacement buses tells you what it did |
 | **1.103.621** | 14 Dec 2026 | Start here: a simple guide |
@@ -70,8 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.617** | 13 Dec 2026 | Full-length X'Trapolis 2.0 and HCMT, and terms of use |
 | **1.103.616** | 13 Dec 2026 | The X'Trapolis 2.0 gets its own drawing |
 | **1.103.615** | 13 Dec 2026 | Your line colours, everywhere |
-| **1.103.614** | 13 Dec 2026 | Which side to get off |
-| **1.103.613** | 13 Dec 2026 | A proper welcome tour |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
