@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 680 entries, up to version 1.103.621. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 682 entries, up to version 1.103.623. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 680 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 150 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 152 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,16 @@ Every TransitAlert update since the first commit on 13 April 2026: 680 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.623 · X'Trapolis 2.0 always in the map filter
+<sub>14 December 2026</sub>
+
+- A rider asked why X'Trapolis 2.0 trains weren't showing. They do show when one runs, but only a few new sets are in service yet, and the map's train-type filter used to hide the choice when none were running. Now X'Trapolis 2.0 stays in the filter at 0, and picking it then links to the tracker, which says when each set was last seen.
+
+### v1.103.622 · My replacement buses tells you what it did
+<sub>14 December 2026</sub>
+
+- Adding or removing your own replacement-bus stretch now says so ("Added Belgrave line, Upwey to Tecoma. It's on the live map now."), on screen and out loud for VoiceOver and TalkBack. Adding one you already have says it's already on your map.
 
 ### v1.103.621 · Start here: a simple guide
 <sub>14 December 2026</sub>

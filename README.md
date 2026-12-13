@@ -61,6 +61,8 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.623** | 14 Dec 2026 | X'Trapolis 2.0 always in the map filter |
+| **1.103.622** | 14 Dec 2026 | My replacement buses tells you what it did |
 | **1.103.621** | 14 Dec 2026 | Start here: a simple guide |
 | **1.103.620** | 13 Dec 2026 | Try TransitAlert on any device |
 | **1.103.619** | 13 Dec 2026 | Draw your own replacement-bus stretch |
@@ -70,8 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.615** | 13 Dec 2026 | Your line colours, everywhere |
 | **1.103.614** | 13 Dec 2026 | Which side to get off |
 | **1.103.613** | 13 Dec 2026 | A proper welcome tour |
-| **1.103.612** | 13 Dec 2026 | Your whole train on the lock screen |
-| **1.103.611** | 13 Dec 2026 | Pick your own line colours |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
