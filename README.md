@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.607** | 13 Dec 2026 | Trip planner: replacement buses read like buses |
 | **1.103.606** | 13 Dec 2026 | City stations: your platform first |
 | **1.103.605** | 13 Dec 2026 | Disruptions: real problems stand out |
 | **1.103.604** | 13 Dec 2026 | Departure boards: your next train first |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.599** | 13 Dec 2026 | One data credit per city on the map |
 | **1.103.598** | 13 Dec 2026 | Darwin and Alice Springs, for everyone |
 | **1.103.597** | 13 Dec 2026 | Trip steps say "replacement bus" when trains aren't running |
-| **1.103.596** | 12 Dec 2026 | "Get home" says so on phones |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
