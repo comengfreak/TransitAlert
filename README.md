@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.619** | 13 Dec 2026 | Draw your own replacement-bus stretch |
 | **1.103.618** | 13 Dec 2026 | Sharper X'Trapolis 2.0 and HCMT details |
 | **1.103.617** | 13 Dec 2026 | Full-length X'Trapolis 2.0 and HCMT, and terms of use |
 | **1.103.616** | 13 Dec 2026 | The X'Trapolis 2.0 gets its own drawing |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.611** | 13 Dec 2026 | Pick your own line colours |
 | **1.103.610** | 13 Dec 2026 | Near me: just trains, trams or buses |
 | **1.103.609** | 13 Dec 2026 | A calmer map the first time you open it |
-| **1.103.608** | 13 Dec 2026 | Trip planner: each step in two lines |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
