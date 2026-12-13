@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 678 entries, up to version 1.103.619. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 679 entries, up to version 1.103.620. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 678 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 148 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 149 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 678 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.620 · Try TransitAlert on any device
+<sub>13 December 2026</sub>
+
+- transit-alert.com/try: see the app on an iPhone, iPad, Android phone or tablet, Apple Watch, Wear OS watch or TV before installing it. The phones, tablets and TV run the real app; beside them is every widget in every size, the iPhone Live Activity and Dynamic Island, lock-screen widgets, Android's trip notification, and the watch apps' screens and complications, filled with live times. Linked from About.
 
 ### v1.103.619 · Draw your own replacement-bus stretch
 <sub>13 December 2026</sub>
