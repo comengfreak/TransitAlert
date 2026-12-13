@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 668 entries, up to version 1.103.609. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 672 entries, up to version 1.103.613. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 668 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 138 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 142 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,32 @@ Every TransitAlert update since the first commit on 13 April 2026: 668 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.613 · A proper welcome tour
+<sub>13 December 2026</sub>
+
+- New riders get a one-minute tour: disruption alerts switched on for every line and every kind of disruption (untick any lines you never use), notifications turned on, then the map, Near me, the trip planner, disruptions and the lock screen, each with a button that opens it.
+- Already using the app? Settings → About → Show the tour again.
+
+### v1.103.612 · Your whole train on the lock screen
+<sub>13 December 2026</sub>
+
+- iPhone: under the stop track, the Live Activity draws every carriage of the train you're on, coupled the way it's running: two 3-car units on a Comeng, Siemens or X'Trapolis, 7 cars for an HCMT, 6 for an X'Trapolis 2.0, 3 on the Alamein and Williamstown shuttles. Nothing is drawn when the feed doesn't say. Needs the next TestFlight build.
+- Line colours in Settings now group the lines as they run today: Sunbury with Cranbourne and Pakenham through the Metro Tunnel.
+- Disruptions: buses replacing trains show the replacement bus from the loading screen, and the page has the TransitAlert icon by the date.
+
+### v1.103.611 · Pick your own line colours
+<sub>13 December 2026</sub>
+
+- Settings has Line colours: tap any Metro line and choose a new colour. The map, departure boards, badges and trip planner all use it. Reset puts the official colour back. Only on your phone.
+- iPhone: the lock screen looks more like the screen on the train you're on. X'Trapolis 100 in orange LED, HCMT with the line-colour bar, Siemens on black with the line colour, VLocity in amber. Needs the next TestFlight build.
+- iPhone: the Burnley lines' navy was hard to see on the black screens, so it's lighter on the track there.
+
+### v1.103.610 · Near me: just trains, trams or buses
+<sub>13 December 2026</sub>
+
+- Near me has Trains, Trams and Buses buttons. Tap one to see only that, tap more to add them, or Show all. It remembers your choice on your phone. Trains include V/Line.
+- iPhone: when a train, tram or bus stops sending its position and your phone on board is keeping your trip moving, the lock screen and Dynamic Island say "PHONE GPS". Needs the next TestFlight build.
 
 ### v1.103.609 · A calmer map the first time you open it
 <sub>13 December 2026</sub>

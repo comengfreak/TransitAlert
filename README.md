@@ -61,6 +61,10 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.613** | 13 Dec 2026 | A proper welcome tour |
+| **1.103.612** | 13 Dec 2026 | Your whole train on the lock screen |
+| **1.103.611** | 13 Dec 2026 | Pick your own line colours |
+| **1.103.610** | 13 Dec 2026 | Near me: just trains, trams or buses |
 | **1.103.609** | 13 Dec 2026 | A calmer map the first time you open it |
 | **1.103.608** | 13 Dec 2026 | Trip planner: each step in two lines |
 | **1.103.607** | 13 Dec 2026 | Trip planner: replacement buses read like buses |
@@ -68,10 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.605** | 13 Dec 2026 | Disruptions: real problems stand out |
 | **1.103.604** | 13 Dec 2026 | Departure boards: your next train first |
 | **1.103.603** | 13 Dec 2026 | Freight: quick picks are places you can stand |
-| **1.103.602** | 13 Dec 2026 | A Freight page, and every station a freight train passes |
-| **1.103.601** | 13 Dec 2026 | Get home picks the stop with the shorter walk |
-| **1.103.600** | 13 Dec 2026 | Get home in Darwin and Alice Springs, and every route on the map |
-| **1.103.599** | 13 Dec 2026 | One data credit per city on the map |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
