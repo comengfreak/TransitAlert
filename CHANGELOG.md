@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 682 entries, up to version 1.103.623. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 684 entries, up to version 1.103.625. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 682 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 152 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 154 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,17 @@ Every TransitAlert update since the first commit on 13 April 2026: 682 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.625 · V/Line boards say when coaches replace trains
+<sub>14 December 2026</sub>
+
+- V/Line station boards (Ballarat, Bendigo, Geelong and the rest) now show the line's current notices above the departures. Ballarat's board listed every train as Cancelled with no word of the coaches running instead this week; now it says coaches replace trains, and until when.
+
+### v1.103.624 · Adelaide for everyone, and draw your replacement bus from the map
+<sub>14 December 2026</sub>
+
+- Adelaide is on the map for everyone, not just beta testers: Adelaide Metro's trains, trams and buses live (pick Adelaide in the map's City menu, or it switches when you're there). Tap a vehicle for its route and where it's going, or any stop for its timetable. Trip planning, boards and alerts stay Melbourne's.
+- The map's Filters panel now has My replacement buses: pick the line and two stations and the dotted stretch appears on the map you're looking at, without going to Settings.
 
 ### v1.103.623 · X'Trapolis 2.0 always in the map filter
 <sub>14 December 2026</sub>
