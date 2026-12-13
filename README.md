@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.609** | 13 Dec 2026 | A calmer map the first time you open it |
 | **1.103.608** | 13 Dec 2026 | Trip planner: each step in two lines |
 | **1.103.607** | 13 Dec 2026 | Trip planner: replacement buses read like buses |
 | **1.103.606** | 13 Dec 2026 | City stations: your platform first |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.601** | 13 Dec 2026 | Get home picks the stop with the shorter walk |
 | **1.103.600** | 13 Dec 2026 | Get home in Darwin and Alice Springs, and every route on the map |
 | **1.103.599** | 13 Dec 2026 | One data credit per city on the map |
-| **1.103.598** | 13 Dec 2026 | Darwin and Alice Springs, for everyone |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
