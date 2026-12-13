@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 672 entries, up to version 1.103.613. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 674 entries, up to version 1.103.615. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 672 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 142 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 144 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,17 @@ Every TransitAlert update since the first commit on 13 April 2026: 672 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.615 · Your line colours, everywhere
+<sub>13 December 2026</sub>
+
+- If you've picked your own line colours, the trip planner's line chips and route, the dotted replacement-bus lines on the map and your passport now use them too. Before, a few of these stayed in the official colour.
+
+### v1.103.614 · Which side to get off
+<sub>13 December 2026</sub>
+
+- On a train, the "your stop is next" and "now arriving" notifications say which side the doors open, at stations where we know it for certain.
+- iPhone: the lock screen shows LEFT DOORS or RIGHT DOORS beside the platform once your stop is next. Needs the next TestFlight build.
 
 ### v1.103.613 · A proper welcome tour
 <sub>13 December 2026</sub>

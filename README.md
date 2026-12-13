@@ -61,6 +61,8 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.615** | 13 Dec 2026 | Your line colours, everywhere |
+| **1.103.614** | 13 Dec 2026 | Which side to get off |
 | **1.103.613** | 13 Dec 2026 | A proper welcome tour |
 | **1.103.612** | 13 Dec 2026 | Your whole train on the lock screen |
 | **1.103.611** | 13 Dec 2026 | Pick your own line colours |
@@ -70,8 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.607** | 13 Dec 2026 | Trip planner: replacement buses read like buses |
 | **1.103.606** | 13 Dec 2026 | City stations: your platform first |
 | **1.103.605** | 13 Dec 2026 | Disruptions: real problems stand out |
-| **1.103.604** | 13 Dec 2026 | Departure boards: your next train first |
-| **1.103.603** | 13 Dec 2026 | Freight: quick picks are places you can stand |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
