@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 679 entries, up to version 1.103.620. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 680 entries, up to version 1.103.621. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 679 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 149 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 150 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 679 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.621 · Start here: a simple guide
+<sub>14 December 2026</sub>
+
+- New Start here page (transit-alert.com/start, in the menu) for anyone who isn't into tech: five plain questions like "When does my next train leave?" with a big button for each, what words like Platform and Replacement bus mean, and what to do without a smartphone.
+- One tap on it turns on bigger text or the simpler menu, and another tap undoes it.
 
 ### v1.103.620 · Try TransitAlert on any device
 <sub>13 December 2026</sub>
