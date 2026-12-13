@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 658 entries, up to version 1.103.599. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 663 entries, up to version 1.103.604. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 658 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 128 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 133 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,39 @@ Every TransitAlert update since the first commit on 13 April 2026: 658 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.604 · Departure boards: your next train first
+<sub>13 December 2026</sub>
+
+- Station boards now show the next departures straight under the station name. On a phone you used to scroll past stamps, line badges and six buttons before the first time.
+- Plan from here, Show on map, Platform screen, stamps and line badges are still there, just below the departures. Trains approaching and Just left sit under the board too.
+
+### v1.103.603 · Freight: quick picks are places you can stand
+<sub>13 December 2026</sub>
+
+- Freight page: the quick picks are stations and platforms you can watch from (Tottenham, West Footscray, Sunshine, Broadmeadows, Seymour…). Junctions like Anzac and Manor are still in "All places".
+
+### v1.103.602 · A Freight page, and every station a freight train passes
+<sub>13 December 2026</sub>
+
+- New Freight page (menu → For train fans → Freight): every place in ARTC's freight plan is one tap away, busiest first, with the next planned trains there. It remembers your spot.
+- Open any freight train for "Every station and time": its whole planned run, place by place, with your station in bold.
+- Freight used to be only inside a station's departure board, so you had to know which stations had any.
+
+### v1.103.601 · Get home picks the stop with the shorter walk
+<sub>13 December 2026</sub>
+
+- Darwin and Alice Springs: when the same bus stops near you twice, Get home now sends you to the closer stop (it could pick one 10 minutes away for the same bus home).
+- Darwin's routes, which all share one red, are drawn finer, so the stops stand out.
+- A stop where buses only finish (Casuarina Bradshaw Terrace Terminus) now points to the stops nearby they leave from, instead of just "Nothing leaves here".
+
+### v1.103.600 · Get home in Darwin and Alice Springs, and every route on the map
+<sub>13 December 2026</sub>
+
+- Darwin and Alice Springs: tap your home stop and "Set as my home stop". Then "Get home" on the map lists the buses from the stops near you that reach home, soonest home first, with the walk to each stop and the time you get home.
+- Every route is drawn on the map in its colour, so the network makes sense at a glance instead of being loose dots.
+- "Timetable only" sits beside the bus button, and on a stop's card the timetable note comes before the times instead of under them.
+- In the menu, the Melbourne-only tools step aside while you're on another city's map, with a line on how to get back to them.
 
 ### v1.103.599 · One data credit per city on the map
 <sub>13 December 2026</sub>

@@ -61,17 +61,17 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.604** | 13 Dec 2026 | Departure boards: your next train first |
+| **1.103.603** | 13 Dec 2026 | Freight: quick picks are places you can stand |
+| **1.103.602** | 13 Dec 2026 | A Freight page, and every station a freight train passes |
+| **1.103.601** | 13 Dec 2026 | Get home picks the stop with the shorter walk |
+| **1.103.600** | 13 Dec 2026 | Get home in Darwin and Alice Springs, and every route on the map |
 | **1.103.599** | 13 Dec 2026 | One data credit per city on the map |
 | **1.103.598** | 13 Dec 2026 | Darwin and Alice Springs, for everyone |
 | **1.103.597** | 13 Dec 2026 | Trip steps say "replacement bus" when trains aren't running |
 | **1.103.596** | 12 Dec 2026 | "Get home" says so on phones |
 | **1.103.595** | 12 Dec 2026 | Get home in one tap |
 | **1.103.594** | 12 Dec 2026 | A weekly email with what's new |
-| **1.103.593** | 12 Dec 2026 | Bus replacement sections go dotted on the map |
-| **1.103.592** | 12 Dec 2026 | Warns when your connecting bus is the last one for hours |
-| **1.103.591** | 12 Dec 2026 | Switch to the other station in one tap |
-| **1.103.590** | 12 Dec 2026 | Live Activity follows your phone when the train's GPS lags |
-| **1.103.589** | 12 Dec 2026 | No bus at your station? Other ways to finish |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
