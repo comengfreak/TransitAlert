@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 666 entries, up to version 1.103.607. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 667 entries, up to version 1.103.608. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 666 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 136 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 137 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 666 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.608 · Trip planner: each step in two lines
+<sub>13 December 2026</sub>
+
+- Each step of a planned trip now says what to do in two bold lines: which train or bus to take, and where to get off and when. Why this train, the next ones if you miss it and every stop are under Details.
+- "Stay on the same train", live delays and "I missed this train" stay in view.
+- Trips with a replacement bus no longer repeat the bus warning in the tips: the replacement bus card says it once, with the stations.
 
 ### v1.103.607 · Trip planner: replacement buses read like buses
 <sub>13 December 2026</sub>
