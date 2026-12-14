@@ -61,6 +61,8 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.633** | 14 Dec 2026 | Late trams keep their stops, and the one you just got on stays on the board |
+| **1.103.632** | 14 Dec 2026 | Trip planner finds more tram and bus changes |
 | **1.103.631** | 14 Dec 2026 | Last services tonight |
 | **1.103.630** | 14 Dec 2026 | Terms screen works on older phones, TVs and from emails |
 | **1.103.629** | 14 Dec 2026 | No terms, no app |
@@ -70,8 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.625** | 14 Dec 2026 | V/Line boards say when coaches replace trains |
 | **1.103.624** | 14 Dec 2026 | Adelaide for everyone, and draw your replacement bus from the map |
 | **1.103.623** | 14 Dec 2026 | X'Trapolis 2.0 always in the map filter |
-| **1.103.622** | 14 Dec 2026 | My replacement buses tells you what it did |
-| **1.103.621** | 14 Dec 2026 | Start here: a simple guide |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
