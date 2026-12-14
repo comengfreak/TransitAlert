@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 703 entries, up to version 1.103.644. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 704 entries, up to version 1.103.645. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 703 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 2 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 3 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 703 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.645 · Your places: Home, Work, School, friends
+<sub>15 December 2026</sub>
+
+- Save Home, Work, School and friends' places in Settings → Your places. They come first in the trip planner: tap the box and pick one, or type "home", "work", "uni" or a friend's name.
+- Private to you: kept on your device and, signed in, your account, so they follow you to your other devices. Never on your public profile, and a trip you share doesn't include their exact spot. Addresses stay hidden in Settings until you tap Show.
 
 ### v1.103.644 · Plan from the train you're on
 <sub>15 December 2026</sub>
