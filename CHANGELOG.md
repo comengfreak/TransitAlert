@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 706 entries, up to version 1.103.647. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 707 entries, up to version 1.103.648. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 706 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 5 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 6 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 706 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.648 · Getting off earlier, and a share message that says it all
+<sub>15 December 2026</sub>
+
+- Getting picked up partway? On your train in Your trip, pick "Getting off earlier?" and choose the stop. Your trip, stop alerts and the lock screen all switch to it.
+- Sharing the train you're on now says your stop and when you get there, and how late it's running: "I'm on a Pakenham line train, getting off at Caulfield about 12:07 am. It's running 59 min late. I'm in carriage 9038 (car 1 of 7)." Nothing to cut out before you send it.
+- "Copy message" copies just those words with no link, for a quick running-late text. The message shows under the buttons so you can see it first.
 
 ### v1.103.647 · Map labels show the whole journey
 <sub>15 December 2026</sub>
