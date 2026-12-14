@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 702 entries, up to version 1.103.643. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 703 entries, up to version 1.103.644. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 702 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 1 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 2 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 702 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.644 · Plan from the train you're on
+<sub>15 December 2026</sub>
+
+- On a locked train, "Plan from <next stop>" opens the planner from the next station, leaving when your train gets there, so you can find a faster connection or another way home without getting off first.
 
 ### v1.103.643 · Shopping centres in search
 <sub>15 December 2026</sub>

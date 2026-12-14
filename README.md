@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.644** | 15 Dec 2026 | Plan from the train you're on |
 | **1.103.643** | 15 Dec 2026 | Shopping centres in search |
 | **1.103.642** | 14 Dec 2026 | Held trains stay on the map |
 | **1.103.641** | 14 Dec 2026 | Map taps fixed |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.636** | 14 Dec 2026 | Gippsland platforms you can trust, and a better Apple Watch |
 | **1.103.635** | 14 Dec 2026 | Whole trains that follow the curves, and widgets that say where a train is stabled |
 | **1.103.634** | 14 Dec 2026 | Meet me in carriage …, trains that stay on the track, and lighter map options |
-| **1.103.633** | 14 Dec 2026 | Late trams keep their stops, and the one you just got on stays on the board |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
