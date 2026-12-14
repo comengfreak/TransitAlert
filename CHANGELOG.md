@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 690 entries, up to version 1.103.631. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 692 entries, up to version 1.103.633. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 690 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 160 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 162 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,19 @@ Every TransitAlert update since the first commit on 13 April 2026: 690 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.633 · Late trams keep their stops, and the one you just got on stays on the board
+<sub>14 December 2026</sub>
+
+- A tram running more than 8 minutes late, seen only through TramTracker, showed no stops when you tapped it. TransitAlert now finds its run even when it's up to 25 minutes late.
+- The last tram or bus that left on each route stays on the stop board for 5 minutes, marked Just left, so if you've just got on you can still tap it and follow your trip.
+- On a planned trip, if you're at the stop when your tram or bus comes and then move off with it, TransitAlert now knows you're on it. Before, once it left the stop the trip thought you'd missed it and told you about another route instead.
+- Plan a trip no longer offers a bus with no route number as a change.
+
+### v1.103.632 · Trip planner finds more tram and bus changes
+<sub>14 December 2026</sub>
+
+- Plan a trip looks at more of the trams and buses near each end when a trip needs a change, so faster tram + bus trips aren't missed. One trip was offered a 43 min bus + bus route when a tram then a bus took about 32 min.
 
 ### v1.103.631 · Last services tonight
 <sub>14 December 2026</sub>
