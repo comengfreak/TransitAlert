@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 705 entries, up to version 1.103.646. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 706 entries, up to version 1.103.647. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 705 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 4 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 5 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 705 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.647 · Map labels show the whole journey
+<sub>15 December 2026</sub>
+
+- Tap a train and its label shows the whole trip it's running, not just the current leg: "Sunbury → East Pakenham" for a Metro Tunnel train that changes number at Town Hall, with the route ("Via Metro Tunnel", "Via City Loop", "Via Altona Loop"), the train ("HCMT Set 46") and when it left and gets in. Late trains say how late; timetable-only times say so.
+- Trams and buses: "96 · East Brunswick → St Kilda Beach" with the tram class and number, or the bus company and number.
+- V/Line labels add the train ("VLocity Set 80").
 
 ### v1.103.646 · Lock screen disruptions about your trip
 <sub>15 December 2026</sub>
