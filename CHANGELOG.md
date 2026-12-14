@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 695 entries, up to version 1.103.636. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 696 entries, up to version 1.103.637. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 695 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 165 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 166 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 695 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.637 · Press the stop button
+<sub>14 December 2026</sub>
+
+- On a tram or bus, the Live Activity now says when it's at a stop and for how long, when it's left, and when it went straight past a stop without stopping.
+- Once the stop before yours is behind you, or the bus is waiting at it, the Live Activity says "Press the stop button" and your phone gets one alert to ring the bell.
+- Sandringham trains cut back to Flinders Street now say Flinders Street, like the platform sign, instead of Werribee or Williamstown.
+- On trains, the Live Activity stops saying "dwelling" as soon as the train starts pulling out, moves on to the next station even when Metro's times lag behind a late train, says "Now arriving" in time, and updates about every 10 seconds.
+- Search no longer lists Pakenham at South Yarra or Richmond, since its trains use the Metro Tunnel. It comes back while a disruption sends them that way.
 
 ### v1.103.636 · Gippsland platforms you can trust, and a better Apple Watch
 <sub>14 December 2026</sub>
