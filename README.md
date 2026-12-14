@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.649** | 15 Dec 2026 | Tap a stop on your train to see its board |
 | **1.103.648** | 15 Dec 2026 | Getting off earlier, and a share message that says it all |
 | **1.103.647** | 15 Dec 2026 | Map labels show the whole journey |
 | **1.103.646** | 15 Dec 2026 | Lock screen disruptions about your trip |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.641** | 14 Dec 2026 | Map taps fixed |
 | **1.103.640** | 14 Dec 2026 | Tap a stop to get off there |
 | **1.103.639** | 14 Dec 2026 | Your locked train stays found |
-| **1.103.638** | 14 Dec 2026 | Waiting for your train |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

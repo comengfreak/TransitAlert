@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 707 entries, up to version 1.103.648. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 708 entries, up to version 1.103.649. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 707 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 6 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 7 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 707 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.649 · Tap a stop on your train to see its board
+<sub>15 December 2026</sub>
+
+- On the train you're riding, tap any stop in Your trip to open that station's live board. Across the top: when your train gets there, the platform, and how late it's running.
+- Getting off early? "Get off here" on that board ends your trip there; stop alerts, the lock screen and your share message all follow. This replaces the "Getting off earlier?" list.
 
 ### v1.103.648 · Getting off earlier, and a share message that says it all
 <sub>15 December 2026</sub>
