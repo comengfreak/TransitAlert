@@ -61,6 +61,8 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.636** | 14 Dec 2026 | Gippsland platforms you can trust, and a better Apple Watch |
+| **1.103.635** | 14 Dec 2026 | Whole trains that follow the curves, and widgets that say where a train is stabled |
 | **1.103.634** | 14 Dec 2026 | Meet me in carriage …, trains that stay on the track, and lighter map options |
 | **1.103.633** | 14 Dec 2026 | Late trams keep their stops, and the one you just got on stays on the board |
 | **1.103.632** | 14 Dec 2026 | Trip planner finds more tram and bus changes |
@@ -70,8 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.628** | 14 Dec 2026 | Terms screen fixes |
 | **1.103.627** | 14 Dec 2026 | What TransitAlert is, said plainly |
 | **1.103.626** | 14 Dec 2026 | Terms of use, accepted before you start |
-| **1.103.625** | 14 Dec 2026 | V/Line boards say when coaches replace trains |
-| **1.103.624** | 14 Dec 2026 | Adelaide for everyone, and draw your replacement bus from the map |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
