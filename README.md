@@ -61,6 +61,8 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.629** | 14 Dec 2026 | No terms, no app |
+| **1.103.628** | 14 Dec 2026 | Terms screen fixes |
 | **1.103.627** | 14 Dec 2026 | What TransitAlert is, said plainly |
 | **1.103.626** | 14 Dec 2026 | Terms of use, accepted before you start |
 | **1.103.625** | 14 Dec 2026 | V/Line boards say when coaches replace trains |
@@ -70,8 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.621** | 14 Dec 2026 | Start here: a simple guide |
 | **1.103.620** | 13 Dec 2026 | Try TransitAlert on any device |
 | **1.103.619** | 13 Dec 2026 | Draw your own replacement-bus stretch |
-| **1.103.618** | 13 Dec 2026 | Sharper X'Trapolis 2.0 and HCMT details |
-| **1.103.617** | 13 Dec 2026 | Full-length X'Trapolis 2.0 and HCMT, and terms of use |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
