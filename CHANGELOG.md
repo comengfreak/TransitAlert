@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 698 entries, up to version 1.103.639. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 699 entries, up to version 1.103.640. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 698 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 168 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 169 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 698 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.640 · Tap a stop to get off there
+<sub>14 December 2026</sub>
+
+- On your trip card, tap any stop in your train's stopping pattern to get off there instead. The Live Activity follows the new stop.
+- Train stations on the map now show above your trip's line, so you can still see and tap them.
+- New reports: held behind a V/Line or freight train, train fault (brakes, doors, power), and Authorised Officers got off. Always touch on: officers can get back on.
 
 ### v1.103.639 · Your locked train stays found
 <sub>14 December 2026</sub>
