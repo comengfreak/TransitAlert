@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 685 entries, up to version 1.103.626. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 686 entries, up to version 1.103.627. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 685 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 155 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 156 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 685 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.627 · What TransitAlert is, said plainly
+<sub>14 December 2026</sub>
+
+- What is TransitAlert? now starts with what it is: all of Melbourne's public transport, not just the trains; free on Android, iPhone and the web; which train set is which; and made with riders.
+- Pages that only describe the app (What is TransitAlert, About, Install) open without the terms screen first. Using the app still needs the terms accepted.
+- The try-it page is now called See it before you install it.
 
 ### v1.103.626 · Terms of use, accepted before you start
 <sub>14 December 2026</sub>
