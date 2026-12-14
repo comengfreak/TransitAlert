@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.641** | 14 Dec 2026 | Map taps fixed |
 | **1.103.640** | 14 Dec 2026 | Tap a stop to get off there |
 | **1.103.639** | 14 Dec 2026 | Your locked train stays found |
 | **1.103.638** | 14 Dec 2026 | Waiting for your train |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.633** | 14 Dec 2026 | Late trams keep their stops, and the one you just got on stays on the board |
 | **1.103.632** | 14 Dec 2026 | Trip planner finds more tram and bus changes |
 | **1.103.631** | 14 Dec 2026 | Last services tonight |
-| **1.103.630** | 14 Dec 2026 | Terms screen works on older phones, TVs and from emails |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
