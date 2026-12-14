@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 700 entries, up to version 1.103.641. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 701 entries, up to version 1.103.642. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 700 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 170 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 700 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.642 · Held trains stay on the map
+<sub>14 December 2026</sub>
+
+- A Metro train whose GPS stops updating, often during a long hold at a platform, no longer disappears. It's placed from its live stop times and marked as estimated.
+- On a train with old GPS, the next stop and stops left now keep moving with the live times instead of freezing.
+- New report: "Long stop here (driver change or held)".
 
 ### v1.103.641 · Map taps fixed
 <sub>14 December 2026</sub>
