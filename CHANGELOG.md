@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 692 entries, up to version 1.103.633. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 693 entries, up to version 1.103.634. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 692 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 162 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 163 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,17 @@ Every TransitAlert update since the first commit on 13 April 2026: 692 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.634 · Meet me in carriage …, trains that stay on the track, and lighter map options
+<sub>14 December 2026</sub>
+
+- Share the train you're on with your carriage and when you get in. Your friend's map lights up your carriage, and the link card reads "Meet me in carriage …", so they know where to stand.
+- Trains on shared tracks (Burnley to Ringwood, Caulfield to Dandenong, North Melbourne into the city) now stay on the line instead of drifting beside it. Richmond's platforms 9 and 10 are drawn as a proper pair of tracks, and a stray Glen Waverley line there is gone.
+- An X'Trapolis 2.0 on a Pakenham, Cranbourne or Sunbury run is never shown inside the Metro Tunnel: only HCMTs use it. X'Trapolis 2.0 set 8008 is now listed as in service.
+- Settings → Vehicles on the map: choose Dots (lightest on older phones), Standard or Detailed. Trains show as coloured carriages when you zoom in.
+- Tram routes have a fine dotted centre, so a tram route beside the railway doesn't look like a train track.
+- Disruptions are now small cards like the map's alert card: lines on top, the headline, then when.
+- Behind the scenes: a backup email sender, so sign-up and password emails keep going out on busy days, and the weekly email carries on the next day instead of skipping anyone. The privacy policy now names Brevo, the backup sender.
 
 ### v1.103.633 · Late trams keep their stops, and the one you just got on stays on the board
 <sub>14 December 2026</sub>
