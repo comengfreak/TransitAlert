@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 696 entries, up to version 1.103.637. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 698 entries, up to version 1.103.639. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 696 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 166 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 168 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,17 @@ Every TransitAlert update since the first commit on 13 April 2026: 696 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.639 · Your locked train stays found
+<sub>14 December 2026</sub>
+
+- A train you've locked to is still followed when Metro reports it under a different label or a new run number, such as an HCMT that sits at the terminus a long time before heading out. Your trip card no longer gets stuck on "Waiting for live stopping pattern".
+
+### v1.103.638 · Waiting for your train
+<sub>14 December 2026</sub>
+
+- While you wait, the Live Activity shows where your train is right now, when to be on the platform, and a countdown to stand up, with one alert when it's time.
+- On board, it shows how far you are between stations.
 
 ### v1.103.637 · Press the stop button
 <sub>14 December 2026</sub>
