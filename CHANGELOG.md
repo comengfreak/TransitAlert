@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 704 entries, up to version 1.103.645. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 705 entries, up to version 1.103.646. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 704 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 3 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 4 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 704 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.646 · Lock screen disruptions about your trip
+<sub>15 December 2026</sub>
+
+- The disruption line on your lock screen is now about your trip: a problem at a stop still ahead of you comes first, then your connection ("Your change: Route 733 diverted"), then a lift or access problem at your stop ("At Clayton: Lift out of service"), then line-wide alerts. Major ones always come first.
+- Works on a stretch you're not riding (the far end of the line) no longer take the line.
+- While you're waiting for your train, tram or bus, the lock screen now shows its disruption too.
 
 ### v1.103.645 · Your places: Home, Work, School, friends
 <sub>15 December 2026</sub>
