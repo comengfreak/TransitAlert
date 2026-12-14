@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 688 entries, up to version 1.103.629. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 690 entries, up to version 1.103.631. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 688 entries, 
 
 | When | Updates |
 | --- | --- |
-| [8–14 December 2026](changelog/2026-12-08.md) | 158 |
+| [8–14 December 2026](changelog/2026-12-08.md) | 160 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
 | [15–21 November 2026](changelog/2026-11-15.md) | 65 |
@@ -33,6 +33,21 @@ Every TransitAlert update since the first commit on 13 April 2026: 688 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 8–14 December 2026
+
+### v1.103.631 · Last services tonight
+<sub>14 December 2026</sub>
+
+- Every station, tram stop and bus stop board has a new Last services tonight card: the last train, tram or bus tonight on each line and to each destination, with the platform.
+- It's tonight's published timetable, public holidays and most planned works included, and after midnight it still shows the night that's running. Check the live board before you rely on the last one, as cancellations and late changes aren't in it.
+
+### v1.103.630 · Terms screen works on older phones, TVs and from emails
+<sub>14 December 2026</sub>
+
+- On older iPhones (iOS 15.0 to 15.3) and older Android phones, the terms screen could run off the bottom so Accept couldn't be reached. It now always fits and scrolls.
+- The Android TV app opens its departure board straight away again: big screens with only a remote don't ask for the terms. Phones and tablets always do.
+- Unsubscribe, delete-your-account, email verification and password reset links open without the terms first.
+- On Android, Back on the terms screen goes back or puts the app away instead of doing nothing.
+- Keyboard and screen-reader focus starts inside the terms, and toasts no longer cover its buttons.
 
 ### v1.103.629 · No terms, no app
 <sub>14 December 2026</sub>
