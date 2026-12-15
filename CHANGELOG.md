@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 710 entries, up to version 1.103.651. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 711 entries, up to version 1.103.652. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 710 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 9 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 10 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 710 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.652 · Metro Tunnel labels and stopping patterns corrected
+<sub>15 December 2026</sub>
+
+- South Kensington no longer gets mislabeled as part of the Metro Tunnel when it is only the start or end of a train's run.
+- Train labels now show the Metro Tunnel route only when the train actually travels through the tunnel.
 
 ### v1.103.651 · Shared trips show where you're getting off, live
 <sub>15 December 2026</sub>
