@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 709 entries, up to version 1.103.650. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 710 entries, up to version 1.103.651. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 709 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 8 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 9 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 709 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.651 · Shared trips show where you're getting off, live
+<sub>15 December 2026</sub>
+
+- Share the train you're on during a trip and the link now carries your stop. Whoever opens it sees "Meeting at Caulfield · due 12:07 am (17 min) · 59 min late" at the top, updating as the train moves, so they don't have to keep asking for your ETA.
+- The chat preview leads with it too: "Meet me at Caulfield · carriage 9038".
 
 ### v1.103.650 · Flinders Street tracks join up
 <sub>15 December 2026</sub>
