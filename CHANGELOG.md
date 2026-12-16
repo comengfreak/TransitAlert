@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 712 entries, up to version 1.103.653. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 715 entries, up to version 1.103.656. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 712 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 11 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 14 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,21 @@ Every TransitAlert update since the first commit on 13 April 2026: 712 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.656 · XPT alerts: delays, cancellations and coaches
+<sub>16 December 2026</sub>
+
+- New in Settings → Notifications: XPT (Melbourne–Sydney), off unless you turn it on. You'll hear when an XPT is cancelled, running 15 min or more late (again at an hour), with Transport for NSW's reason and when it's due, and about coach replacements or trackwork the day before.
+
+### v1.103.655 · iPhone Live Activities update again
+<sub>16 December 2026</sub>
+
+- Live Activities on the lock screen had stopped updating since 15 December after a saved file was damaged. They work again, and a damaged file can no longer stop them.
+
+### v1.103.654 · Ride stamps verify the GPS trace
+<sub>16 December 2026</sub>
+
+- Ride stamps now check that location readings are recent, in order and show real movement before recording a vehicle. This makes stamps more reliable while reducing false matches from stale or inconsistent GPS data.
 
 ### v1.103.653 · Vehicle ride stamps handle live GPS timing better
 <sub>15 December 2026</sub>

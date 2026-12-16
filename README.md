@@ -61,17 +61,17 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.656** | 16 Dec 2026 | XPT alerts: delays, cancellations and coaches |
+| **1.103.655** | 16 Dec 2026 | iPhone Live Activities update again |
+| **1.103.654** | 16 Dec 2026 | Ride stamps verify the GPS trace |
+| **1.103.653** | 15 Dec 2026 | Vehicle ride stamps handle live GPS timing better |
+| **1.103.652** | 15 Dec 2026 | Metro Tunnel labels and stopping patterns corrected |
 | **1.103.651** | 15 Dec 2026 | Shared trips show where you're getting off, live |
 | **1.103.650** | 15 Dec 2026 | Flinders Street tracks join up |
 | **1.103.649** | 15 Dec 2026 | Tap a stop on your train to see its board |
 | **1.103.648** | 15 Dec 2026 | Getting off earlier, and a share message that says it all |
 | **1.103.647** | 15 Dec 2026 | Map labels show the whole journey |
 | **1.103.646** | 15 Dec 2026 | Lock screen disruptions about your trip |
-| **1.103.645** | 15 Dec 2026 | Your places: Home, Work, School, friends |
-| **1.103.644** | 15 Dec 2026 | Plan from the train you're on |
-| **1.103.643** | 15 Dec 2026 | Shopping centres in search |
-| **1.103.642** | 14 Dec 2026 | Held trains stay on the map |
-| **1.103.641** | 14 Dec 2026 | Map taps fixed |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
