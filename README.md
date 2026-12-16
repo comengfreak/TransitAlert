@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.657** | 16 Dec 2026 | XPT at Southern Cross |
 | **1.103.656** | 16 Dec 2026 | XPT alerts: delays, cancellations and coaches |
 | **1.103.655** | 16 Dec 2026 | iPhone Live Activities update again |
 | **1.103.654** | 16 Dec 2026 | Ride stamps verify the GPS trace |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.649** | 15 Dec 2026 | Tap a stop on your train to see its board |
 | **1.103.648** | 15 Dec 2026 | Getting off earlier, and a share message that says it all |
 | **1.103.647** | 15 Dec 2026 | Map labels show the whole journey |
-| **1.103.646** | 15 Dec 2026 | Lock screen disruptions about your trip |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
