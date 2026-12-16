@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 715 entries, up to version 1.103.656. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 716 entries, up to version 1.103.657. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 715 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 14 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 15 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 715 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.657 · XPT at Southern Cross
+<sub>16 December 2026</sub>
+
+- New in Settings → Notifications: XPT at Southern Cross, off unless you turn it on. About 20 minutes before an XPT arrives from Sydney or leaves for Sydney you'll get a heads-up with the time and whether it's running late, plus a push if that run is cancelled.
 
 ### v1.103.656 · XPT alerts: delays, cancellations and coaches
 <sub>16 December 2026</sub>
