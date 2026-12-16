@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 718 entries, up to version 1.103.659. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 719 entries, up to version 1.103.660. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 718 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 17 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 18 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 718 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.660 · How your line usually runs, on every train board
+<sub>17 December 2026</sub>
+
+- Train station boards now say how each Metro line usually runs at this hour, from TransitAlert’s own live observations on similar days: for example, Frankston on time 84%, avg 2 min late. Tram and bus stops already showed this; trains were recorded all along but never shown.
 
 ### v1.103.659 · Stopping list fits long station names
 <sub>17 December 2026</sub>
