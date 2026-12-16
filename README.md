@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.659** | 17 Dec 2026 | Stopping list fits long station names |
 | **1.103.658** | 17 Dec 2026 | The old navy platform screen is back |
 | **1.103.657** | 16 Dec 2026 | XPT at Southern Cross |
 | **1.103.656** | 16 Dec 2026 | XPT alerts: delays, cancellations and coaches |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.651** | 15 Dec 2026 | Shared trips show where you're getting off, live |
 | **1.103.650** | 15 Dec 2026 | Flinders Street tracks join up |
 | **1.103.649** | 15 Dec 2026 | Tap a stop on your train to see its board |
-| **1.103.648** | 15 Dec 2026 | Getting off earlier, and a share message that says it all |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

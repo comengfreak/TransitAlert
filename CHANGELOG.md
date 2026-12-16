@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 717 entries, up to version 1.103.658. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 718 entries, up to version 1.103.659. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 717 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 16 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 17 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 717 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.659 · Stopping list fits long station names
+<sub>17 December 2026</sub>
+
+- The Stopping list (pre-2023) look now lists stops in columns of eight like the real screens, and each column is as wide as its longest name, so stops like Williamstown Beach no longer get cut off.
 
 ### v1.103.658 · The old navy platform screen is back
 <sub>17 December 2026</sub>
