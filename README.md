@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.667** | 17 Dec 2026 | Every platform display look in one menu, with arrows to flick through them |
 | **1.103.666** | 17 Dec 2026 | Waiting for a train counts down to one going your way |
 | **1.103.665** | 17 Dec 2026 | Waiting for a bus: the right direction, how far off, and where it is |
 | **1.103.664** | 17 Dec 2026 | Trams tell you when to get off; stops left always on the lock screen |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.659** | 17 Dec 2026 | Stopping list fits long station names |
 | **1.103.658** | 17 Dec 2026 | The old navy platform screen is back |
 | **1.103.657** | 16 Dec 2026 | XPT at Southern Cross |
-| **1.103.656** | 16 Dec 2026 | XPT alerts: delays, cancellations and coaches |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

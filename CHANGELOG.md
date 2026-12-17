@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 725 entries, up to version 1.103.666. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 726 entries, up to version 1.103.667. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 725 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 24 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 25 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 725 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.667 · Every platform display look in one menu, with arrows to flick through them
+<sub>17 December 2026</sub>
+
+- The Stopping list (pre-2023) look now starts at the station you're at, like the real navy screens did. At Richmond it started at the next stop.
+- The Look menu lists all 32 looks in four sections (Station screens today, Older station screens, Easy to read, TransitAlert's own) instead of eight with More looks… hiding the rest. It's now at the top of Customise.
+- Arrows beside the Look menu, and the left and right keys on a keyboard or TV remote, step through the looks so you can see each one live.
 
 ### v1.103.666 · Waiting for a train counts down to one going your way
 <sub>17 December 2026</sub>
