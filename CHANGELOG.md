@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 742 entries, up to version 1.103.683. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 744 entries, up to version 1.103.685. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 742 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 41 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 43 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,27 @@ Every TransitAlert update since the first commit on 13 April 2026: 742 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.685 · Clearer notifications that say what's actually happening, and bus replacements on your trip
+<sub>18 December 2026</sub>
+
+- Notification titles say what's actually happening: "Stop 12 closed", "Not stopping at Richmond", "Not running Carlton to South Melbourne", "Turning back at Dandenong", "Major delays up to 45 min". Tram and bus ones too: "Buses replace trams Melbourne Uni to West Preston", "Ends at Wattle Park".
+- An updated notice says what changed ("now up to 30 min late", "getting worse", "easing", "new end time", "stations changed") instead of just "(updated)".
+- On a trip, a PTV notice about one particular train shows first as "Your train: …" to the people on it, and isn't shown to people on other trains.
+- Bus replacements: notices worded "buses are replacing trains between…", "will replace", "in both directions" or "Flinders Street/City Loop and…" now reroute the journey planner and show the replacement bus stops on the map.
+- Bus replacement cards lead with the sentence that says where buses run ("Buses are replacing trains between Ringwood and Belgrave"), not the whole notice.
+- Your own trains: while one turns round at the end of the line, its label and pop-up show the run it's about to start, not the one it just finished.
+- Shared station and own-train links: a new visitor skips the welcome tour and sees what was shared, like other shared links.
+
+### v1.103.684 · Your own trains get the real-train box, and shared links open straight to what was shared
+<sub>17 December 2026</sub>
+
+- Your own trains get the same box on the map as real trains: the route, which way it goes (via the City Loop or the Metro Tunnel), the train type and the times. Tap one for a panel like a real train's, with its sign, line and the stops still to come. Thanks Lachlan for the idea.
+- Share a stop, station or trip and a friend who opens it sees it straight away, with a proper preview in Messenger and other apps, instead of the welcome tour first.
+- Platform display at Southern Cross: Sandringham trains now show, on the Werribee, Williamstown & Sandringham card. Customise has a new Line groups option to switch back to the old cross-city groups (Frankston, Werribee & Williamstown).
+- A train cancelled only between two stations shows as cut short, not cancelled. Disruptions past their end time say "Ended", and evening works name the day once.
+- If the server is briefly down you see a plain "TransitAlert isn't answering right now" message instead of code errors, and screens wait for it to come back before reloading.
+- Smaller fixes: dialogs fit on iPhone screens, a shared own-train link can't add the same train twice, the navy station screen keeps long V/Line destinations, and the Long Island steel train shows at every station it runs through.
 
 ### v1.103.683 · The backup server takes over properly when the main one goes down
 <sub>17 December 2026</sub>
