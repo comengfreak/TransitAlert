@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 736 entries, up to version 1.103.677. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 737 entries, up to version 1.103.678. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 736 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 35 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 36 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 736 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.678 · Stops all via City Loop, as the station screens say it
+<sub>17 December 2026</sub>
+
+- Platform display: trains that go round the City Loop and stop everywhere now read Stops all via City Loop, the station screens' own wording, so it fits beside the time.
+- Stopping list (pre-2023): a station an express runs through still shows ---, and a screen reader now says its name and not stopping.
 
 ### v1.103.677 · Cropping hides part of the platform display and lays the rest out again, at normal size
 <sub>17 December 2026</sub>
