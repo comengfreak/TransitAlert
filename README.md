@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.676** | 17 Dec 2026 | Cropping the platform display fills the screen, with no black bars |
 | **1.103.675** | 17 Dec 2026 | Trains leaving Flinders Street round the Loop say via City Loop |
 | **1.103.674** | 17 Dec 2026 | The navy screen's next trains keep via Loop |
 | **1.103.673** | 17 Dec 2026 | The navy station screen shows the next train to the City Loop and Southern Cross |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.668** | 17 Dec 2026 | Platform display looks are buttons now, under their section names |
 | **1.103.667** | 17 Dec 2026 | Every platform display look in one menu, with arrows to flick through them |
 | **1.103.666** | 17 Dec 2026 | Waiting for a train counts down to one going your way |
-| **1.103.665** | 17 Dec 2026 | Waiting for a bus: the right direction, how far off, and where it is |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

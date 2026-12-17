@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 734 entries, up to version 1.103.675. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 735 entries, up to version 1.103.676. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 734 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 33 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 34 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 734 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.676 · Cropping the platform display fills the screen, with no black bars
+<sub>17 December 2026</sub>
+
+- Crop: what you trim is gone and the rest fills the whole screen. Cropping only the bottom or one side used to leave black bars, which looked like the crop hadn't worked. If the crop is a different shape from the screen, a little more comes off the other two sides, evenly, so text never gets squashed. Stretch to fit exactly is still there.
 
 ### v1.103.675 · Trains leaving Flinders Street round the Loop say via City Loop
 <sub>17 December 2026</sub>
