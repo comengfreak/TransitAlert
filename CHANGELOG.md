@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 738 entries, up to version 1.103.679. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 739 entries, up to version 1.103.680. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 738 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 37 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 38 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 738 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.680 · Put your own trains on the live map
+<sub>17 December 2026</sub>
+
+- A rider's idea: Map layers, then Your own trains. Pick a line and one of its real stopping patterns, give it a name (say Comeng 586), and choose when it leaves. It runs along the real track at timetable speed, and can keep running back and forth with a few minutes at each end.
+- Only you can see your trains, on this device. They're marked with a star and a dashed ring so they're never mistaken for real trains. Tap one to see where it's heading or remove it. Up to 8 at a time.
 
 ### v1.103.679 · An empty platform shows the trains leaving from other platforms
 <sub>17 December 2026</sub>
