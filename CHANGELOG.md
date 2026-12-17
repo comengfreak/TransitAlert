@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 724 entries, up to version 1.103.665. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 725 entries, up to version 1.103.666. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 724 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 23 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 24 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 724 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.666 · Waiting for a train counts down to one going your way
+<sub>17 December 2026</sub>
+
+- At a station with the line both ways (Balaclava on the Sandringham line), waiting could count down to a train going the other way (to Southern Cross when you were heading to Sandringham). It now only counts a train that goes on to your stop, shows how many stops away it is and where it is now, and Miss it? Next is one going your way.
 
 ### v1.103.665 · Waiting for a bus: the right direction, how far off, and where it is
 <sub>17 December 2026</sub>
