@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 727 entries, up to version 1.103.668. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 728 entries, up to version 1.103.669. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 727 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 26 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 27 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 727 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.669 · Platform display offers every platform, even ones that only see a train now and then
+<sub>17 December 2026</sub>
+
+- The platform picker lists every platform the station has, from the official station list, not only the ones the next 20 trains use. Ormond's middle platform 2, used both ways now and then, never showed up before. If no train is due there, the screen says so.
+- The first-time hint (tap, move the mouse or press C to customise) stays until you do one of those, or 45 seconds, and is bigger on a TV. It used to go after 7 seconds.
 
 ### v1.103.668 · Platform display looks are buttons now, under their section names
 <sub>17 December 2026</sub>
