@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 740 entries, up to version 1.103.681. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 741 entries, up to version 1.103.682. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 740 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 39 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 40 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 740 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.682 · Your own trains on the platform display
+<sub>17 December 2026</sub>
+
+- Platform display: Customise, then Show my own trains from the live map. Your trains appear at the stations they stop at, in time order with the real ones, both ways if they run back and forth. Their pattern line says it's your own train, with its star and name. Off unless you turn it on, so a screen on a TV never shows them by surprise.
+- Someone opening a shared train link for the first time now sees the terms first; the question about adding the train waits until after.
 
 ### v1.103.681 · Your own trains: train types, share links, and hide them
 <sub>17 December 2026</sub>
