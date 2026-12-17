@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.664** | 17 Dec 2026 | Trams tell you when to get off; stops left always on the lock screen |
 | **1.103.663** | 17 Dec 2026 | Trams without GPS follow the track on the map |
 | **1.103.662** | 17 Dec 2026 | Tram Live Activities read like the tram's own stop signs |
 | **1.103.661** | 17 Dec 2026 | V/Line boards say how each line usually runs too |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.656** | 16 Dec 2026 | XPT alerts: delays, cancellations and coaches |
 | **1.103.655** | 16 Dec 2026 | iPhone Live Activities update again |
 | **1.103.654** | 16 Dec 2026 | Ride stamps verify the GPS trace |
-| **1.103.653** | 15 Dec 2026 | Vehicle ride stamps handle live GPS timing better |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
