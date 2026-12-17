@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 722 entries, up to version 1.103.663. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 723 entries, up to version 1.103.664. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 722 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 21 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 22 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 722 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.664 · Trams tell you when to get off; stops left always on the lock screen
+<sub>17 December 2026</sub>
+
+- On a tram without GPS, the Live Activity now says Now arriving at your stop from its live time, so you know to get off.
+- A waiting badge for a planned train shows its line (Sandringham line), not the whole leg name cut off.
+- iPhone (next app update): the lock screen keeps the number of stops to go while you ride, and your stop and arrival time stay when a disruption line is showing. The Dynamic Island says 5 stops instead of a bare 5, and names your stop over the arrival time.
+- iPhone (next app update): trams say Tram and Be at the stop by instead of Train and platform, and a train with no vehicle yet no longer shows Fleet not confirmed as its type.
 
 ### v1.103.663 · Trams without GPS follow the track on the map
 <sub>17 December 2026</sub>
