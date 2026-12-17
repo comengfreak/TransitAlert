@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 739 entries, up to version 1.103.680. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 740 entries, up to version 1.103.681. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 739 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 38 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 39 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 739 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.681 · Your own trains: train types, share links, and hide them
+<sub>17 December 2026</sub>
+
+- Your own trains can be a Comeng, Siemens Nexas, X'Trapolis 100 or 2.0, HCMT, or a heritage Hitachi, Harris or Tait. The type shows on the label unless the name already says it.
+- Share: tap your train, then Share, and send the link. A friend who opens it is asked first, then the same train runs on their map in the same place as on yours, on their device only.
+- A train that leaves later says so on its label (leaves in 8 min). Show them on the map turns them all off without deleting them, and Remove all clears them.
 
 ### v1.103.680 · Put your own trains on the live map
 <sub>17 December 2026</sub>
