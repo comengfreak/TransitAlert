@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 729 entries, up to version 1.103.670. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 730 entries, up to version 1.103.671. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 729 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 28 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 29 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 729 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.671 · Platform displays closer to the real thing: No trains departing from this platform, City Loop, and the navy screen's details
+<sub>17 December 2026</sub>
+
+- A platform with nothing due says No trains departing from this platform, as the station screens do.
+- At Flinders Street a train going round the City Loop is signed City Loop again (it showed its last stop instead).
+- Stopping list (pre-2023): stations an express runs through show as --- in their place, the platform's name runs across the top when one is picked, and Please Stand Behind The Yellow Line runs along the bottom with the clock, as on the real screens. The pattern line added under the destination in 1.103.670 is gone: those screens didn't have it.
+- Make your own train: a pattern of Not taking passengers signs Do not board, with Not taking passengers, please don't board under it.
+- The dashed line carrying the stopping pattern from one column to the next sits exactly on the line now; it was thinner and a little to one side.
 
 ### v1.103.670 · Crop or shrink the platform display to fit any screen, and every Loop train says via City Loop
 <sub>17 December 2026</sub>
