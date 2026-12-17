@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.683** | 17 Dec 2026 | The backup server takes over properly when the main one goes down |
 | **1.103.682** | 17 Dec 2026 | Your own trains on the platform display |
 | **1.103.681** | 17 Dec 2026 | Your own trains: train types, share links, and hide them |
 | **1.103.680** | 17 Dec 2026 | Put your own trains on the live map |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.675** | 17 Dec 2026 | Trains leaving Flinders Street round the Loop say via City Loop |
 | **1.103.674** | 17 Dec 2026 | The navy screen's next trains keep via Loop |
 | **1.103.673** | 17 Dec 2026 | The navy station screen shows the next train to the City Loop and Southern Cross |
-| **1.103.672** | 17 Dec 2026 | An empty platform looks like the real screen: large, centred, with the no-trains sign |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
