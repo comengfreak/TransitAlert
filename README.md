@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.679** | 17 Dec 2026 | An empty platform shows the trains leaving from other platforms |
 | **1.103.678** | 17 Dec 2026 | Stops all via City Loop, as the station screens say it |
 | **1.103.677** | 17 Dec 2026 | Cropping hides part of the platform display and lays the rest out again, at normal size |
 | **1.103.676** | 17 Dec 2026 | Cropping the platform display fills the screen, with no black bars |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.671** | 17 Dec 2026 | Platform displays closer to the real thing: No trains departing from this platform, City Loop, and the navy screen's details |
 | **1.103.670** | 17 Dec 2026 | Crop or shrink the platform display to fit any screen, and every Loop train says via City Loop |
 | **1.103.669** | 17 Dec 2026 | Platform display offers every platform, even ones that only see a train now and then |
-| **1.103.668** | 17 Dec 2026 | Platform display looks are buttons now, under their section names |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

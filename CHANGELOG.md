@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 737 entries, up to version 1.103.678. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 738 entries, up to version 1.103.679. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 737 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 36 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 37 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 737 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.679 · An empty platform shows the trains leaving from other platforms
+<sub>17 December 2026</sub>
+
+- Platform display: when the platform you picked has nothing departing, the screen now lists the next four trains from the station's other platforms under the message, with their platform and minutes, as the station screens do.
 
 ### v1.103.678 · Stops all via City Loop, as the station screens say it
 <sub>17 December 2026</sub>
