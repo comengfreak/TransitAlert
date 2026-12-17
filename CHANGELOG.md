@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 733 entries, up to version 1.103.674. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 734 entries, up to version 1.103.675. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 733 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 32 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 33 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 733 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.675 · Trains leaving Flinders Street round the Loop say via City Loop
+<sub>17 December 2026</sub>
+
+- At Flinders Street and Southern Cross, a train that goes round the City Loop on its way out (Glen Waverley via Flagstaff, Melbourne Central and Parliament; Upfield via Parliament first) now says Stops all via City Loop, as the station screens do. It only said so for trains heading into the city. Not said at Parliament, Melbourne Central or Flagstaff, where you're already in the Loop.
 
 ### v1.103.674 · The navy screen's next trains keep via Loop
 <sub>17 December 2026</sub>
