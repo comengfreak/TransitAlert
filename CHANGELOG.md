@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 726 entries, up to version 1.103.667. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 727 entries, up to version 1.103.668. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 726 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 25 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 26 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 726 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.668 · Platform display looks are buttons now, under their section names
+<sub>17 December 2026</sub>
+
+- Customise shows every look as a button under its section (Station screens today, Older station screens, Easy to read, TransitAlert's own), with the one showing now highlighted, instead of a 32-line dropdown. The arrows above still step through them.
 
 ### v1.103.667 · Every platform display look in one menu, with arrows to flick through them
 <sub>17 December 2026</sub>
