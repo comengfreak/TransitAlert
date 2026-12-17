@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 723 entries, up to version 1.103.664. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 724 entries, up to version 1.103.665. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 723 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 22 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 23 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 723 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.665 · Waiting for a bus: the right direction, how far off, and where it is
+<sub>17 December 2026</sub>
+
+- At a stop served both ways (like Gardenvale Station on route 630), waiting counted down to a bus going the other way. It now only counts a bus that goes on to where you get off, and Miss it? Next is one going your way too.
+- A bus or tram that has already gone past your stop (by its own live times) is dropped, and the countdown moves to the next one.
+- Waiting shows how many stops away your bus or tram is and where it is now.
+- Your trip no longer locks onto a bus that left without you: leaving the stop only counts as boarding within a few minutes of it being due, and alongside it when it has GPS.
+- iPhone (next app update): the Dynamic Island says 3 stops away and where your bus is while you wait, instead of Waiting.
 
 ### v1.103.664 · Trams tell you when to get off; stops left always on the lock screen
 <sub>17 December 2026</sub>
