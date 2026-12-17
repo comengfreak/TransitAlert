@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 741 entries, up to version 1.103.682. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 742 entries, up to version 1.103.683. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 741 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 40 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 41 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 741 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.683 · The backup server takes over properly when the main one goes down
+<sub>17 December 2026</sub>
+
+- Some people saw a bad gateway error tonight: the main server crashed, and while the backup took over, requests it passed to the crashed server hung instead of being answered by the backup. The backup now checks every 2 seconds that the main server is still there, and the moment it isn't, answers everything itself. Sorry to anyone who hit it.
 
 ### v1.103.682 · Your own trains on the platform display
 <sub>17 December 2026</sub>
