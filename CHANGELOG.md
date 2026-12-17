@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 735 entries, up to version 1.103.676. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 736 entries, up to version 1.103.677. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 735 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 34 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 35 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 735 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.677 · Cropping hides part of the platform display and lays the rest out again, at normal size
+<sub>17 December 2026</sub>
+
+- Crop now hides what you trim and lays the rest of the display out again to fill the screen, at normal text size: nothing zooms, nothing gets squashed, nothing extra is cut off. Crop 40% off the bottom and the top 60% fills the screen as the display would draw it on a taller one.
+- Pinch and drag is now Zoom in, and still zooms. Crop, zoom and shrink all stay in the display's link.
 
 ### v1.103.676 · Cropping the platform display fills the screen, with no black bars
 <sub>17 December 2026</sub>
