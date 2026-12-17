@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.673** | 17 Dec 2026 | The navy station screen shows the next train to the City Loop and Southern Cross |
 | **1.103.672** | 17 Dec 2026 | An empty platform looks like the real screen: large, centred, with the no-trains sign |
 | **1.103.671** | 17 Dec 2026 | Platform displays closer to the real thing: No trains departing from this platform, City Loop, and the navy screen's details |
 | **1.103.670** | 17 Dec 2026 | Crop or shrink the platform display to fit any screen, and every Loop train says via City Loop |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.665** | 17 Dec 2026 | Waiting for a bus: the right direction, how far off, and where it is |
 | **1.103.664** | 17 Dec 2026 | Trams tell you when to get off; stops left always on the lock screen |
 | **1.103.663** | 17 Dec 2026 | Trams without GPS follow the track on the map |
-| **1.103.662** | 17 Dec 2026 | Tram Live Activities read like the tram's own stop signs |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
