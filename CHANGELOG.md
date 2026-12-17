@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 728 entries, up to version 1.103.669. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 729 entries, up to version 1.103.670. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 728 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 27 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 28 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 728 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.670 · Crop or shrink the platform display to fit any screen, and every Loop train says via City Loop
+<sub>17 December 2026</sub>
+
+- Customise → Crop or fit the screen: trim the top, right, bottom or left and the rest fills the screen. Or Crop by hand: pinch to zoom and drag to move on a phone or tablet (mouse wheel and drag on a computer), and it shows live. Saved in the link, so a TV opened with it stays cropped.
+- Shrink, and a My TV cuts off the edges button: the whole display drawn a little smaller, so a TV that cuts off its edges shows the clock and the bottom line again.
+- Every train in the list that goes round the City Loop first now says via City Loop, not just the next one, and the Stopping list (pre-2023) look shows the pattern under the destination, like the real screens.
 
 ### v1.103.669 · Platform display offers every platform, even ones that only see a train now and then
 <sub>17 December 2026</sub>

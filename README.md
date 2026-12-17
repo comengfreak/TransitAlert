@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.670** | 17 Dec 2026 | Crop or shrink the platform display to fit any screen, and every Loop train says via City Loop |
 | **1.103.669** | 17 Dec 2026 | Platform display offers every platform, even ones that only see a train now and then |
 | **1.103.668** | 17 Dec 2026 | Platform display looks are buttons now, under their section names |
 | **1.103.667** | 17 Dec 2026 | Every platform display look in one menu, with arrows to flick through them |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.662** | 17 Dec 2026 | Tram Live Activities read like the tram's own stop signs |
 | **1.103.661** | 17 Dec 2026 | V/Line boards say how each line usually runs too |
 | **1.103.660** | 17 Dec 2026 | How your line usually runs, on every train board |
-| **1.103.659** | 17 Dec 2026 | Stopping list fits long station names |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
