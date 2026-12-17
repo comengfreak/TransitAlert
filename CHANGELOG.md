@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 730 entries, up to version 1.103.671. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 731 entries, up to version 1.103.672. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 730 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 29 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 30 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 730 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.672 · An empty platform looks like the real screen: large, centred, with the no-trains sign
+<sub>17 December 2026</sub>
+
+- Set to a platform with nothing due, the platform display shows No trains are departing from this platform large and centred under a crossed-out train, with the clock in the corner, like the station screens.
+- Every look says No trains departing from this platform when it's set to a platform with nothing due (they all said No trains in the next while).
 
 ### v1.103.671 · Platform displays closer to the real thing: No trains departing from this platform, City Loop, and the navy screen's details
 <sub>17 December 2026</sub>
