@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 744 entries, up to version 1.103.685. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 750 entries, up to version 1.103.691. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 744 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 43 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 49 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,57 @@ Every TransitAlert update since the first commit on 13 April 2026: 744 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.691 · A map that looks like a map
+<sub>18 December 2026</sub>
+
+- The bay and the Yarra are blue, parks are green, and main roads and freeways stand out from side streets.
+- Suburb and street names are clearer, in all three looks: Original, Midnight and Daylight.
+- The map credit is now a slim line at the bottom instead of a white bar.
+
+### v1.103.690 · Streets back on the map
+<sub>18 December 2026</sub>
+
+- Fixed: the new map could show trains and trams with no streets behind them.
+- If the streets don't load, the simpler map now takes over by itself.
+
+### v1.103.689 · A new map underneath
+<sub>18 December 2026</sub>
+
+- Every map now uses OpenFreeMap, built from OpenStreetMap: streets and names stay sharp at every zoom.
+- Original, Midnight and Daylight are still in Map appearance, redrawn on the new map.
+- The Satellite look is gone: we couldn't find an aerial photo of Melbourne we're clearly allowed to use. If you had it on, you'll see Original.
+- The City Loop track map now sits on the dark street map instead of the photo.
+- If the new map can't load on your phone, a simpler one takes its place.
+
+### v1.103.688 · Problems glow on the map, and where your bus is now
+<sub>18 December 2026</sub>
+
+- The live map lights up what's wrong: a vehicle running late glows amber, one that's very late or stuck glows red, and one riders have reported something on glows purple. Tap it to see what's happening.
+- Current disruptions light up where they are: "an ill passenger at Westall" makes Westall glow, and buses replacing trains light up the whole stretch. Tap it to open the alert.
+- The glow is steady, not flashing. Turn it off in Settings under Highlight problems on the map.
+- Bus and tram boards say where the next few services are now: "4 stops away · near Smith St/Johnston St".
+- What riders say at a stop or station is now above the departures, and you can report Authorised Officers at a stop.
+- The planner remembers how you sort your trips (Fewest changes, Step-free and so on).
+- Shopping centres read SC ("Chadstone SC"), like the bus signs.
+
+### v1.103.687 · Recent searches, and Ballarat to Frankston in one change
+<sub>18 December 2026</sub>
+
+- Plan a trip: a place typed at one end of a V/Line trip ("Frankston") now uses the nearest station of any kind. Ballarat to Frankston is V/Line to Southern Cross, then the Frankston line, as a rider asked, not a detour via Dandenong.
+- The change step at Southern Cross names the Metro train you're changing onto.
+- Recent searches: tap an empty From or To box, or the map's search, to see your last stations, bus stops, tram stops and places. They stay on your phone; tap Clear to remove them.
+- Tram and bus boards say when a service is set down only (it won't pick you up) or pick-up only.
+
+### v1.103.686 · Rider reports you can undo, "Moving again", and what riders say on the board
+<sub>18 December 2026</sub>
+
+- On a service: a new "Moving again" report, shown beside an older "Stopped / held" with how long ago each was, the newer one first. "Undo mine" takes back a mistaken tap, and the on-board check counts down the seconds.
+- Tram and bus departure boards show "Riders say: very crowded" on a coming service, from riders already on it.
+- Stops and stations: report a broken myki reader, a lift out, crowding, antisocial behaviour or a medical emergency while you're there. Authorised Officer sightings stay on vehicles only.
+- More riders on one packed train can report at once, even when their phones share a mobile network.
+- My reports: telling us a fixed report is still broken puts it back in front of us, and you can turn on "My reports" in Notifications to hear when we reply, ask a question, or a report is about to close.
+- Alstom Comeng trains show their destination sign as the real one looks: glowing orange letters ("Craigieburn", "Footscray"), from a rider's recordings.
 
 ### v1.103.685 · Clearer notifications that say what's actually happening, and bus replacements on your trip
 <sub>18 December 2026</sub>
