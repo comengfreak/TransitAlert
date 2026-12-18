@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 750 entries, up to version 1.103.691. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 751 entries, up to version 1.103.692. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 750 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 49 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 50 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 750 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.692 · If we go down, we'll say so
+<sub>18 December 2026</sub>
+
+- If TransitAlert can't be reached, you'll see our own page saying so, instead of a "502 Bad gateway" error. It takes you back by itself when we're up.
+- If it happens while the app is open, the last times stay on screen with a note saying how old they are and that they aren't updating.
+- Our backup now also takes over when the main server is on but its internet link drops, not only when the server is off.
+- Stamping a train and reporting what's happening on board: you're no longer turned away because the live dot is running behind the train you're on. Thanks to the two riders who reported it.
 
 ### v1.103.691 · A map that looks like a map
 <sub>18 December 2026</sub>
