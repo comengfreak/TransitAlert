@@ -61,17 +61,17 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.693** | 19 Dec 2026 | Better on bad signal |
+| **1.103.692** | 18 Dec 2026 | If we go down, we'll say so |
+| **1.103.691** | 18 Dec 2026 | A map that looks like a map |
+| **1.103.690** | 18 Dec 2026 | Streets back on the map |
+| **1.103.689** | 18 Dec 2026 | A new map underneath |
+| **1.103.688** | 18 Dec 2026 | Problems glow on the map, and where your bus is now |
+| **1.103.687** | 18 Dec 2026 | Recent searches, and Ballarat to Frankston in one change |
+| **1.103.686** | 18 Dec 2026 | Rider reports you can undo, "Moving again", and what riders say on the board |
+| **1.103.685** | 18 Dec 2026 | Clearer notifications that say what's actually happening, and bus replacements on your trip |
+| **1.103.684** | 17 Dec 2026 | Your own trains get the real-train box, and shared links open straight to what was shared |
 | **1.103.683** | 17 Dec 2026 | The backup server takes over properly when the main one goes down |
-| **1.103.682** | 17 Dec 2026 | Your own trains on the platform display |
-| **1.103.681** | 17 Dec 2026 | Your own trains: train types, share links, and hide them |
-| **1.103.680** | 17 Dec 2026 | Put your own trains on the live map |
-| **1.103.679** | 17 Dec 2026 | An empty platform shows the trains leaving from other platforms |
-| **1.103.678** | 17 Dec 2026 | Stops all via City Loop, as the station screens say it |
-| **1.103.677** | 17 Dec 2026 | Cropping hides part of the platform display and lays the rest out again, at normal size |
-| **1.103.676** | 17 Dec 2026 | Cropping the platform display fills the screen, with no black bars |
-| **1.103.675** | 17 Dec 2026 | Trains leaving Flinders Street round the Loop say via City Loop |
-| **1.103.674** | 17 Dec 2026 | The navy screen's next trains keep via Loop |
-| **1.103.673** | 17 Dec 2026 | The navy station screen shows the next train to the City Loop and Southern Cross |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
