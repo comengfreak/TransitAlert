@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 753 entries, up to version 1.103.694. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 754 entries, up to version 1.103.695. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 753 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 52 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 53 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 753 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.695 · Trains first on your Watch and widgets
+<sub>19 December 2026</sub>
+
+- Car park and footpath closures no longer sit on top of the departures on your Apple Watch and home screen widgets. Delays, cancellations, replacement buses and lift outages still show.
 
 ### v1.103.694 · Locked out by the three-device limit? Not any more
 <sub>19 December 2026</sub>
