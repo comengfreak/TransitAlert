@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 751 entries, up to version 1.103.692. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 752 entries, up to version 1.103.693. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 751 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 50 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 51 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 751 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.693 · Better on bad signal
+<sub>19 December 2026</sub>
+
+- If your signal drops while a screen is loading, you'll see that your connection dropped out, and the screen opens by itself once it's back. It used to say TransitAlert had stopped and wait for you to tap.
+- Fixed a cause of the whole app pausing for a few seconds at a time: working out which V/Line trains are usually loco-hauled held everything else up.
 
 ### v1.103.692 · If we go down, we'll say so
 <sub>18 December 2026</sub>
