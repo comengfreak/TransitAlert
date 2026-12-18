@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 752 entries, up to version 1.103.693. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 753 entries, up to version 1.103.694. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 752 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 51 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 52 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 752 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.694 · Locked out by the three-device limit? Not any more
+<sub>19 December 2026</sub>
+
+- Premium works on three devices at once. If you'd reinstalled the app, cleared a browser or lost a phone, the old ones still counted and you couldn't sign in. Now you can sign out the device you've used least recently, right from the sign-in page.
+- Account now lists your devices: when each one signed in and was last used, with a Sign out button for each.
 
 ### v1.103.693 · Better on bad signal
 <sub>19 December 2026</sub>

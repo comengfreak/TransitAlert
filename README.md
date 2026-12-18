@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.694** | 19 Dec 2026 | Locked out by the three-device limit? Not any more |
 | **1.103.693** | 19 Dec 2026 | Better on bad signal |
 | **1.103.692** | 18 Dec 2026 | If we go down, we'll say so |
 | **1.103.691** | 18 Dec 2026 | A map that looks like a map |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.686** | 18 Dec 2026 | Rider reports you can undo, "Moving again", and what riders say on the board |
 | **1.103.685** | 18 Dec 2026 | Clearer notifications that say what's actually happening, and bus replacements on your trip |
 | **1.103.684** | 17 Dec 2026 | Your own trains get the real-train box, and shared links open straight to what was shared |
-| **1.103.683** | 17 Dec 2026 | The backup server takes over properly when the main one goes down |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
