@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.696** | 19 Dec 2026 | Less waiting when the live feed is slow |
 | **1.103.695** | 19 Dec 2026 | Trains first on your Watch and widgets |
 | **1.103.694** | 19 Dec 2026 | Locked out by the three-device limit? Not any more |
 | **1.103.693** | 19 Dec 2026 | Better on bad signal |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.688** | 18 Dec 2026 | Problems glow on the map, and where your bus is now |
 | **1.103.687** | 18 Dec 2026 | Recent searches, and Ballarat to Frankston in one change |
 | **1.103.686** | 18 Dec 2026 | Rider reports you can undo, "Moving again", and what riders say on the board |
-| **1.103.685** | 18 Dec 2026 | Clearer notifications that say what's actually happening, and bus replacements on your trip |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
