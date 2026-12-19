@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 768 entries, up to version 1.103.709. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 769 entries, up to version 1.103.710. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 768 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 67 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 68 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 768 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.710 · Catch the earlier train when you're early
+<sub>19 December 2026</sub>
+
+- If you get on an earlier tram or bus than planned, your trip and lock screen now look for an earlier connection you can make, instead of leaving you waiting for the one in the plan.
+- Your trip moves on to the next step after you get off a tram or bus, even if your phone was locked the whole way. It could still tell you to get on where you started.
+- The lock screen no longer counts past your stop to the next one. When you get off, it keeps your next step up until that service leaves.
+- Opening the app after your phone's been locked refreshes your stops straight away.
+- An arrival on another day now says which day.
 
 ### v1.103.709 · More ways to get there, and how long you'll wait
 <sub>19 December 2026</sub>
