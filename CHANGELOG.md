@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 759 entries, up to version 1.103.700. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 760 entries, up to version 1.103.701. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 759 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 58 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 59 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 759 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.701 · V/Line loads fast after an update
+<sub>19 December 2026</sub>
+
+- V/Line boards and trips no longer take 10 seconds or more to load just after we update the app.
+- Lock screen trips on V/Line trains do far less work behind the scenes.
 
 ### v1.103.700 · V/Line trips finish properly
 <sub>19 December 2026</sub>
