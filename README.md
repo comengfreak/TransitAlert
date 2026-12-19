@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.717** | 19 Dec 2026 | Trams run on their tracks |
 | **1.103.716** | 19 Dec 2026 | Stops and times for trams that had none |
 | **1.103.715** | 19 Dec 2026 | Says when your ride is being held up |
 | **1.103.714** | 19 Dec 2026 | How many stops left, where your train is, and freight times are back |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.709** | 19 Dec 2026 | More ways to get there, and how long you'll wait |
 | **1.103.708** | 19 Dec 2026 | Steadier lock screen while you wait |
 | **1.103.707** | 19 Dec 2026 | Know what's coming while you wait |
-| **1.103.706** | 19 Dec 2026 | Faster bus stops |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
