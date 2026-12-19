@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 765 entries, up to version 1.103.706. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 766 entries, up to version 1.103.707. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 765 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 64 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 65 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,16 @@ Every TransitAlert update since the first commit on 13 April 2026: 765 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.707 · Know what's coming while you wait
+<sub>19 December 2026</sub>
+
+- Your trip now says where to get on, which platform, how long to go and how late it's running.
+- Once your train, tram or bus is on GPS, your trip also shows which one it is, how far away it is, and when it's nearly here or at your stop.
+- The lock screen names the train you're waiting for, with its type and set number, even if you haven't locked onto it.
+- Trips only say a train is at a station once it has been seen standing still. Before that it's "pulling into" or "now arriving".
+- Door sides for your stop show on your trip without opening anything on the map, and now for trams too, where we've checked the side.
+- A service running late on your trip stays the one you planned on the lock screen, with its delay counted from the timetable.
 
 ### v1.103.706 · Faster bus stops
 <sub>19 December 2026</sub>

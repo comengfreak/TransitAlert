@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.707** | 19 Dec 2026 | Know what's coming while you wait |
 | **1.103.706** | 19 Dec 2026 | Faster bus stops |
 | **1.103.705** | 19 Dec 2026 | Clearer trip plans, quicker Southern Cross boards |
 | **1.103.704** | 19 Dec 2026 | Safer walking directions, quicker alerts |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.699** | 19 Dec 2026 | Ginifer stamps work |
 | **1.103.698** | 19 Dec 2026 | Cleaner app pages, and work on slow spells |
 | **1.103.697** | 19 Dec 2026 | A tidier iPhone app |
-| **1.103.696** | 19 Dec 2026 | Less waiting when the live feed is slow |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
