@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 771 entries, up to version 1.103.712. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 772 entries, up to version 1.103.713. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 771 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 70 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 71 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 771 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.713 · Planned freight times are off for now
+<sub>19 December 2026</sub>
+
+- Freight times from ARTC's train plan are off until we have ARTC's permission to show them. They were always free to see. Riders' freight sightings are still on.
+- About & data sources now says plainly what's free.
 
 ### v1.103.712 · See how late your connection is
 <sub>19 December 2026</sub>
