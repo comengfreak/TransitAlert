@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 763 entries, up to version 1.103.704. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 764 entries, up to version 1.103.705. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 763 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 62 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 63 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 763 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.705 · Clearer trip plans, quicker Southern Cross boards
+<sub>19 December 2026</sub>
+
+- Trip planner: the same bus is no longer offered twice when PTV also lists it under a combined route, such as 207 and 200-207 combined.
+- Trip planner: SkyBus is called SkyBus, not just Bus with no name.
+- Southern Cross: the board no longer waits on V/Line's website for platforms. They're added once they load, and stay through one failed load.
 
 ### v1.103.704 · Safer walking directions, quicker alerts
 <sub>19 December 2026</sub>
