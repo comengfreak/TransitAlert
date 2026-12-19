@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 767 entries, up to version 1.103.708. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 768 entries, up to version 1.103.709. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 767 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 66 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 67 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 767 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.709 · More ways to get there, and how long you'll wait
+<sub>19 December 2026</sub>
+
+- Plan a trip shows up to four different ways at once, each marked fastest, medium or slowest with how many minutes longer it takes.
+- It looks for a way with more tram, more bus and more train, including a tram or bus to the station where you'd change, and leaves out repeats of the same lines.
+- Every way shows how long you wait at each change, with long waits and tight changes pointed out. The one with the shortest waits is marked, and you can sort by it.
+- A bus that's running without GPS now opens from its stop, placed where its stop times put it and marked as an estimate. If you're on it, press "I'm on this" and your phone's location follows your stops.
+- The trip you're on no longer squashes the planner's title on a phone.
 
 ### v1.103.708 · Steadier lock screen while you wait
 <sub>19 December 2026</sub>
