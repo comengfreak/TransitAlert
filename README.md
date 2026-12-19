@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.712** | 19 Dec 2026 | See how late your connection is |
 | **1.103.711** | 19 Dec 2026 | No more waiting for tomorrow's bus |
 | **1.103.710** | 19 Dec 2026 | Catch the earlier train when you're early |
 | **1.103.709** | 19 Dec 2026 | More ways to get there, and how long you'll wait |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.704** | 19 Dec 2026 | Safer walking directions, quicker alerts |
 | **1.103.703** | 19 Dec 2026 | Fewer freezes |
 | **1.103.702** | 19 Dec 2026 | Near me is quicker after an update |
-| **1.103.701** | 19 Dec 2026 | V/Line loads fast after an update |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
