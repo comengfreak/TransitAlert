@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.710** | 19 Dec 2026 | Catch the earlier train when you're early |
 | **1.103.709** | 19 Dec 2026 | More ways to get there, and how long you'll wait |
 | **1.103.708** | 19 Dec 2026 | Steadier lock screen while you wait |
 | **1.103.707** | 19 Dec 2026 | Know what's coming while you wait |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.702** | 19 Dec 2026 | Near me is quicker after an update |
 | **1.103.701** | 19 Dec 2026 | V/Line loads fast after an update |
 | **1.103.700** | 19 Dec 2026 | V/Line trips finish properly |
-| **1.103.699** | 19 Dec 2026 | Ginifer stamps work |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
