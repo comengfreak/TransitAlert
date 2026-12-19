@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 757 entries, up to version 1.103.698. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 758 entries, up to version 1.103.699. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 757 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 56 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 57 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 757 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.699 · Ginifer stamps work
+<sub>19 December 2026</sub>
+
+- You can now collect the Ginifer station stamp. The station was missing from the check-in list, so the app thought you were at St Albans. Thanks to the rider who reported it.
+- Fixed one cause of slow spells: some behind-the-scenes checks could freeze the server for a couple of seconds.
 
 ### v1.103.698 · Cleaner app pages, and work on slow spells
 <sub>19 December 2026</sub>

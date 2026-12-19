@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.699** | 19 Dec 2026 | Ginifer stamps work |
 | **1.103.698** | 19 Dec 2026 | Cleaner app pages, and work on slow spells |
 | **1.103.697** | 19 Dec 2026 | A tidier iPhone app |
 | **1.103.696** | 19 Dec 2026 | Less waiting when the live feed is slow |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.691** | 18 Dec 2026 | A map that looks like a map |
 | **1.103.690** | 18 Dec 2026 | Streets back on the map |
 | **1.103.689** | 18 Dec 2026 | A new map underneath |
-| **1.103.688** | 18 Dec 2026 | Problems glow on the map, and where your bus is now |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
