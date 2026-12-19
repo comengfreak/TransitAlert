@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.702** | 19 Dec 2026 | Near me is quicker after an update |
 | **1.103.701** | 19 Dec 2026 | V/Line loads fast after an update |
 | **1.103.700** | 19 Dec 2026 | V/Line trips finish properly |
 | **1.103.699** | 19 Dec 2026 | Ginifer stamps work |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.694** | 19 Dec 2026 | Locked out by the three-device limit? Not any more |
 | **1.103.693** | 19 Dec 2026 | Better on bad signal |
 | **1.103.692** | 18 Dec 2026 | If we go down, we'll say so |
-| **1.103.691** | 18 Dec 2026 | A map that looks like a map |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
