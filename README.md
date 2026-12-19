@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.714** | 19 Dec 2026 | How many stops left, where your train is, and freight times are back |
 | **1.103.713** | 19 Dec 2026 | Planned freight times are off for now |
 | **1.103.712** | 19 Dec 2026 | See how late your connection is |
 | **1.103.711** | 19 Dec 2026 | No more waiting for tomorrow's bus |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.706** | 19 Dec 2026 | Faster bus stops |
 | **1.103.705** | 19 Dec 2026 | Clearer trip plans, quicker Southern Cross boards |
 | **1.103.704** | 19 Dec 2026 | Safer walking directions, quicker alerts |
-| **1.103.703** | 19 Dec 2026 | Fewer freezes |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
