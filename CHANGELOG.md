@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 772 entries, up to version 1.103.713. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 773 entries, up to version 1.103.714. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 772 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 71 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 72 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,17 @@ Every TransitAlert update since the first commit on 13 April 2026: 772 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.714 · How many stops left, where your train is, and freight times are back
+<sub>19 December 2026</sub>
+
+- On board, your trip now says how many stops are left: "Get off in 6 min at Hawthorn Rd · 3 stops", then "The next stop is your stop", then "Now arriving · this is your stop". If the bus isn't on live GPS, your phone's GPS counts them.
+- While you wait: where to get on and which platform, when it arrives, the two after it, how many stops away it is, the stop it just left and how far it is to the next one.
+- It says your train, tram or bus "arrives" in a minute, not "leaves".
+- Planned freight times are back, free for everyone. They come from ARTC's train plan; freight often runs early, late or not at all.
+- Sightings is out of the menu. Quick reports about your own ride or stop stay.
+- The Dynamic Island said "Due" next to a 7 minute countdown, because your stop was the next one. Now it only says Due within 2 minutes.
+- The lock screen's "Arriving" and "Nearly here" while you wait follow the same rule.
 
 ### v1.103.713 · Planned freight times are off for now
 <sub>19 December 2026</sub>
