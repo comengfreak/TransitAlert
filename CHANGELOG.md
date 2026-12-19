@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 755 entries, up to version 1.103.696. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 756 entries, up to version 1.103.697. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 755 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 54 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 55 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 755 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.697 · A tidier iPhone app
+<sub>19 December 2026</sub>
+
+- The iPhone app no longer points you to extras it doesn't offer yet, such as on the sign-up, fleet and X'Trapolis 2.0 pages.
+- Settings no longer says favourite fleet alerts are only for Premium. Free accounts can follow trains, trams and buses too, up to the free limit.
 
 ### v1.103.696 · Less waiting when the live feed is slow
 <sub>19 December 2026</sub>
