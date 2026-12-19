@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 773 entries, up to version 1.103.714. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 774 entries, up to version 1.103.715. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 773 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 72 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 73 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 773 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.715 · Says when your ride is being held up
+<sub>19 December 2026</sub>
+
+- If your train, tram or bus hasn't moved for 3 minutes, your trip says so: "Stopped near Windsor for 3 min". Only when its live GPS proves it.
+- Lost signal on board? After 90 seconds the stop count goes by your phone's GPS instead of freezing on the old number.
+- Waiting for a bus you haven't locked uses its live GPS when it has some, and says plainly when it's only going by its times.
+- About says where freight times come from, and that they're always free.
 
 ### v1.103.714 · How many stops left, where your train is, and freight times are back
 <sub>19 December 2026</sub>
