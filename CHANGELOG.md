@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 774 entries, up to version 1.103.715. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 775 entries, up to version 1.103.716. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 774 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 73 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 74 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 774 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.716 · Stops and times for trams that had none
+<sub>19 December 2026</sub>
+
+- About a quarter of live trams showed no stops, so your trip couldn't count them down. They now use that tram's own timetable, with live times where there are any.
+- Trams and buses show how far they are to the next stop, like trains do.
+- A bus three stops away no longer says "Arriving".
 
 ### v1.103.715 · Says when your ride is being held up
 <sub>19 December 2026</sub>
