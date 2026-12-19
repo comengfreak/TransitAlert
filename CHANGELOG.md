@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 758 entries, up to version 1.103.699. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 759 entries, up to version 1.103.700. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 758 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 57 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 58 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 758 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.700 · V/Line trips finish properly
+<sub>19 December 2026</sub>
+
+- On a V/Line train, your lock screen trip now finishes after you arrive. It could sit on "Waiting for live stops" for over an hour.
+- If a V/Line train drops out of the live feed partway, the trip shows its timetabled stops.
+- Security updates to the tools that build the app.
 
 ### v1.103.699 · Ginifer stamps work
 <sub>19 December 2026</sub>
