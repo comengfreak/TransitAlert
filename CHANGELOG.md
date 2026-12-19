@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 775 entries, up to version 1.103.716. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 776 entries, up to version 1.103.717. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 775 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 74 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 75 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 775 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.717 · Trams run on their tracks
+<sub>19 December 2026</sub>
+
+- Zoom in on the live map and trams now sit on the real tram tracks, on the side they're travelling, and follow the bends like trains do.
+- Tram routes show both tracks, one each way, with every curve.
+- A tram that's off its route, like on a diversion, still shows where its GPS puts it.
 
 ### v1.103.716 · Stops and times for trams that had none
 <sub>19 December 2026</sub>
