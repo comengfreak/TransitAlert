@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 764 entries, up to version 1.103.705. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 765 entries, up to version 1.103.706. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 764 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 63 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 64 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 764 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.706 · Faster bus stops
+<sub>19 December 2026</sub>
+
+- Bus stops show their times first. Labels like "on the road" and "not started yet" can fill in a couple of seconds later, instead of holding up the board.
+- Picking a route at a stop keeps that route's services on screen while the rest load, instead of blanking the board.
 
 ### v1.103.705 · Clearer trip plans, quicker Southern Cross boards
 <sub>19 December 2026</sub>
