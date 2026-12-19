@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 770 entries, up to version 1.103.711. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 771 entries, up to version 1.103.712. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 770 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 69 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 70 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 770 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.712 · See how late your connection is
+<sub>19 December 2026</sub>
+
+- On the lock screen, the train, tram or bus you change to now shows how late it's running, like +4 min.
+- Coming in the next iPhone and Android app updates: the same plus for the ride you're on, in the small Dynamic Island and the Android trip notification.
 
 ### v1.103.711 · No more waiting for tomorrow's bus
 <sub>19 December 2026</sub>
