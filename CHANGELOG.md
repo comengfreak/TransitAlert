@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 756 entries, up to version 1.103.697. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 757 entries, up to version 1.103.698. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 756 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 55 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 56 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 756 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.698 · Cleaner app pages, and work on slow spells
+<sub>19 December 2026</sub>
+
+- Once you have the app, it no longer tells you how to get the app.
+- The map and boards sometimes stall for several seconds. We've given the server more room and it now records what it was waiting for, so we can track the cause down.
 
 ### v1.103.697 · A tidier iPhone app
 <sub>19 December 2026</sub>
