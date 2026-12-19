@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 769 entries, up to version 1.103.710. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 770 entries, up to version 1.103.711. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 769 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 68 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 69 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 769 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.711 · No more waiting for tomorrow's bus
+<sub>19 December 2026</sub>
+
+- Plan a trip checks the last bus or tram against when your train really gets in. If it'll have gone, that way isn't shown, or it shows the walk instead when it's close.
+- A wait of more than 90 minutes at a change no longer counts as a connection.
+- On a trip you've started, you're told as soon as the last service will have gone, how long the walk is from there, and you can tap to find another way.
+- Late at night, walking is offered when it gets you there at least 20 minutes sooner than anything running.
 
 ### v1.103.710 · Catch the earlier train when you're early
 <sub>19 December 2026</sub>
