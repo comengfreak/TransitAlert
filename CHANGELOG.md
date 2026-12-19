@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 762 entries, up to version 1.103.703. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 763 entries, up to version 1.103.704. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 762 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 61 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 62 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 762 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.704 · Safer walking directions, quicker alerts
+<sub>19 December 2026</sub>
+
+- Walking directions now check for busy road crossings on walks where the check used to fail, including some in the city and Footscray. A route that couldn't be checked is no longer picked as the safest.
+- Disruptions open without waiting for PTV when the list was loaded in the last 2 minutes. The newest list loads in the background.
+- Platform display: the station search fits on a phone screen.
 
 ### v1.103.703 · Fewer freezes
 <sub>19 December 2026</sub>
