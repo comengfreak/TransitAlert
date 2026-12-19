@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 777 entries, up to version 1.103.718. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 778 entries, up to version 1.103.719. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 777 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 76 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 77 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 777 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.719 · Routes 12 and 109 on the right streets, and bus 0-192 found
+<sub>20 December 2026</sub>
+
+- The map drew tram routes 12 and 109 along La Trobe Street every day. That's only their New Year's Eve detour. The map now draws the tracks each route uses that day.
+- Tap a tram that's away from its usual tracks and it says so, with the diversion notice if there is one.
+- Search a bus by the number painted on it however you write it: 0-192, 0192, O192 or 192 all find the same bus.
 
 ### v1.103.718 · Long trams bend round corners
 <sub>20 December 2026</sub>
