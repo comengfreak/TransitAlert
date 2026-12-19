@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 776 entries, up to version 1.103.717. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 777 entries, up to version 1.103.718. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 776 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 75 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 76 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 776 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.718 · Long trams bend round corners
+<sub>20 December 2026</sub>
+
+- Zoom in and a long tram, like an E class, now bends round corners section by section.
+- Track that several tram routes share, like St Kilda Road, is now one plain grey line. A route's own colour shows where it runs alone, or all the way along when you pick it.
 
 ### v1.103.717 · Trams run on their tracks
 <sub>19 December 2026</sub>
