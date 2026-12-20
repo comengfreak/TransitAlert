@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 779 entries, up to version 1.103.720. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 782 entries, up to version 1.103.723. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 779 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 78 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 81 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,27 @@ Every TransitAlert update since the first commit on 13 April 2026: 779 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.723 · Trains that go into the city and back say so
+<sub>20 December 2026</sub>
+
+- Tap a train on a station board that goes round the city and home again, and it now says Frankston → City Loop → Frankston, not Frankston → Frankston.
+
+### v1.103.722 · Links you can read, and tidier country trips
+<sub>20 December 2026</sub>
+
+- Some links, like Call under a V/Line trip, were dark blue on black. Every link is now easy to see in every theme.
+- On country trips, the walk at the end is now listed after the train. A walk of a few metres to the station you picked isn't listed at all.
+- Settings: the name box under Your places no longer sticks out past its card on phones.
+
+### v1.103.721 · Trip planner: your options come first
+<sub>20 December 2026</sub>
+
+- On phones, your trip options are now at the top of the planner, not under the form and the notices. Your trip is one line, with Edit to change it.
+- Each option says when to leave and, once it's known, when you get there.
+- Nothing is called Fastest until trams and buses have been checked too.
+- Station boards on phones give the destination more room, so more trains fit on the screen.
+- A notice about one delayed train goes away once that train is long gone, and car park notices sit below ones about your train.
 
 ### v1.103.720 · TransitAlert is on the App Store
 <sub>20 December 2026</sub>
