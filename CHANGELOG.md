@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 778 entries, up to version 1.103.719. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 779 entries, up to version 1.103.720. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 778 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 77 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 78 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 778 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.720 · TransitAlert is on the App Store
+<sub>20 December 2026</sub>
+
+- TransitAlert is now on the App Store, free for iPhone, iPad and Apple Watch. The install page, shared links and the demo page take you straight there.
+- Fixed the demo page's Google Play link, which didn't open.
+- Coming in the next iPhone update: the side the doors open shows small on your lock screen for the whole ride, then bigger when your stop is next. It only shows at stops we've checked.
 
 ### v1.103.719 · Routes 12 and 109 on the right streets, and bus 0-192 found
 <sub>20 December 2026</sub>

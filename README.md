@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.720** | 20 Dec 2026 | TransitAlert is on the App Store |
 | **1.103.719** | 20 Dec 2026 | Routes 12 and 109 on the right streets, and bus 0-192 found |
 | **1.103.718** | 20 Dec 2026 | Long trams bend round corners |
 | **1.103.717** | 19 Dec 2026 | Trams run on their tracks |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.712** | 19 Dec 2026 | See how late your connection is |
 | **1.103.711** | 19 Dec 2026 | No more waiting for tomorrow's bus |
 | **1.103.710** | 19 Dec 2026 | Catch the earlier train when you're early |
-| **1.103.709** | 19 Dec 2026 | More ways to get there, and how long you'll wait |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
