@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.730** | 21 Dec 2026 | Freight at Tottenham says it runs through |
 | **1.103.729** | 21 Dec 2026 | Missed your tram? And freight at every station it runs through |
 | **1.103.728** | 21 Dec 2026 | Stops and door sides come first |
 | **1.103.727** | 20 Dec 2026 | Boards tell you when the last one home is close |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.722** | 20 Dec 2026 | Links you can read, and tidier country trips |
 | **1.103.721** | 20 Dec 2026 | Trip planner: your options come first |
 | **1.103.720** | 20 Dec 2026 | TransitAlert is on the App Store |
-| **1.103.719** | 20 Dec 2026 | Routes 12 and 109 on the right streets, and bus 0-192 found |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
