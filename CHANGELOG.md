@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 787 entries, up to version 1.103.728. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 788 entries, up to version 1.103.729. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 787 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 86 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 87 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 787 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.729 · Missed your tram? And freight at every station it runs through
+<sub>21 December 2026</sub>
+
+- Trip planner: if you miss your first tram or bus, one tap moves your trip to the next one. If another route gets you to the same stop sooner, one tap switches to that instead.
+- Tap Footscray, Werribee, Laverton, Craigieburn, Lara, Broadford and other stations freight runs past, and you'll now see the freight trains due. ARTC's plan has no exact time there, so we show the times either side.
+- Each freight train says whether it runs through or waits there, with times like 2:42 pm. The Long Island steel and Apex quarry trains have no public times, so they're listed without any.
+- Anzac station no longer lists freight trains. They belong to a freight loop near Laverton with the same name.
 
 ### v1.103.728 · Stops and door sides come first
 <sub>21 December 2026</sub>
