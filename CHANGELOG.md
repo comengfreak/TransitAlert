@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 789 entries, up to version 1.103.730. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 790 entries, up to version 1.103.731. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 789 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 88 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 89 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 789 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.731 · Your trip, even with no signal
+<sub>21 December 2026</sub>
+
+- In the iPhone and Android apps, if your phone closes TransitAlert in a tunnel, the No connection screen now shows your trip first: where to get on and off, and the planned times.
+- It's saved the moment you start or change a trip, so it's there even if you lose signal straight away. Times are from the plan, so they won't show delays.
 
 ### v1.103.730 · Freight at Tottenham says it runs through
 <sub>21 December 2026</sub>
