@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 786 entries, up to version 1.103.727. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 787 entries, up to version 1.103.728. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 786 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 85 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 86 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 786 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.728 · Stops and door sides come first
+<sub>21 December 2026</sub>
+
+- Tap a train on a station board and its next stops, platforms and door sides now come before the run number and carriage codes.
+- Opening "All stops" shows the door side for every stop where it's known, not only the next five.
+- Saved stops, widgets and the Watch no longer show a notice about works at a different station, unless it affects the trains on your line.
 
 ### v1.103.727 · Boards tell you when the last one home is close
 <sub>20 December 2026</sub>
