@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 790 entries, up to version 1.103.731. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 791 entries, up to version 1.103.732. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 790 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 89 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 90 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 790 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.732 · Flemington Racecourse is on the map
+<sub>21 December 2026</sub>
+
+- Flemington Racecourse station is now on the live map past Showgrounds. Tap it for its trains on race days and event notices.
+- It was missing because its trains only run on race days.
+- Settings has a Show freight trains switch, to hide planned freight on station boards. It stays on unless you turn it off.
 
 ### v1.103.731 · Your trip, even with no signal
 <sub>21 December 2026</sub>

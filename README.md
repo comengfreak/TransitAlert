@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.732** | 21 Dec 2026 | Flemington Racecourse is on the map |
 | **1.103.731** | 21 Dec 2026 | Your trip, even with no signal |
 | **1.103.730** | 21 Dec 2026 | Freight at Tottenham says it runs through |
 | **1.103.729** | 21 Dec 2026 | Missed your tram? And freight at every station it runs through |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.724** | 20 Dec 2026 | A short version of the terms |
 | **1.103.723** | 20 Dec 2026 | Trains that go into the city and back say so |
 | **1.103.722** | 20 Dec 2026 | Links you can read, and tidier country trips |
-| **1.103.721** | 20 Dec 2026 | Trip planner: your options come first |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
