@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 782 entries, up to version 1.103.723. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 784 entries, up to version 1.103.725. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 782 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 81 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 83 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,18 @@ Every TransitAlert update since the first commit on 13 April 2026: 782 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.725 · Quicker trip plans
+<sub>20 December 2026</sub>
+
+- Trams and buses show up sooner in the trip planner, most of all when you plan from a place someone has planned from recently.
+- Walking directions no longer wait on the slowest of three route checks.
+- Coming in the next iPhone update: if your iPhone closes the page to save memory, the app won't keep reloading over and over in the background.
+
+### v1.103.724 · A short version of the terms
+<sub>20 December 2026</sub>
+
+- New here? You can now read a one-minute version of the terms of use before you start, or the full version. The terms themselves haven't changed, so if you've already accepted them you won't be asked again.
 
 ### v1.103.723 · Trains that go into the city and back say so
 <sub>20 December 2026</sub>
