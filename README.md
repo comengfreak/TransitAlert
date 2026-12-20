@@ -61,6 +61,8 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.727** | 20 Dec 2026 | Boards tell you when the last one home is close |
+| **1.103.726** | 20 Dec 2026 | Getting the next iPhone update ready |
 | **1.103.725** | 20 Dec 2026 | Quicker trip plans |
 | **1.103.724** | 20 Dec 2026 | A short version of the terms |
 | **1.103.723** | 20 Dec 2026 | Trains that go into the city and back say so |
@@ -70,8 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.719** | 20 Dec 2026 | Routes 12 and 109 on the right streets, and bus 0-192 found |
 | **1.103.718** | 20 Dec 2026 | Long trams bend round corners |
 | **1.103.717** | 19 Dec 2026 | Trams run on their tracks |
-| **1.103.716** | 19 Dec 2026 | Stops and times for trams that had none |
-| **1.103.715** | 19 Dec 2026 | Says when your ride is being held up |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

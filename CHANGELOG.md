@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 784 entries, up to version 1.103.725. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 786 entries, up to version 1.103.727. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 784 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 83 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 85 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,17 @@ Every TransitAlert update since the first commit on 13 April 2026: 784 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.727 · Boards tell you when the last one home is close
+<sub>20 December 2026</sub>
+
+- From 8 pm, train, tram, bus and V/Line boards show the last services leaving in the next 90 minutes, at the top. It only lists one if nothing later from that stop gets to the same place.
+- The times come from tonight's timetable, so check the live board for cancellations.
+
+### v1.103.726 · Getting the next iPhone update ready
+<sub>20 December 2026</sub>
+
+- In the next iPhone update, Apple's own rating pop-up can appear once you've used the app on a few different days. It never comes up during a trip.
 
 ### v1.103.725 · Quicker trip plans
 <sub>20 December 2026</sub>
