@@ -11,7 +11,7 @@
 <p align="center">
   <a href="https://transit-alert.com"><img alt="Open the web app" src="https://img.shields.io/badge/Open%20the%20app-transit--alert.com-16B4E8?style=for-the-badge"></a>
   <a href="https://transit-alert.com/play?from=github"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Download-1FA34A?style=for-the-badge&logo=googleplay&logoColor=white"></a>
-  <a href="https://testflight.apple.com/join/KkPm6WMd"><img alt="iPhone beta on TestFlight" src="https://img.shields.io/badge/iPhone-TestFlight%20beta-0D96F6?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://apps.apple.com/au/app/id6844410476"><img alt="Download on the App Store" src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=apple&logoColor=white"></a>
   <a href="https://www.instagram.com/transit.alert/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@transit.alert-F178AF?style=for-the-badge&logo=instagram&logoColor=white"></a>
 </p>
 
@@ -49,13 +49,13 @@
 
 **♿ For everyone.** Step-free routes, lift outages, low-floor tram stops, stop details from riders' own reports, Simple mode, full keyboard and screen reader support, large tap targets, and nine languages: English, 简体中文, 繁體中文, Tiếng Việt, Ελληνικά, Italiano, हिन्दी, Español and Français.
 
-## iPhone beta
+## iPhone and iPad
 
-The iPhone app is in public beta on TestFlight, ahead of the App Store. [Join the beta](https://testflight.apple.com/join/KkPm6WMd) (iPhone, 25 places). It opens TransitAlert in the app, with the live map, departures, alerts and saved stops. Notifications work in the app (turn them on from the menu, then send yourself a test). The latest beta builds also include Home Screen widgets, your trip as a Live Activity on the Lock Screen and in the Dynamic Island (next station and stops left), and an Apple Watch app.
+TransitAlert is free on the [App Store](https://apps.apple.com/au/app/id6844410476). It opens TransitAlert in the app, with the live map, departures, alerts and saved stops. Notifications work in the app (turn them on from the menu, then send yourself a test). It also has Home Screen widgets, your trip as a Live Activity on the Lock Screen and in the Dynamic Island (next station and stops left), and an Apple Watch app.
 
 ### Apple Watch
 
-The Watch app shows the next services at your saved stops, synced from your iPhone. It loads departures straight from transit-alert.com, so it keeps working on the Watch's own Wi-Fi or cellular when your phone isn't nearby. Watch face complications and the Smart Stack show the next service at a saved stop, and on watchOS the trip Live Activity appears in the Smart Stack too. The Watch app is still in beta, so tell us if something looks wrong.
+The Watch app shows the next services at your saved stops, synced from your iPhone. It loads departures straight from transit-alert.com, so it keeps working on the Watch's own Wi-Fi or cellular when your phone isn't nearby. Watch face complications and the Smart Stack show the next service at a saved stop, and on watchOS the trip Live Activity appears in the Smart Stack too. Tell us if something looks wrong.
 
 ## Latest updates
 
