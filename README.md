@@ -12,6 +12,9 @@
   <a href="https://transit-alert.com"><img alt="Open the web app" src="https://img.shields.io/badge/Open%20the%20app-transit--alert.com-16B4E8?style=for-the-badge"></a>
   <a href="https://transit-alert.com/play?from=github"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Download-1FA34A?style=for-the-badge&logo=googleplay&logoColor=white"></a>
   <a href="https://apps.apple.com/au/app/id6844410476"><img alt="Download on the App Store" src="https://img.shields.io/badge/App%20Store-Download-0D96F6?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <br>
+  <a href="https://testflight.apple.com/join/KkPm6WMd"><img alt="iPhone beta on TestFlight" src="https://img.shields.io/badge/iPhone%20beta-TestFlight-0D96F6?style=for-the-badge&logo=apple&logoColor=white"></a>
+  <a href="https://play.google.com/apps/testing/app.floot.u444d0d60f01f4a67a474ba6f61aabb9f"><img alt="Android beta on Google Play" src="https://img.shields.io/badge/Android%20beta-Google%20Play-1FA34A?style=for-the-badge&logo=googleplay&logoColor=white"></a>
   <a href="https://www.instagram.com/transit.alert/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@transit.alert-F178AF?style=for-the-badge&logo=instagram&logoColor=white"></a>
 </p>
 
@@ -56,6 +59,14 @@ TransitAlert is free on the [App Store](https://apps.apple.com/au/app/id68444104
 ### Apple Watch
 
 The Watch app shows the next services at your saved stops, synced from your iPhone. It loads departures straight from transit-alert.com, so it keeps working on the Watch's own Wi-Fi or cellular when your phone isn't nearby. Watch face complications and the Smart Stack show the next service at a saved stop, and on watchOS the trip Live Activity appears in the Smart Stack too. Tell us if something looks wrong.
+
+## Android and Wear OS
+
+TransitAlert is free on [Google Play](https://play.google.com/store/apps/details?id=app.floot.u444d0d60f01f4a67a474ba6f61aabb9f) for Android phones and tablets, with a Wear OS app for your watch showing the next services at your saved stops.
+
+## Try new versions first
+
+New versions go to beta testers before everyone else. Join on [TestFlight](https://testflight.apple.com/join/KkPm6WMd) for iPhone, iPad and Apple Watch, or on [Google Play](https://play.google.com/apps/testing/app.floot.u444d0d60f01f4a67a474ba6f61aabb9f) for Android and Wear OS. Use Report in the app to tell me what broke.
 
 ## Latest updates
 
