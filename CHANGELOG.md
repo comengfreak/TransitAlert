@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 793 entries, up to version 1.103.734. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 794 entries, up to version 1.103.735. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 793 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 92 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 93 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 793 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.735 · Tram and bus plans come back sooner
+<sub>21 December 2026</sub>
+
+- Planning a tram or bus trip to somewhere new does its look-ups at the same time instead of one after another, so the first answer arrives sooner.
 
 ### v1.103.734 · New to Melbourne? How to pay
 <sub>21 December 2026</sub>
