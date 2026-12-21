@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.734** | 21 Dec 2026 | New to Melbourne? How to pay |
 | **1.103.733** | 21 Dec 2026 | Weekend works on your saved trips |
 | **1.103.732** | 21 Dec 2026 | Flemington Racecourse is on the map |
 | **1.103.731** | 21 Dec 2026 | Your trip, even with no signal |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.726** | 20 Dec 2026 | Getting the next iPhone update ready |
 | **1.103.725** | 20 Dec 2026 | Quicker trip plans |
 | **1.103.724** | 20 Dec 2026 | A short version of the terms |
-| **1.103.723** | 20 Dec 2026 | Trains that go into the city and back say so |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
