@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 796 entries, up to version 1.103.737. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 797 entries, up to version 1.103.738. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 796 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 95 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 96 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 796 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.738 · Cleaner, easier to read
+<sub>21 December 2026</sub>
+
+- One typeface across the app: times, set numbers and run numbers no longer switch to a typewriter font.
+- Departure boards show a train's type once: "X'Trapolis 100 (6-car) · Set 891 + Set 969". A train that's about to arrive says Now, not "1 min ago".
+- Disruptions say Planned works instead of "Works · 1" on every line, and delays show in whole minutes.
+- Glance no longer lists the same tram twice when the live feed sends it twice.
+- Fleet screens: the HCMT sign has an Any Metro station switch, so it can say Craigieburn or anywhere else, just for fun. Thanks to Joseph for the idea.
 
 ### v1.103.737 · Named trains
 <sub>21 December 2026</sub>
