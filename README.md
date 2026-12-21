@@ -61,6 +61,7 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.736** | 21 Dec 2026 | No dark flash on any map |
 | **1.103.735** | 21 Dec 2026 | Tram and bus plans come back sooner |
 | **1.103.734** | 21 Dec 2026 | New to Melbourne? How to pay |
 | **1.103.733** | 21 Dec 2026 | Weekend works on your saved trips |
@@ -71,7 +72,6 @@ The Watch app shows the next services at your saved stops, synced from your iPho
 | **1.103.728** | 21 Dec 2026 | Stops and door sides come first |
 | **1.103.727** | 20 Dec 2026 | Boards tell you when the last one home is close |
 | **1.103.726** | 20 Dec 2026 | Getting the next iPhone update ready |
-| **1.103.725** | 20 Dec 2026 | Quicker trip plans |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
