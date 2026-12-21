@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 797 entries, up to version 1.103.738. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 798 entries, up to version 1.103.739. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 797 entries, 
 
 | When | Updates |
 | --- | --- |
-| [15–21 December 2026](changelog/2026-12-15.md) | 96 |
+| [15–21 December 2026](changelog/2026-12-15.md) | 97 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
 | [22–30 November 2026](changelog/2026-11-22.md) | 220 |
@@ -34,6 +34,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 797 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 15–21 December 2026
+
+### v1.103.739 · Glance says Now
+<sub>21 December 2026</sub>
+
+- Glance shows Now for a train that's due or still at the platform, instead of "1 min ago".
 
 ### v1.103.738 · Cleaner, easier to read
 <sub>21 December 2026</sub>
