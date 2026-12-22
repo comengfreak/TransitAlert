@@ -9,14 +9,14 @@
 </p>
 
 <p align="center">
-  <a href="https://transit-alert.com"><img alt="Open the web app" src="https://img.shields.io/badge/Open%20the%20app-transit--alert.com-0072CE?style=for-the-badge"></a>
+  <a href="https://transit-alert.com"><img alt="Open the web app" src="https://img.shields.io/badge/Open%20the%20app-transit--alert.com-34ACE1?style=for-the-badge"></a>
   <a href="https://transit-alert.com/play?from=github"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Download-78BE20?style=for-the-badge&logo=googleplay&logoColor=white"></a>
   <a href="https://apps.apple.com/au/app/id6844410476"><img alt="Download on the App Store" src="https://img.shields.io/badge/App%20Store-Download-FF8200?style=for-the-badge&logo=apple&logoColor=white"></a>
   <br>
   <a href="https://testflight.apple.com/join/KkPm6WMd"><img alt="iPhone beta on TestFlight" src="https://img.shields.io/badge/iPhone%20beta-TestFlight-8F1A95?style=for-the-badge&logo=apple&logoColor=white"></a>
   <a href="https://play.google.com/apps/testing/app.floot.u444d0d60f01f4a67a474ba6f61aabb9f"><img alt="Android beta on Google Play" src="https://img.shields.io/badge/Android%20beta-Google%20Play-FFBE00?style=for-the-badge&logo=googleplay&logoColor=white"></a>
   <a href="https://www.instagram.com/transit.alert/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@transit.alert-F178AF?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="https://www.tiktok.com/@transit.alert"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-@transit.alert-BE1014?style=for-the-badge&logo=tiktok&logoColor=white"></a>
+  <a href="https://www.tiktok.com/@transit.alert"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-@transit.alert-028430?style=for-the-badge&logo=tiktok&logoColor=white"></a>
 </p>
 
 <p align="center">
