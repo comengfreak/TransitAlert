@@ -16,6 +16,7 @@
   <a href="https://testflight.apple.com/join/KkPm6WMd"><img alt="iPhone beta on TestFlight" src="https://img.shields.io/badge/iPhone%20beta-TestFlight-0D96F6?style=for-the-badge&logo=apple&logoColor=white"></a>
   <a href="https://play.google.com/apps/testing/app.floot.u444d0d60f01f4a67a474ba6f61aabb9f"><img alt="Android beta on Google Play" src="https://img.shields.io/badge/Android%20beta-Google%20Play-1FA34A?style=for-the-badge&logo=googleplay&logoColor=white"></a>
   <a href="https://www.instagram.com/transit.alert/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@transit.alert-F178AF?style=for-the-badge&logo=instagram&logoColor=white"></a>
+  <a href="https://www.tiktok.com/@transit.alert"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-@transit.alert-000000?style=for-the-badge&logo=tiktok&logoColor=white"></a>
 </p>
 
 <p align="center">
