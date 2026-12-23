@@ -73,17 +73,17 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
-| **1.103.739** | 21 Dec 2026 | Glance says Now |
-| **1.103.738** | 21 Dec 2026 | Cleaner, easier to read |
-| **1.103.737** | 21 Dec 2026 | Named trains |
-| **1.103.736** | 21 Dec 2026 | No dark flash on any map |
-| **1.103.735** | 21 Dec 2026 | Tram and bus plans come back sooner |
-| **1.103.734** | 21 Dec 2026 | New to Melbourne? How to pay |
-| **1.103.733** | 21 Dec 2026 | Weekend works on your saved trips |
-| **1.103.732** | 21 Dec 2026 | Flemington Racecourse is on the map |
-| **1.103.731** | 21 Dec 2026 | Your trip, even with no signal |
-| **1.103.730** | 21 Dec 2026 | Freight at Tottenham says it runs through |
-| **1.103.729** | 21 Dec 2026 | Missed your tram? And freight at every station it runs through |
+| **1.103.780** | 23 Dec 2026 | Sign in with Google or Apple |
+| **1.103.779** | 23 Dec 2026 | Tram numbers from Yarra Trams |
+| **1.103.778** | 23 Dec 2026 | Run numbers for everyone |
+| **1.103.777** | 23 Dec 2026 | Send an HCMT anywhere |
+| **1.103.776** | 23 Dec 2026 | Getting ready for Google and Apple sign-in |
+| **1.103.775** | 23 Dec 2026 | A map fix |
+| **1.103.774** | 23 Dec 2026 | Finds the bus when the station is a long walk |
+| **1.103.773** | 23 Dec 2026 | Plan trips with less walking |
+| **1.103.772** | 23 Dec 2026 | A calmer map when zoomed out |
+| **1.103.771** | 23 Dec 2026 | No Melbourne prompts while you look at Sydney |
+| **1.103.770** | 23 Dec 2026 | Sydney trains say Now at the platform |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
