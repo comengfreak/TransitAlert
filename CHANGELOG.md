@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 838 entries, up to version 1.103.780. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 839 entries, up to version 1.103.781. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 838 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 39 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 40 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,18 @@ Every TransitAlert update since the first commit on 13 April 2026: 838 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.781 · A smoother map on older computers
+<sub>24 December 2026</sub>
+
+- Dragging the live map is much smoother on computers without a working graphics chip. Thanks to the rider on Facebook who told us it lagged.
+- V/Line: you can say how full your train is even when the carriage blocks your phone's GPS, as long as you are moving with it. Thanks Jordan.
+- Get-off alarms: with the app open, an alarm could be cancelled seconds before it went off. Fixed.
+- A bus or tram on a detour no longer ends your trip while you are still on board.
+- Search finds a station the way you shorten it, like Mt Waverley, Nth Melbourne or Sth Morang.
+- Turning notifications off now works in private windows too.
+- Late on Friday and Saturday nights, trip advice no longer says services restart at 5 am, because the Night Network runs all night.
+- Notices about trams and buses say tram or bus, not train.
 
 ### v1.103.780 · Sign in with Google or Apple
 <sub>23 December 2026</sub>
