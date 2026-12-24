@@ -73,6 +73,8 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.783** | 25 Dec 2026 | Toilets, water, ATMs and station maps |
+| **1.103.782** | 25 Dec 2026 | Other cities look like Melbourne |
 | **1.103.781** | 24 Dec 2026 | A smoother map on older computers |
 | **1.103.780** | 23 Dec 2026 | Sign in with Google or Apple |
 | **1.103.779** | 23 Dec 2026 | Tram numbers from Yarra Trams |
@@ -82,8 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.775** | 23 Dec 2026 | A map fix |
 | **1.103.774** | 23 Dec 2026 | Finds the bus when the station is a long walk |
 | **1.103.773** | 23 Dec 2026 | Plan trips with less walking |
-| **1.103.772** | 23 Dec 2026 | A calmer map when zoomed out |
-| **1.103.771** | 23 Dec 2026 | No Melbourne prompts while you look at Sydney |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
