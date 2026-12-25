@@ -73,17 +73,17 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
-| **1.103.783** | 25 Dec 2026 | Toilets, water, ATMs and station maps |
-| **1.103.782** | 25 Dec 2026 | Other cities look like Melbourne |
-| **1.103.781** | 24 Dec 2026 | A smoother map on older computers |
-| **1.103.780** | 23 Dec 2026 | Sign in with Google or Apple |
-| **1.103.779** | 23 Dec 2026 | Tram numbers from Yarra Trams |
-| **1.103.778** | 23 Dec 2026 | Run numbers for everyone |
-| **1.103.777** | 23 Dec 2026 | Send an HCMT anywhere |
-| **1.103.776** | 23 Dec 2026 | Getting ready for Google and Apple sign-in |
-| **1.103.775** | 23 Dec 2026 | A map fix |
-| **1.103.774** | 23 Dec 2026 | Finds the bus when the station is a long walk |
-| **1.103.773** | 23 Dec 2026 | Plan trips with less walking |
+| **1.103.794** | 26 Dec 2026 | Tidier bus stop boards |
+| **1.103.793** | 26 Dec 2026 | Toilets, ATMs and platforms on the live map |
+| **1.103.792** | 26 Dec 2026 | Replacement bus stops on the map, and your lines first |
+| **1.103.791** | 26 Dec 2026 | Automatic stamps ask first, and can be undone |
+| **1.103.790** | 26 Dec 2026 | Near me: three nearest stations, live times and cancellations |
+| **1.103.789** | 26 Dec 2026 | Disruption cards show you where |
+| **1.103.788** | 26 Dec 2026 | Near me, automatic stamps and every platform |
+| **1.103.787** | 26 Dec 2026 | Long wait? Ride out and meet your train |
+| **1.103.786** | 26 Dec 2026 | Easier to read, above all in Light |
+| **1.103.785** | 26 Dec 2026 | Where to sit so you're by the lift |
+| **1.103.784** | 26 Dec 2026 | How full your tram is |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
