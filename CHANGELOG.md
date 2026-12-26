@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 876 entries, up to version 1.103.818. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 877 entries, up to version 1.103.819. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 876 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 77 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 78 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 876 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.819 · Easier to read, less on screen
+<sub>26 December 2026</sub>
+
+- Settings has Stronger contrast: brighter small text and clearer outlines, in any theme.
+- Settings has Less movement: vehicles jump to their new spot instead of gliding, and screens stop sliding and fading.
+- When you pick a trip in Near me, you see just that trip. Clear it to get the stops and vehicles back.
 
 ### v1.103.818 · A clearer best trip
 <sub>26 December 2026</sub>
