@@ -73,17 +73,17 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.815** | 26 Dec 2026 | Stops for estimated trams, and the XPT on boards |
+| **1.103.814** | 26 Dec 2026 | V/Line trains that don't pick up |
+| **1.103.813** | 26 Dec 2026 | Faster trip planning |
+| **1.103.812** | 26 Dec 2026 | V/Line near you, both ways |
+| **1.103.811** | 26 Dec 2026 | Trips straight through the city |
+| **1.103.810** | 26 Dec 2026 | Your best trip, without leaving the map |
+| **1.103.809** | 26 Dec 2026 | Stations in their line colours |
+| **1.103.808** | 26 Dec 2026 | Type where you want to go, right in Near me |
+| **1.103.807** | 26 Dec 2026 | One row per destination, and 327 more waypoints |
+| **1.103.806** | 26 Dec 2026 | iPhone: your next station while you're stopped |
 | **1.103.805** | 26 Dec 2026 | Station screens fit small spaces |
-| **1.103.804** | 26 Dec 2026 | See how old a delay notice is |
-| **1.103.803** | 26 Dec 2026 | Faster V/Line boards |
-| **1.103.802** | 26 Dec 2026 | Know if the next tram has steps |
-| **1.103.801** | 26 Dec 2026 | Your stop in Home Assistant |
-| **1.103.800** | 26 Dec 2026 | Simpler map filters |
-| **1.103.799** | 26 Dec 2026 | Fourteen tram stops now show the right side |
-| **1.103.798** | 26 Dec 2026 | Buses from further out, and a quicker map |
-| **1.103.797** | 26 Dec 2026 | Tap a train, get the basics first |
-| **1.103.796** | 26 Dec 2026 | Steadier next station on late trains |
-| **1.103.795** | 26 Dec 2026 | Your next station only moves forward |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
