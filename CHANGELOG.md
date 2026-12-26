@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 873 entries, up to version 1.103.815. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 874 entries, up to version 1.103.816. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 873 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 74 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 75 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,16 @@ Every TransitAlert update since the first commit on 13 April 2026: 873 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.816 · Your platform on the best trip
+<sub>26 December 2026</sub>
+
+- The best trip in Near me says which platform to go to and whether the first train, tram or bus is on time.
+- When buses replace part of the line, it gives you the next train to the bus. It used to show the first train tomorrow.
+- Disruptions on your line show on that card too.
+- Trains, trams and buses are shown with TransitAlert's own drawings instead of plain symbols.
+- Pakenham, Cranbourne and Sunbury line trains always say HCMT, and X'Trap lines say X'Trapolis, even when the live feed doesn't name the train.
+- The menu has a link to our Discord, for ideas, bugs and service alerts.
 
 ### v1.103.815 · Stops for estimated trams, and the XPT on boards
 <sub>26 December 2026</sub>

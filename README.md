@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.816** | 26 Dec 2026 | Your platform on the best trip |
 | **1.103.815** | 26 Dec 2026 | Stops for estimated trams, and the XPT on boards |
 | **1.103.814** | 26 Dec 2026 | V/Line trains that don't pick up |
 | **1.103.813** | 26 Dec 2026 | Faster trip planning |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.808** | 26 Dec 2026 | Type where you want to go, right in Near me |
 | **1.103.807** | 26 Dec 2026 | One row per destination, and 327 more waypoints |
 | **1.103.806** | 26 Dec 2026 | iPhone: your next station while you're stopped |
-| **1.103.805** | 26 Dec 2026 | Station screens fit small spaces |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
