@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.800** | 26 Dec 2026 | Simpler map filters |
 | **1.103.799** | 26 Dec 2026 | Fourteen tram stops now show the right side |
 | **1.103.798** | 26 Dec 2026 | Buses from further out, and a quicker map |
 | **1.103.797** | 26 Dec 2026 | Tap a train, get the basics first |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.792** | 26 Dec 2026 | Replacement bus stops on the map, and your lines first |
 | **1.103.791** | 26 Dec 2026 | Automatic stamps ask first, and can be undone |
 | **1.103.790** | 26 Dec 2026 | Near me: three nearest stations, live times and cancellations |
-| **1.103.789** | 26 Dec 2026 | Disruption cards show you where |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
