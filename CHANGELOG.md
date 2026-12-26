@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 875 entries, up to version 1.103.817. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 876 entries, up to version 1.103.818. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 875 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 76 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 77 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 875 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.818 · A clearer best trip
+<sub>26 December 2026</sub>
+
+- The best trip in Near me puts the time to leave, the time you arrive and your platform first, in bigger text.
+- If you change trains, it says where, which platform to go to and how long you wait.
+- The top of Disruptions is shorter and says what its numbers count.
+- Tram stop numbers are written the same way everywhere in a tram's history.
 
 ### v1.103.817 · Trams named by their stops
 <sub>26 December 2026</sub>

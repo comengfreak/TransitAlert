@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.818** | 26 Dec 2026 | A clearer best trip |
 | **1.103.817** | 26 Dec 2026 | Trams named by their stops |
 | **1.103.816** | 26 Dec 2026 | Your platform on the best trip |
 | **1.103.815** | 26 Dec 2026 | Stops for estimated trams, and the XPT on boards |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.810** | 26 Dec 2026 | Your best trip, without leaving the map |
 | **1.103.809** | 26 Dec 2026 | Stations in their line colours |
 | **1.103.808** | 26 Dec 2026 | Type where you want to go, right in Near me |
-| **1.103.807** | 26 Dec 2026 | One row per destination, and 327 more waypoints |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
