@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 879 entries, up to version 1.103.821. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 880 entries, up to version 1.103.822. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 879 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 80 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 81 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 879 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.822 · A simpler Get the app page
+<sub>27 December 2026</sub>
+
+- Disruptions no longer says every tram route is disrupted because of the holiday timetable.
+- The V/Line box at the top of Disruptions shows only when a V/Line line is affected.
+- Get the app shows the right store for your phone first. The other ways to get it are folded underneath.
+- Already have the app? The same page now has a Send to a friend button.
+- Get the app no longer says saved stops can't come with you. Sign in and they do.
 
 ### v1.103.821 · How to join the test group
 <sub>27 December 2026</sub>

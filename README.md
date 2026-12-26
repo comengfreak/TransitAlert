@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.822** | 27 Dec 2026 | A simpler Get the app page |
 | **1.103.821** | 27 Dec 2026 | How to join the test group |
 | **1.103.820** | 27 Dec 2026 | Every tram drawn as itself |
 | **1.103.819** | 26 Dec 2026 | Easier to read, less on screen |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.814** | 26 Dec 2026 | V/Line trains that don't pick up |
 | **1.103.813** | 26 Dec 2026 | Faster trip planning |
 | **1.103.812** | 26 Dec 2026 | V/Line near you, both ways |
-| **1.103.811** | 26 Dec 2026 | Trips straight through the city |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
