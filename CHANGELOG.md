@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 858 entries, up to version 1.103.800. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 862 entries, up to version 1.103.804. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 858 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 59 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 63 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,26 @@ Every TransitAlert update since the first commit on 13 April 2026: 858 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.804 · See how old a delay notice is
+<sub>26 December 2026</sub>
+
+- Live delays shown on a station or stop now say when they were last updated, like the disruptions page does.
+
+### v1.103.803 · Faster V/Line boards
+<sub>26 December 2026</sub>
+
+- V/Line boards refresh much faster at busy stations like Southern Cross.
+
+### v1.103.802 · Know if the next tram has steps
+<sub>26 December 2026</sub>
+
+- Near me now says if the next tram is low floor or has steps to board, before you walk to the stop. It only shows when we know which tram is coming.
+
+### v1.103.801 · Your stop in Home Assistant
+<sub>26 December 2026</sub>
+
+- Put a stop on your own Home Assistant dashboard, as a full departure screen or just the next times. Set it up from Screens. Thanks to Frances for the idea.
 
 ### v1.103.800 · Simpler map filters
 <sub>26 December 2026</sub>
