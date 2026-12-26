@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 878 entries, up to version 1.103.820. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 879 entries, up to version 1.103.821. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 878 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 79 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 80 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 878 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.821 · How to join the test group
+<sub>27 December 2026</sub>
+
+- The Test TransitAlert page now has the link to join the iPhone test group on TestFlight, and where to get the app on Android.
 
 ### v1.103.820 · Every tram drawn as itself
 <sub>27 December 2026</sub>
