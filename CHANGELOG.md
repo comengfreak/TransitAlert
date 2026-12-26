@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 874 entries, up to version 1.103.816. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 875 entries, up to version 1.103.817. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 874 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 75 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 76 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 874 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.817 · Trams named by their stops
+<sub>26 December 2026</sub>
+
+- A tram's history on the Fleet page names tram stops. It used to name the nearest train station, even one 2 km away.
+- B-class trams have their own drawing instead of an E-class.
+- The best trip in Near me tells you when a station you get on, change or get off at has a lift notice.
+- Freight's Anzac loop says it's near Laverton, so it isn't mistaken for Anzac Station.
 
 ### v1.103.816 · Your platform on the best trip
 <sub>26 December 2026</sub>
