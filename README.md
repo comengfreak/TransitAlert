@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.805** | 26 Dec 2026 | Station screens fit small spaces |
 | **1.103.804** | 26 Dec 2026 | See how old a delay notice is |
 | **1.103.803** | 26 Dec 2026 | Faster V/Line boards |
 | **1.103.802** | 26 Dec 2026 | Know if the next tram has steps |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.797** | 26 Dec 2026 | Tap a train, get the basics first |
 | **1.103.796** | 26 Dec 2026 | Steadier next station on late trains |
 | **1.103.795** | 26 Dec 2026 | Your next station only moves forward |
-| **1.103.794** | 26 Dec 2026 | Tidier bus stop boards |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

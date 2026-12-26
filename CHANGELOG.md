@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 862 entries, up to version 1.103.804. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 863 entries, up to version 1.103.805. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 862 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 63 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 64 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 862 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.805 · Station screens fit small spaces
+<sub>26 December 2026</sub>
+
+- The station screen no longer prints over itself with your phone held sideways. It shows more trains instead.
+- Home Assistant cards are laid out to fit. If you already copied one, copy it again from Screens.
+- Trams without GPS refresh faster on the map.
 
 ### v1.103.804 · See how old a delay notice is
 <sub>26 December 2026</sub>
