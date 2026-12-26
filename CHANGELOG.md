@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 877 entries, up to version 1.103.819. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 878 entries, up to version 1.103.820. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 877 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 78 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 79 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 877 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.820 · Every tram drawn as itself
+<sub>27 December 2026</sub>
+
+- Z, A, C, D and G class trams have their own drawings. They all used to look like an E class.
+- Fleet shows a picture of each train and tram's type beside its number.
+- Without Premium, opening one train or tram's history says it's a Premium feature. It used to say something went wrong.
+- Yellow Sign in buttons have their words back, and light mode has fewer hard-to-read spots.
+- This box opens once a week at most, not after every update.
 
 ### v1.103.819 · Easier to read, less on screen
 <sub>26 December 2026</sub>
