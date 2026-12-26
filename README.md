@@ -73,17 +73,17 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.799** | 26 Dec 2026 | Fourteen tram stops now show the right side |
+| **1.103.798** | 26 Dec 2026 | Buses from further out, and a quicker map |
+| **1.103.797** | 26 Dec 2026 | Tap a train, get the basics first |
+| **1.103.796** | 26 Dec 2026 | Steadier next station on late trains |
+| **1.103.795** | 26 Dec 2026 | Your next station only moves forward |
 | **1.103.794** | 26 Dec 2026 | Tidier bus stop boards |
 | **1.103.793** | 26 Dec 2026 | Toilets, ATMs and platforms on the live map |
 | **1.103.792** | 26 Dec 2026 | Replacement bus stops on the map, and your lines first |
 | **1.103.791** | 26 Dec 2026 | Automatic stamps ask first, and can be undone |
 | **1.103.790** | 26 Dec 2026 | Near me: three nearest stations, live times and cancellations |
 | **1.103.789** | 26 Dec 2026 | Disruption cards show you where |
-| **1.103.788** | 26 Dec 2026 | Near me, automatic stamps and every platform |
-| **1.103.787** | 26 Dec 2026 | Long wait? Ride out and meet your train |
-| **1.103.786** | 26 Dec 2026 | Easier to read, above all in Light |
-| **1.103.785** | 26 Dec 2026 | Where to sit so you're by the lift |
-| **1.103.784** | 26 Dec 2026 | How full your tram is |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

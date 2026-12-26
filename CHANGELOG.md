@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 852 entries, up to version 1.103.794. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 857 entries, up to version 1.103.799. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 852 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 53 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 58 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,37 @@ Every TransitAlert update since the first commit on 13 April 2026: 852 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.799 · Fourteen tram stops now show the right side
+<sub>26 December 2026</sub>
+
+- At fourteen tram stops, one side or both listed trams going the other way, or none at all. They include Royal Melbourne Hospital #14, High St/St Kilda Rd #27, Glen Huntly Station #61, Melbourne Showgrounds #33 and Barb St #44 in Maribyrnong. Each side now has its own trams.
+- The old Warrs Rd #44 pin is gone from the map, now the stop is at Barb St. Thanks to Emma for reporting it.
+- Tapping a train opens it with less lag. Thanks to Sam for saying where it was slow.
+
+### v1.103.798 · Buses from further out, and a quicker map
+<sub>26 December 2026</sub>
+
+- Buses now show on the live map from one step further out, as small dots, and their icons are bigger once you zoom in. Thanks to Garry for asking.
+- The live map opens faster, because it works out the train tracks in much less time.
+
+### v1.103.797 · Tap a train, get the basics first
+<sub>26 December 2026</sub>
+
+- Tap a train on the map and the top of its card is now the run number, where it's from and going, what type it is, then its times. The destination sign has moved further down. Thanks to Sam for the idea.
+
+### v1.103.796 · Steadier next station on late trains
+<sub>26 December 2026</sub>
+
+- When a late train's GPS goes quiet, your trip no longer runs ahead by several stations and then jumps back.
+
+### v1.103.795 · Your next station only moves forward
+<sub>26 December 2026</sub>
+
+- Lock screen and trip card: after "Now: Bentleigh" it goes to the station after, never back to "Next: Bentleigh".
+- On a train standing at a station, that station no longer counts as one of your stops to go.
+- If Metro's feed skips ahead of a late train, the count goes by where the train really is.
+- City bus stops: more routes that were hidden now show, like the 232, 234 and 236 on Lonsdale St.
 
 ### v1.103.794 · Tidier bus stop boards
 <sub>26 December 2026</sub>
