@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 903 entries, up to version 1.103.845. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 904 entries, up to version 1.103.846. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 903 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 104 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 105 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 903 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.846 · Make the Perth screen your own
+<sub>27 December 2026</sub>
+
+- Perth station screens have a Customise button: the top bar's colour, text size, how many trains are listed after the next one, and a message of your own. It remembers what you pick, and a copied link carries it too.
 
 ### v1.103.845 · Station screens for Perth
 <sub>27 December 2026</sub>
