@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 890 entries, up to version 1.103.832. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 891 entries, up to version 1.103.833. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 890 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 91 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 92 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 890 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.833 · Put the live map on your wall
+<sub>27 December 2026</sub>
+
+- New wall screen for a TV or projector: the live map, a big clock, and your station's next trains with their platforms. Open it from Screens. It remembers your station, and the buttons fade away when you leave it alone.
+- Get home hides when you're already at your saved home. It needs location on to know.
 
 ### v1.103.832 · New to the app? The map opens on what's near you
 <sub>27 December 2026</sub>
