@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.831** | 27 Dec 2026 | Tap a train and its stops are near the top |
 | **1.103.830** | 27 Dec 2026 | Your stop count stays when a train's GPS goes quiet |
 | **1.103.829** | 27 Dec 2026 | Tunnel trains are named for where they're going |
 | **1.103.828** | 27 Dec 2026 | Your trip shows the train you're on |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.823** | 27 Dec 2026 | Your lines first on Disruptions |
 | **1.103.822** | 27 Dec 2026 | A simpler Get the app page |
 | **1.103.821** | 27 Dec 2026 | How to join the test group |
-| **1.103.820** | 27 Dec 2026 | Every tram drawn as itself |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

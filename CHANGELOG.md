@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 888 entries, up to version 1.103.830. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 889 entries, up to version 1.103.831. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 888 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 89 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 90 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 888 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.831 · Tap a train and its stops are near the top
+<sub>27 December 2026</sub>
+
+- A train's page starts with its carriages, each number in its own box, then any service alerts, then the stops as one line in the line's colour. Sam asked for this. The boxes that repeated the title are gone.
+- Train pages show delays and disruptions on the line ahead. They didn't show any before.
+- Trains cut short by bus replacements say where they really stop. Lilydale trains ending at Ringwood still said Lilydale on the map.
+- Metro Tunnel trains more than an hour from the end say Watergardens or Sunbury, not a station part way there.
 
 ### v1.103.830 · Your stop count stays when a train's GPS goes quiet
 <sub>27 December 2026</sub>
