@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.840** | 27 Dec 2026 | New Year's Eve, sorted |
 | **1.103.839** | 27 Dec 2026 | Your station first, on the map |
 | **1.103.838** | 27 Dec 2026 | Report what's happening, right at the top |
 | **1.103.837** | 27 Dec 2026 | The train's own sign, at the top |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.832** | 27 Dec 2026 | New to the app? The map opens on what's near you |
 | **1.103.831** | 27 Dec 2026 | Tap a train and its stops are near the top |
 | **1.103.830** | 27 Dec 2026 | Your stop count stays when a train's GPS goes quiet |
-| **1.103.829** | 27 Dec 2026 | Tunnel trains are named for where they're going |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

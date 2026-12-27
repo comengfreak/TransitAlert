@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 897 entries, up to version 1.103.839. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 898 entries, up to version 1.103.840. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 897 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 98 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 99 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 897 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.840 · New Year's Eve, sorted
+<sub>27 December 2026</sub>
+
+- New Year's Eve has its own guide: tap it at the top of the map, or open Disruptions. It counts down to free travel, from 6 pm Thursday to 6 am Friday.
+- Pick a fireworks zone and plan the trip there, or home again, in one tap.
+- It lists which stations stay open all night, which close at 3 am, and the streets you can't walk down near Flinders Street Station from 10:30 pm.
+- Every city tram route that changes that night is listed, with where it stops and for how long.
+- Fixed: a trip could name a train as the last one tonight when later ones were still running.
 
 ### v1.103.839 · Your station first, on the map
 <sub>27 December 2026</sub>
