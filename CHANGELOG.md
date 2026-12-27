@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 904 entries, up to version 1.103.846. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 905 entries, up to version 1.103.847. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 904 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 105 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 106 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 904 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.847 · Perth screens like the real sign
+<sub>28 December 2026</sub>
+
+- Perth station screens have a second layout, copied from a photo of a real platform sign a rider sent in: black, with the stops in one run of text and a big clock. Pick it under Customise, Layout.
+- After the day's last train, the screen shows tomorrow's first ones with their times, instead of saying there are none.
+- Choosing a platform now always finds its next trains, even when the other platforms are much busier.
 
 ### v1.103.846 · Make the Perth screen your own
 <sub>27 December 2026</sub>
