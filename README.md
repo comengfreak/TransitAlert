@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.852** | 28 Dec 2026 | A page for every train line |
 | **1.103.851** | 28 Dec 2026 | Say when a station entrance is shut |
 | **1.103.850** | 28 Dec 2026 | See when trams are stuck in a queue |
 | **1.103.849** | 28 Dec 2026 | Station screens for Brisbane, Adelaide, Auckland and Wellington |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.844** | 27 Dec 2026 | Fuller train boards in the city |
 | **1.103.843** | 27 Dec 2026 | Plan further ahead, and arrive on time |
 | **1.103.842** | 27 Dec 2026 | Wall screen on touch laptops |
-| **1.103.841** | 27 Dec 2026 | Reports where you'd look for them |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
