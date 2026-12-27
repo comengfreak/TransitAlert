@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.837** | 27 Dec 2026 | The train's own sign, at the top |
 | **1.103.836** | 27 Dec 2026 | Says when it's running to timetable, and the platform is up top |
 | **1.103.835** | 27 Dec 2026 | Sharing makes more sense, and one track round the Loop |
 | **1.103.834** | 27 Dec 2026 | Straighter lines through Flinders Street, and your carriage marked |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.829** | 27 Dec 2026 | Tunnel trains are named for where they're going |
 | **1.103.828** | 27 Dec 2026 | Your trip shows the train you're on |
 | **1.103.827** | 27 Dec 2026 | Know if your bus is really coming |
-| **1.103.826** | 27 Dec 2026 | Dots stay dots |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
