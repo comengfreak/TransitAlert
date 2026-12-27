@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 883 entries, up to version 1.103.825. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 884 entries, up to version 1.103.826. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 883 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 84 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 85 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 883 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.826 · Dots stay dots
+<sub>27 December 2026</sub>
+
+- Picked Dots for vehicles on the map? A train or tram you tap stays one marker now, instead of turning into a row of carriages.
+- On phones, the card for a train, tram, bus or stop has a rounder top.
 
 ### v1.103.825 · City Loop trains listed once
 <sub>27 December 2026</sub>
