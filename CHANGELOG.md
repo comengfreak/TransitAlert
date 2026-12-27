@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 908 entries, up to version 1.103.850. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 909 entries, up to version 1.103.851. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 908 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 109 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 110 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 908 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.851 · Say when a station entrance is shut
+<sub>28 December 2026</sub>
+
+- At a station, you can report that an entrance is shut and pick which one from the station's own list. Other riders see it on that station's page with how long ago it was reported.
+- It stays up for three hours, or until someone at the station says it's open again. It's anonymous, comes from riders and isn't official.
+- Only stations whose entrances are in the official timetable data have it.
 
 ### v1.103.850 · See when trams are stuck in a queue
 <sub>28 December 2026</sub>
