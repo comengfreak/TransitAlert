@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 884 entries, up to version 1.103.826. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 885 entries, up to version 1.103.827. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 884 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 85 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 86 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 884 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.827 · Know if your bus is really coming
+<sub>27 December 2026</sub>
+
+- Near me and planned trips say when no bus has been seen on the trip you're about to catch, so you don't wait for one that may not come. Stop boards already did.
+- Plan a trip puts your connection first: "Your 86 tram leaves 6 min after you arrive at Richmond". It says so when it's tight.
+- Been away? The What's new box sums up the bigger changes since you last saw it, instead of showing only the newest update.
+- The menu leads with four things: Live map, Near me, Plan a trip and Disruptions. Departure boards, Screens and the rest are under More.
 
 ### v1.103.826 · Dots stay dots
 <sub>27 December 2026</sub>
