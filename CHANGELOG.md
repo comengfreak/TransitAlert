@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 881 entries, up to version 1.103.823. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 882 entries, up to version 1.103.824. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 881 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 82 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 83 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 881 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.824 · V/Line trains listed once
+<sub>27 December 2026</sub>
+
+- Looking a week ahead at stations with few V/Line trains, like Watergardens, one train could show three times, twice as a coach. It shows once now.
+- On the old Android test app? It now tells you how to move to the Google Play one, which updates itself.
+- If PTV stops answering for a moment, departure boards come back sooner.
 
 ### v1.103.823 · Your lines first on Disruptions
 <sub>27 December 2026</sub>
