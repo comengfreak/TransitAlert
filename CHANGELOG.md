@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 892 entries, up to version 1.103.834. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 893 entries, up to version 1.103.835. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 892 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 93 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 94 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,16 @@ Every TransitAlert update since the first commit on 13 April 2026: 892 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.835 · Sharing makes more sense, and one track round the Loop
+<sub>27 December 2026</sub>
+
+- "I'm on this" checks your location first, if it's on. If your phone is nowhere near that train, tram or bus, it tells you how far away you are instead of starting a trip.
+- Sharing something you're not on now says which one it is and to tap to watch it live. On your own trip it still says you're on it, with your stop and carriage.
+- The bottom of a train's page is tidier: one Share button, the train's other trips in a list that opens, and one place to tell us something's wrong.
+- Lines that go round the City Loop are drawn as one track there, not two.
+- Once V/Line has told us which train is running a trip, it stays shown when the GPS drops out.
+- Tram stops now say in one line whether each route's next tram is low floor or has steps. Stops no longer say there are no low-floor trams when some do run there.
 
 ### v1.103.834 · Straighter lines through Flinders Street, and your carriage marked
 <sub>27 December 2026</sub>

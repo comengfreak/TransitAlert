@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.835** | 27 Dec 2026 | Sharing makes more sense, and one track round the Loop |
 | **1.103.834** | 27 Dec 2026 | Straighter lines through Flinders Street, and your carriage marked |
 | **1.103.833** | 27 Dec 2026 | Put the live map on your wall |
 | **1.103.832** | 27 Dec 2026 | New to the app? The map opens on what's near you |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.827** | 27 Dec 2026 | Know if your bus is really coming |
 | **1.103.826** | 27 Dec 2026 | Dots stay dots |
 | **1.103.825** | 27 Dec 2026 | City Loop trains listed once |
-| **1.103.824** | 27 Dec 2026 | V/Line trains listed once |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
