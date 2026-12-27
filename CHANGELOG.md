@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 906 entries, up to version 1.103.848. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 907 entries, up to version 1.103.849. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 906 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 107 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 108 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 906 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.849 · Station screens for Brisbane, Adelaide, Auckland and Wellington
+<sub>28 December 2026</sub>
+
+- The full-screen station display now works for train stations in Brisbane and South East Queensland, Adelaide, Auckland and Wellington as well as Perth. Open one from Screens, or tap a train station on that city's map.
+- Trains with a live time say so, and cancelled ones are marked. Everything else is the timetable.
+- Stops in other cities no longer list a trip as running when the operator has cancelled the whole trip.
 
 ### v1.103.848 · Getting home on New Year's Eve
 <sub>28 December 2026</sub>
