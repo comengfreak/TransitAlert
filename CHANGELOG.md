@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 893 entries, up to version 1.103.835. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 894 entries, up to version 1.103.836. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 893 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 94 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 95 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 893 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.836 · Says when it's running to timetable, and the platform is up top
+<sub>27 December 2026</sub>
+
+- Trains, trams and buses now say "Running to timetable" when they are.
+- A train that's on time now but due in late at the end says both. The page and the map label used to disagree.
+- A train's page shows its next stop, platform and time near the top. It used to be down in the stop list.
+- The line on a train's page is its own coloured label now, with the way it goes through the city beside it and the times underneath.
+- Trains that carry on through the city now explain it: stay on, it's one train the whole way.
 
 ### v1.103.835 · Sharing makes more sense, and one track round the Loop
 <sub>27 December 2026</sub>
