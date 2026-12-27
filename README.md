@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.850** | 28 Dec 2026 | See when trams are stuck in a queue |
 | **1.103.849** | 28 Dec 2026 | Station screens for Brisbane, Adelaide, Auckland and Wellington |
 | **1.103.848** | 28 Dec 2026 | Getting home on New Year's Eve |
 | **1.103.847** | 28 Dec 2026 | Perth screens like the real sign |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.842** | 27 Dec 2026 | Wall screen on touch laptops |
 | **1.103.841** | 27 Dec 2026 | Reports where you'd look for them |
 | **1.103.840** | 27 Dec 2026 | New Year's Eve, sorted |
-| **1.103.839** | 27 Dec 2026 | Your station first, on the map |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

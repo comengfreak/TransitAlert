@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 907 entries, up to version 1.103.849. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 908 entries, up to version 1.103.850. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 907 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 108 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 109 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 907 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.850 · See when trams are stuck in a queue
+<sub>28 December 2026</sub>
+
+- When several trams are stopped close together, the spot glows on the map and tram stops nearby on those routes say so, with how long they've been there and which tram looks to be at the front. It goes by live GPS, so it can miss some.
+- Perth station screens no longer say Now. The number flashes orange at 1 minute, like the real signs.
+- Yanchep Line trains that end at Clarkson or Whitfords show the letter from the Transperth timetable, K or W.
+- The map no longer says tram tracking is down between 1 and 5 am when no trams are running.
 
 ### v1.103.849 · Station screens for Brisbane, Adelaide, Auckland and Wellington
 <sub>28 December 2026</sub>
