@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 891 entries, up to version 1.103.833. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 892 entries, up to version 1.103.834. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 891 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 92 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 93 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 891 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.834 · Straighter lines through Flinders Street, and your carriage marked
+<sub>27 December 2026</sub>
+
+- Tap a train and its thick line now stays on its own line through the city. It used to kink at Flinders Street and cut across the others. Your trip's line does the same.
+- On board a train, tap the carriage you're in on the train's page. "You" shows right under it. The separate row of carriage buttons at the top is gone.
+- A train's page now says when there are no alerts for it, so you know it checked.
 
 ### v1.103.833 · Put the live map on your wall
 <sub>27 December 2026</sub>
