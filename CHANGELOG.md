@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 886 entries, up to version 1.103.828. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 887 entries, up to version 1.103.829. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 886 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 87 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 88 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 886 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.829 · Tunnel trains are named for where they're going
+<sub>27 December 2026</sub>
+
+- A train heading into the Metro Tunnel for Watergardens or Sunbury is called the Sunbury line all the way. Coming back, it's Pakenham or Cranbourne. They run as one line, so it used to show whichever end the train left.
+- A tunnel train's page shows when it reaches the end of the line. It gave the time it reached Town Hall.
+- Away for over a month? The Sunday email becomes one short catch-up, at most once a month, and stops after three.
 
 ### v1.103.828 · Your trip shows the train you're on
 <sub>27 December 2026</sub>
