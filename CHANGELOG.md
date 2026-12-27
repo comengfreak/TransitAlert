@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 887 entries, up to version 1.103.829. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 888 entries, up to version 1.103.830. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 887 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 88 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 89 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 887 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.830 · Your stop count stays when a train's GPS goes quiet
+<sub>27 December 2026</sub>
+
+- On board, the count of stations to go disappeared when your train stopped sending its position for a few minutes. It stays now, and says it's going by stop times.
+- The stop list on your trip moves on at the same moment as the top of the card. The top could say next stop Clayton while the list was still on Westall.
 
 ### v1.103.829 · Tunnel trains are named for where they're going
 <sub>27 December 2026</sub>
