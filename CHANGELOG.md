@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 882 entries, up to version 1.103.824. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 883 entries, up to version 1.103.825. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 882 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 83 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 84 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 882 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.825 · City Loop trains listed once
+<sub>27 December 2026</sub>
+
+- On weekday mornings, some Mernda and Hurstbridge trains showed twice at City Loop stations. They show once now.
+- Home Assistant: pick up to four stops and see trains, trams and buses in one list. It's on the Screens page, and works on a TV or tablet too.
 
 ### v1.103.824 · V/Line trains listed once
 <sub>27 December 2026</sub>
