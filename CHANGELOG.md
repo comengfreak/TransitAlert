@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 889 entries, up to version 1.103.831. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 890 entries, up to version 1.103.832. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 889 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 90 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 91 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 889 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.832 · New to the app? The map opens on what's near you
+<sub>27 December 2026</sub>
+
+- The first time you open the map it goes to the streets around you, with every train, tram and bus there. With location off, it shows trains and trams, and everything once you zoom in. If you've used the map before, your buttons stay as they were.
+- Changing trains: two stops before your change, your trip shows the platform in big type and how long you've got.
+- Run numbers, like C072, are now a switch in Settings. They start off.
 
 ### v1.103.831 · Tap a train and its stops are near the top
 <sub>27 December 2026</sub>
