@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 902 entries, up to version 1.103.844. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 903 entries, up to version 1.103.845. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 902 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 103 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 104 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 902 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.845 · Station screens for Perth
+<sub>27 December 2026</sub>
+
+- Perth train stations have their own full-screen display: the next train's platform, minutes, stops and pattern, then the two after it. The layout is by a rider in Perth. Thank you!
+- Open it from a Perth train station on the map, or from Screens. Transperth doesn't publish live train times, so these are from the timetable, and it says so on the screen.
 
 ### v1.103.844 · Fuller train boards in the city
 <sub>27 December 2026</sub>
