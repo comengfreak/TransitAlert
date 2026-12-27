@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 885 entries, up to version 1.103.827. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 886 entries, up to version 1.103.828. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 885 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 86 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 87 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 885 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.828 · Your trip shows the train you're on
+<sub>27 December 2026</sub>
+
+- The trip card draws your actual train or tram: an HCMT for an HCMT. It drew an X'Trapolis for every train.
+- The trip card no longer says "At platform" and "Pulling into" about the same station at once.
+- It only says "on time" when the live feed says so.
 
 ### v1.103.827 · Know if your bus is really coming
 <sub>27 December 2026</sub>

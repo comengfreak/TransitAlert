@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.828** | 27 Dec 2026 | Your trip shows the train you're on |
 | **1.103.827** | 27 Dec 2026 | Know if your bus is really coming |
 | **1.103.826** | 27 Dec 2026 | Dots stay dots |
 | **1.103.825** | 27 Dec 2026 | City Loop trains listed once |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.820** | 27 Dec 2026 | Every tram drawn as itself |
 | **1.103.819** | 26 Dec 2026 | Easier to read, less on screen |
 | **1.103.818** | 26 Dec 2026 | A clearer best trip |
-| **1.103.817** | 26 Dec 2026 | Trams named by their stops |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
