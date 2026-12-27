@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 898 entries, up to version 1.103.840. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 899 entries, up to version 1.103.841. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 898 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 99 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 100 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 898 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.841 · Reports where you'd look for them
+<sub>27 December 2026</sub>
+
+- On a train, tram or bus: what other riders reported stays at the top, and the row for making your own report is now further down, next to I'm on this.
+- Collect stamp on a station only shows when you're at that station, not from across town. Ones you've already stamped still say so.
+- The Long Island steel train's rough midday times now cover Sundays, after one was seen at Toorak on 27 December.
 
 ### v1.103.840 · New Year's Eve, sorted
 <sub>27 December 2026</sub>
