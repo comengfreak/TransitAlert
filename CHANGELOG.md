@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 926 entries, up to version 1.103.868. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 927 entries, up to version 1.103.869. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 926 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 127 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 128 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 926 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.869 · The next four weeks on your lines
+<sub>29 December 2026</sub>
+
+- Disruptions: under your lines and stops, a list of every planned works and bus replacement on them over the next four weeks, by date. Handy for planning January trips around shutdowns.
+- Each one has a Calendar button that puts it in your phone's calendar, with a reminder at 6pm the evening before (or an hour before if it starts in the evening).
+- Air-con on trams now also shows when the live feed only gives the tram's class.
 
 ### v1.103.868 · Which trams have air-con
 <sub>29 December 2026</sub>

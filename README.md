@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.869** | 29 Dec 2026 | The next four weeks on your lines |
 | **1.103.868** | 29 Dec 2026 | Which trams have air-con |
 | **1.103.867** | 28 Dec 2026 | A heads-up the night before |
 | **1.103.866** | 28 Dec 2026 | A countdown to 2027 |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.861** | 28 Dec 2026 | Snow over the app until 6 January |
 | **1.103.860** | 28 Dec 2026 | Send any train round the City Loop on Fleet PIDS |
 | **1.103.859** | 28 Dec 2026 | What a Metro Tunnel train does at the end of the line |
-| **1.103.858** | 28 Dec 2026 | What your train usually does next |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
