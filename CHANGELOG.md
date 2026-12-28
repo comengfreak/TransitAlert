@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 913 entries, up to version 1.103.855. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 914 entries, up to version 1.103.856. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 913 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 114 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 115 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 913 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.856 · Is another train faster? Your trip says now
+<sub>28 December 2026</sub>
+
+- On board a train, your trip says if changing to another one gets you there sooner, with where to change, the platform and how many minutes it saves. If not, it says to stay on.
+- It also explains the V/Line trains going your way: from the city they only pick up before Pakenham, so you can't get off at Clayton.
+- Trips with a bike or scooter use a train for part of the way when that saves a long ride, and say how many km you skip. Riding the whole way is still in the list.
 
 ### v1.103.855 · HCMTs can be stamped again
 <sub>28 December 2026</sub>
