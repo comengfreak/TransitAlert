@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 927 entries, up to version 1.103.869. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 928 entries, up to version 1.103.870. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 927 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 128 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 129 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 927 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.870 · Works dates that match the notice
+<sub>29 December 2026</sub>
+
+- The next four weeks list: works running to last service no longer look a day longer. Frankston buses "to Tuesday 5 January" had said to Wed 6 Jan, and New Year's Eve tram changes ran to Sat 2 Jan instead of Fri 1 Jan.
 
 ### v1.103.869 · The next four weeks on your lines
 <sub>29 December 2026</sub>
