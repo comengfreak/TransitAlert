@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 915 entries, up to version 1.103.857. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 916 entries, up to version 1.103.858. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 915 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 116 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 117 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 915 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.858 · What your train usually does next
+<sub>28 December 2026</sub>
+
+- Trains that said "Next trip not known yet" now show the trip that run usually does next, and how often it did it, like "This run did that 24 of the last 24 times". Public holidays go by the weekend's trains.
+- If the train is running late, it says whether it still gets there in time for that next trip.
+- Search a run number like 5045 or Z059 and it finds the train. So do "bus 903", "tram 96", "hcmt 55", "frankston line" and "mt waverley", and small spelling slips still find the station.
+- The report form has its own drawings instead of emojis: a cracked screen, a station sign, a branch on the track, a help point.
+- On phones the report form no longer touches the edges of the screen.
 
 ### v1.103.857 · Your train stays your train
 <sub>28 December 2026</sub>

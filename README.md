@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.858** | 28 Dec 2026 | What your train usually does next |
 | **1.103.857** | 28 Dec 2026 | Your train stays your train |
 | **1.103.856** | 28 Dec 2026 | Is another train faster? Your trip says now |
 | **1.103.855** | 28 Dec 2026 | HCMTs can be stamped again |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.850** | 28 Dec 2026 | See when trams are stuck in a queue |
 | **1.103.849** | 28 Dec 2026 | Station screens for Brisbane, Adelaide, Auckland and Wellington |
 | **1.103.848** | 28 Dec 2026 | Getting home on New Year's Eve |
-| **1.103.847** | 28 Dec 2026 | Perth screens like the real sign |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
