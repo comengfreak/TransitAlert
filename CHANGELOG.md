@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 911 entries, up to version 1.103.853. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 913 entries, up to version 1.103.855. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 911 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 112 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 114 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,19 @@ Every TransitAlert update since the first commit on 13 April 2026: 911 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.855 · HCMTs can be stamped again
+<sub>28 December 2026</sub>
+
+- Stamping an HCMT, an X'Trapolis 2.0 or a 3-car train said it wasn't showing live while the map showed it moving. It finds the train now, by itself or when you tap Stamp ride.
+- The same train counts as new only once in your Passport, even if its cars are listed another way next time.
+- Reports about those trains are checked against where the train really is.
+
+### v1.103.854 · Stamped trains list their cars in the right order
+<sub>28 December 2026</sub>
+
+- Stamping a train now lists its cars the way they're coupled, motor, trailer, motor, like 187M-1394T-188M + 911M-1656T-912M. The Fleet page does too.
+- transit-alert.com/lines has an A to Z of every station, so you don't need to know the line first.
 
 ### v1.103.853 · A page for every train station
 <sub>28 December 2026</sub>
