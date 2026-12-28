@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 920 entries, up to version 1.103.862. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 921 entries, up to version 1.103.863. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 920 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 121 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 122 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 920 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.863 · The screen inside your train, on your phone, and 37 old Melbourne buses
+<sub>28 December 2026</sub>
+
+- Open a live train and tap Onboard screen. It shows the screen that kind of train really has, following its own stops, with the next stop, minutes and door side in big text underneath.
+- If you've said you're on the train, it counts the stops until yours.
+- Tap another kind of train to see your trip on its screens. It only ever shows real live trains, and it says so when there's no live position.
+- Fleet PIDS starts on the train you're riding.
+- Heritage has 37 old Melbourne buses that are still around, with fleet numbers and where they are. Search by number, old plate, make or place.
 
 ### v1.103.862 · Old station names, if you want them
 <sub>28 December 2026</sub>
