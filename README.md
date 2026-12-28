@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.874** | 29 Dec 2026 | A smoother live map on phones |
 | **1.103.873** | 29 Dec 2026 | What your trip costs after half-price ends, and an all-clear before you leave |
 | **1.103.872** | 29 Dec 2026 | Bike note on train and coach trips too |
 | **1.103.871** | 29 Dec 2026 | Bikes on V/Line coaches |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.866** | 28 Dec 2026 | A countdown to 2027 |
 | **1.103.865** | 28 Dec 2026 | Tuesday’s fire danger V/Line cancellations shown properly |
 | **1.103.864** | 28 Dec 2026 | New-look iPhone widgets, and Perth screens in their line colours |
-| **1.103.863** | 28 Dec 2026 | The screen inside your train, on your phone, and 37 old Melbourne buses |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

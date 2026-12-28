@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 931 entries, up to version 1.103.873. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 932 entries, up to version 1.103.874. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 931 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 132 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 133 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 931 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.874 · A smoother live map on phones
+<sub>29 December 2026</sub>
+
+- The live map no longer redraws every tram and bus at once every few updates. Zoomed out, a tram or bus turning used to make a new marker even though its dot looked the same, which made the map stutter on phones.
 
 ### v1.103.873 · What your trip costs after half-price ends, and an all-clear before you leave
 <sub>29 December 2026</sub>
