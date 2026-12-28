@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 910 entries, up to version 1.103.852. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 911 entries, up to version 1.103.853. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 910 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 111 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 112 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 910 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.853 · A page for every train station
+<sub>28 December 2026</sub>
+
+- Every Metro station has its own page with what's wrong there right now, its platforms, how to get to them without stairs, lifts, toilets, staff, and the stations either side. Find yours from transit-alert.com/lines, or go straight to one, like transit-alert.com/station/ormond.
 
 ### v1.103.852 · A page for every train line
 <sub>28 December 2026</sub>
