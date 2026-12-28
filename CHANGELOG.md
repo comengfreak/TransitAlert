@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 929 entries, up to version 1.103.871. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 930 entries, up to version 1.103.872. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 929 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 130 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 131 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 929 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.872 · Bike note on train and coach trips too
+<sub>29 December 2026</sub>
+
+- The V/Line coach bike note now also shows when the coach comes before or after a train, like Dandenong to Cowes changing at Cranbourne, not only on coach-only trips.
 
 ### v1.103.871 · Bikes on V/Line coaches
 <sub>29 December 2026</sub>

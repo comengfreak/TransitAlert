@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.872** | 29 Dec 2026 | Bike note on train and coach trips too |
 | **1.103.871** | 29 Dec 2026 | Bikes on V/Line coaches |
 | **1.103.870** | 29 Dec 2026 | Works dates that match the notice |
 | **1.103.869** | 29 Dec 2026 | The next four weeks on your lines |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.864** | 28 Dec 2026 | New-look iPhone widgets, and Perth screens in their line colours |
 | **1.103.863** | 28 Dec 2026 | The screen inside your train, on your phone, and 37 old Melbourne buses |
 | **1.103.862** | 28 Dec 2026 | Old station names, if you want them |
-| **1.103.861** | 28 Dec 2026 | Snow over the app until 6 January |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
