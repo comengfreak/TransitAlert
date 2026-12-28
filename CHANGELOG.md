@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 914 entries, up to version 1.103.856. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 915 entries, up to version 1.103.857. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 914 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 115 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 116 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,16 @@ Every TransitAlert update since the first commit on 13 April 2026: 914 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.857 · Your train stays your train
+<sub>28 December 2026</sub>
+
+- If Metro's live feed drops the train you're looking at, the page stays on it. It could jump to a different train with the same run number, even one 43 km away.
+- A train that's too far away to be running its trip no longer shows that trip's stops and times. It says another train may be running it.
+- Search any HCMT or X'Trapolis 2.0 carriage number, like 9705, and it finds the set, even when it isn't in the live feed.
+- The end time at the top of a late Metro Tunnel train now counts the delay, the same as the label on the map.
+- Late trains say "Very late" or "Not moving" instead of "Very late or stuck".
+- Trains waiting past East Pakenham line up with the track instead of sitting across it.
 
 ### v1.103.856 · Is another train faster? Your trip says now
 <sub>28 December 2026</sub>
