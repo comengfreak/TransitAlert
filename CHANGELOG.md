@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 919 entries, up to version 1.103.861. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 920 entries, up to version 1.103.862. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 919 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 120 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 121 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 919 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.862 · Old station names, if you want them
+<sub>28 December 2026</sub>
+
+- New switch in Settings: Old station names. It shows what a Metro station used to be called under its name, like "was Spencer Street" at Southern Cross. It works on station pages and train stop lists, and 46 stations have one.
+- The next iPhone, Apple Watch and Android app updates have a snowy Comeng in a Christmas hat as their icon. The usual one comes back after Christmas.
 
 ### v1.103.861 · Snow over the app until 6 January
 <sub>28 December 2026</sub>
