@@ -73,6 +73,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.859** | 28 Dec 2026 | What a Metro Tunnel train does at the end of the line |
 | **1.103.858** | 28 Dec 2026 | What your train usually does next |
 | **1.103.857** | 28 Dec 2026 | Your train stays your train |
 | **1.103.856** | 28 Dec 2026 | Is another train faster? Your trip says now |
@@ -83,7 +84,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.851** | 28 Dec 2026 | Say when a station entrance is shut |
 | **1.103.850** | 28 Dec 2026 | See when trams are stuck in a queue |
 | **1.103.849** | 28 Dec 2026 | Station screens for Brisbane, Adelaide, Auckland and Wellington |
-| **1.103.848** | 28 Dec 2026 | Getting home on New Year's Eve |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

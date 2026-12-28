@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 916 entries, up to version 1.103.858. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 917 entries, up to version 1.103.859. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 916 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 117 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 118 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 916 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.859 · What a Metro Tunnel train does at the end of the line
+<sub>28 December 2026</sub>
+
+- A Metro Tunnel train now says what it does after its last stop, like "After Watergardens: probably forms the 3:48 pm Watergardens to Cranbourne". It used to only say it carries on at Town Hall.
+- The next trip names both ends and is written in that line's colour.
+- Search a station by its old name: "Spencer Street" finds Southern Cross, "Museum" finds Melbourne Central, and about 50 more.
+- The route buttons on a stop look like the route's own sign.
 
 ### v1.103.858 · What your train usually does next
 <sub>28 December 2026</sub>
