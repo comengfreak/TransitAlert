@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 917 entries, up to version 1.103.859. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 919 entries, up to version 1.103.861. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 917 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 118 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 120 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,24 @@ Every TransitAlert update since the first commit on 13 April 2026: 917 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.861 · Snow over the app until 6 January
+<sub>28 December 2026</sub>
+
+- Snow falls over the app at Christmas. To stop it, go to Settings and turn off Christmas snow. It also stops with Battery saver or Less movement on, and never falls on station boards or wall screens.
+- The Comeng in the TransitAlert logo is wearing a Christmas hat, in the snow.
+- The smallest text is bigger across the app, and the line and train type buttons on Stations, Fleet and Disruptions are taller and easier to tap.
+- New passwords can't be made of only spaces.
+
+### v1.103.860 · Send any train round the City Loop on Fleet PIDS
+<sub>28 December 2026</sub>
+
+- Fleet PIDS has a City Loop switch beside the Metro Tunnel one, and every train's outside sign has it too, so you can make a Frankston train say "via City Loop".
+- Every train page there now shows the sign on the outside of the train, and it can go to any Metro station.
+- Short names switch: East Pakenham can say E Pakenham, and Flinders Street can say Flinders St.
+- The old green Siemens signs, inside and out, and the EDi Comeng's are drawn dot by dot now instead of looking smudged.
+- The Siemens screen no longer says the City Loop twice, and V/Line signs have pickers that change them.
+- Mandurah line trains in Perth that finish at Cockburn now show their W pattern.
 
 ### v1.103.859 · What a Metro Tunnel train does at the end of the line
 <sub>28 December 2026</sub>
