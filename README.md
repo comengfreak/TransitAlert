@@ -73,17 +73,17 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.868** | 29 Dec 2026 | Which trams have air-con |
+| **1.103.867** | 28 Dec 2026 | A heads-up the night before |
+| **1.103.866** | 28 Dec 2026 | A countdown to 2027 |
+| **1.103.865** | 28 Dec 2026 | Tuesday’s fire danger V/Line cancellations shown properly |
+| **1.103.864** | 28 Dec 2026 | New-look iPhone widgets, and Perth screens in their line colours |
 | **1.103.863** | 28 Dec 2026 | The screen inside your train, on your phone, and 37 old Melbourne buses |
 | **1.103.862** | 28 Dec 2026 | Old station names, if you want them |
 | **1.103.861** | 28 Dec 2026 | Snow over the app until 6 January |
 | **1.103.860** | 28 Dec 2026 | Send any train round the City Loop on Fleet PIDS |
 | **1.103.859** | 28 Dec 2026 | What a Metro Tunnel train does at the end of the line |
 | **1.103.858** | 28 Dec 2026 | What your train usually does next |
-| **1.103.857** | 28 Dec 2026 | Your train stays your train |
-| **1.103.856** | 28 Dec 2026 | Is another train faster? Your trip says now |
-| **1.103.855** | 28 Dec 2026 | HCMTs can be stamped again |
-| **1.103.854** | 28 Dec 2026 | Stamped trains list their cars in the right order |
-| **1.103.853** | 28 Dec 2026 | A page for every train station |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

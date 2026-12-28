@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 921 entries, up to version 1.103.863. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 926 entries, up to version 1.103.868. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 921 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 122 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 127 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,37 @@ Every TransitAlert update since the first commit on 13 April 2026: 921 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.868 · Which trams have air-con
+<sub>29 December 2026</sub>
+
+- Tram departures and the tram card say whether it has air-con. The older Z3, A and W trams don’t cool the inside, so on a hot day you can wait for a cooler one.
+- The heads-up the night before now covers buses replacing trains and big works on lines you follow, not only cancellations.
+- An Australian Open guide shows up from 8 January: getting to Melbourne Park and home again after a late match.
+
+### v1.103.867 · A heads-up the night before
+<sub>28 December 2026</sub>
+
+- If trains on a line you follow are cancelled for the whole of tomorrow, like V/Line on a catastrophic fire danger day, you get one alert between 7 and 9 pm the night before, so you can plan before you get to the station.
+
+### v1.103.866 · A countdown to 2027
+<sub>28 December 2026</sub>
+
+- The New Year’s Eve guide counts down to midnight. In the last hour a big clock counts the minutes and seconds to 2027, and after midnight it wishes you a happy New Year.
+
+### v1.103.865 · Tuesday’s fire danger V/Line cancellations shown properly
+<sub>28 December 2026</sub>
+
+- V/Line’s Catastrophic fire danger cancellations now show as a major disruption, not a minor one. On Tuesday 29 December there are no trains on the Warrnambool, Ararat and Swan Hill lines, and no replacement coaches.
+- Only routes that run through the Mallee, Wimmera and South West districts are marked as cancelled. Geelong, Ballarat, Bendigo, Seymour and Gippsland trains no longer say they’re cancelled when they’re running.
+- The trip planner treats these lines as not running, the same as a suspension.
+
+### v1.103.864 · New-look iPhone widgets, and Perth screens in their line colours
+<sub>28 December 2026</sub>
+
+- iPhone widgets are redrawn for the next app update: your next service is a solid sign in its line's colour with big minutes, and the ones after it sit underneath. They're white in light mode and dark in dark mode.
+- Following other travellers is no longer in the iPhone app. The leaderboard, your Passport and your stamps haven't changed, and following still works on the website and Android.
+- Perth station screens use each line's own colour, Airport trains show W from Perth to Claremont, and the clock time under the minutes is gone, like the real signs. Thanks to the rider in Perth who sent these in.
 
 ### v1.103.863 · The screen inside your train, on your phone, and 37 old Melbourne buses
 <sub>28 December 2026</sub>
