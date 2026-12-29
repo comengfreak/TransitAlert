@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.903** | 30 Dec 2026 | Tram pile-ups |
 | **1.103.902** | 30 Dec 2026 | Sharper train icons |
 | **1.103.901** | 30 Dec 2026 | Hold the icon for shortcuts |
 | **1.103.900** | 30 Dec 2026 | Your train on your home screen |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.895** | 30 Dec 2026 | Your bus or tram tells you when it's nearly here |
 | **1.103.894** | 29 Dec 2026 | Trip back, one tap from the end of your journey |
 | **1.103.893** | 29 Dec 2026 | A cancelled train tells you the next one |
-| **1.103.892** | 29 Dec 2026 | Trip tips name your line, and fire and heat warnings before you leave |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
