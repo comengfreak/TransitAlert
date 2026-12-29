@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 932 entries, up to version 1.103.874. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 933 entries, up to version 1.103.875. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 932 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 133 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 134 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 932 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.875 · How your usual trip usually runs
+<sub>29 December 2026</sub>
+
+- Each repeating trip in your list says how its first train, tram or bus usually runs at that time on those days, like "usually on time 84%, avg 2 min late". It comes from what the app has seen over at least three days, so a new or quiet line shows nothing until there's enough.
 
 ### v1.103.874 · A smoother live map on phones
 <sub>29 December 2026</sub>
