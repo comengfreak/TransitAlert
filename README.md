@@ -120,6 +120,8 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.883** | 29 Dec 2026 | Less lag on the map, zoomed out |
+| **1.103.882** | 29 Dec 2026 | Buses show their front sign |
 | **1.103.881** | 29 Dec 2026 | Fire danger on your V/Line trip |
 | **1.103.880** | 29 Dec 2026 | A cleaner Delays page |
 | **1.103.879** | 29 Dec 2026 | V/Line trains drawn as V/Line trains |
@@ -129,8 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.875** | 29 Dec 2026 | How your usual trip usually runs |
 | **1.103.874** | 29 Dec 2026 | A smoother live map on phones |
 | **1.103.873** | 29 Dec 2026 | What your trip costs after half-price ends, and an all-clear before you leave |
-| **1.103.872** | 29 Dec 2026 | Bike note on train and coach trips too |
-| **1.103.871** | 29 Dec 2026 | Bikes on V/Line coaches |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
