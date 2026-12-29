@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.889** | 29 Dec 2026 | Menu swipe works with Android gestures |
 | **1.103.888** | 29 Dec 2026 | Tram signs, and swipe for the menu |
 | **1.103.887** | 29 Dec 2026 | Says when live times stop |
 | **1.103.886** | 29 Dec 2026 | Every bus sign from its own trip |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.881** | 29 Dec 2026 | Fire danger on your V/Line trip |
 | **1.103.880** | 29 Dec 2026 | A cleaner Delays page |
 | **1.103.879** | 29 Dec 2026 | V/Line trains drawn as V/Line trains |
-| **1.103.878** | 29 Dec 2026 | Catastrophic fire danger days |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
