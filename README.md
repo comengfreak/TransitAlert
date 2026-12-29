@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.896** | 30 Dec 2026 | Long wait to change? It checks the stops before |
 | **1.103.895** | 30 Dec 2026 | Your bus or tram tells you when it's nearly here |
 | **1.103.894** | 29 Dec 2026 | Trip back, one tap from the end of your journey |
 | **1.103.893** | 29 Dec 2026 | A cancelled train tells you the next one |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.888** | 29 Dec 2026 | Tram signs, and swipe for the menu |
 | **1.103.887** | 29 Dec 2026 | Says when live times stop |
 | **1.103.886** | 29 Dec 2026 | Every bus sign from its own trip |
-| **1.103.885** | 29 Dec 2026 | Bus signs say what the real ones say |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

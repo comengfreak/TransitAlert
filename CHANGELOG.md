@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 953 entries, up to version 1.103.895. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 954 entries, up to version 1.103.896. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 953 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 154 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 155 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 953 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.896 · Long wait to change? It checks the stops before
+<sub>30 December 2026</sub>
+
+- On a started journey with a long wait for your connection, the trip card looks at the stops still ahead. If getting off at one and catching a tram or bus from there gets you to the end 5 minutes sooner or more, with a short walk to the stop, it says so ("Faster: get off at Caulfield and catch the 3:12 bus 900"). Thanks to the rider who suggested it.
 
 ### v1.103.895 · Your bus or tram tells you when it's nearly here
 <sub>30 December 2026</sub>
