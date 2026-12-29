@@ -120,6 +120,9 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.906** | 30 Dec 2026 | Freight loco icons |
+| **1.103.905** | 30 Dec 2026 | Bus icons |
+| **1.103.904** | 30 Dec 2026 | Nine more train icons |
 | **1.103.903** | 30 Dec 2026 | Tram pile-ups |
 | **1.103.902** | 30 Dec 2026 | Sharper train icons |
 | **1.103.901** | 30 Dec 2026 | Hold the icon for shortcuts |
@@ -128,9 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.898** | 30 Dec 2026 | Terms screen fits under the iPhone clock |
 | **1.103.897** | 30 Dec 2026 | Perth station screens, two more looks |
 | **1.103.896** | 30 Dec 2026 | Long wait to change? It checks the stops before |
-| **1.103.895** | 30 Dec 2026 | Your bus or tram tells you when it's nearly here |
-| **1.103.894** | 29 Dec 2026 | Trip back, one tap from the end of your journey |
-| **1.103.893** | 29 Dec 2026 | A cancelled train tells you the next one |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

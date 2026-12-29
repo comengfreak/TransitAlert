@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 961 entries, up to version 1.103.903. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 964 entries, up to version 1.103.906. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 961 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 162 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 165 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,23 @@ Every TransitAlert update since the first commit on 13 April 2026: 961 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.906 · Freight loco icons
+<sub>30 December 2026</sub>
+
+- Four freight locos in Settings, App icon: an NR, a CSR, a CM and a G class in yellow and grey. In company colours, without the company names.
+
+### v1.103.905 · Bus icons
+<sub>30 December 2026</sub>
+
+- Three more in Settings, App icon: an airport coach, a country coach and a Perth bus.
+- The main icon is now called EDI Comeng in the list.
+
+### v1.103.904 · Nine more train icons
+<sub>30 December 2026</sub>
+
+- Settings, App icon has nine new fronts: an N class and a G class loco, a K class steam engine, the E class and W class trams, and from Perth the A, B and C series and the Prospector.
+- In the iPhone and Android apps the new ones say Next app update until the next app version, which can put them on your home screen. On the website they work now.
 
 ### v1.103.903 · Tram pile-ups
 <sub>30 December 2026</sub>
