@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 948 entries, up to version 1.103.890. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 949 entries, up to version 1.103.891. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 948 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 149 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 150 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 948 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.891 · A new app icon
+<sub>29 December 2026</sub>
+
+- New icon: a curved Comeng, front on, drawn in pixels. A rider who knows Comengs helped get the shape right.
+- Over Christmas it wears a Christmas hat in the snow, on the website and in the next iPhone, Apple Watch and Android updates. The plain one comes back after 6 January.
 
 ### v1.103.890 · Smoother map, and the menu comes first
 <sub>29 December 2026</sub>

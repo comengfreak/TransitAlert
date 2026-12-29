@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.891** | 29 Dec 2026 | A new app icon |
 | **1.103.890** | 29 Dec 2026 | Smoother map, and the menu comes first |
 | **1.103.889** | 29 Dec 2026 | Menu swipe works with Android gestures |
 | **1.103.888** | 29 Dec 2026 | Tram signs, and swipe for the menu |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.883** | 29 Dec 2026 | Less lag on the map, zoomed out |
 | **1.103.882** | 29 Dec 2026 | Buses show their front sign |
 | **1.103.881** | 29 Dec 2026 | Fire danger on your V/Line trip |
-| **1.103.880** | 29 Dec 2026 | A cleaner Delays page |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
