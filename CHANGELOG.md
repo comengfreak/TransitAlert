@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 945 entries, up to version 1.103.887. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 946 entries, up to version 1.103.888. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 945 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 146 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 147 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 945 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.888 · Tram signs, and swipe for the menu
+<sub>29 December 2026</sub>
+
+- Trams show their front sign: amber, the place and route number like the real thing (West Coburg 58), with the via line on routes that have one. Tap it for the older green look.
+- Trams and buses are titled with where they're really going (To West Coburg), not their last stop.
+- On a phone, swipe in from the left edge to open the menu, and swipe left to close it.
 
 ### v1.103.887 · Says when live times stop
 <sub>29 December 2026</sub>
