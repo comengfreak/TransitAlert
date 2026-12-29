@@ -12,6 +12,8 @@
   <a href="https://transit-alert.com">Open the web app</a> · <a href="https://apps.apple.com/au/app/id6844410476">App Store</a> · <a href="https://transit-alert.com/play?from=github">Google Play</a> · <a href="https://www.instagram.com/transit.alert/">Instagram</a> · <a href="https://www.tiktok.com/@transit.alert">TikTok</a>
 </p>
 
+<p align="center"><a href="demo.mp4">Watch it working (28-second screen recording)</a></p>
+
 <p align="center">
   <img src="screenshots/01-map.png" width="24%" alt="Live map"> <img src="screenshots/02-station.png" width="24%" alt="Station departures"> <img src="screenshots/03-journey.png" width="24%" alt="Journey planner"> <img src="screenshots/04-alerts.png" width="24%" alt="Service alerts">
   <br>
