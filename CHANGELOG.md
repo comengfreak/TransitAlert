@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 956 entries, up to version 1.103.898. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 957 entries, up to version 1.103.899. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 956 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 157 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 158 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 956 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.899 · Pick your train as the icon
+<sub>30 December 2026</sub>
+
+- Settings has a new App icon section with 15 train fronts we drew ourselves: Comengs in Met yellow, Hillside, Alstom, white and the original silver, X'Trapolis and X'Trap 2.0, Siemens, HCMT, VLocity, an A class loco, B2 and A class trams, and a bus. The normal Comeng E is still the default.
+- On the website it changes the tab icon and what you get when you add TransitAlert to your home screen. In the iPhone and Android apps it changes the logo inside the app for now.
 
 ### v1.103.898 · Terms screen fits under the iPhone clock
 <sub>30 December 2026</sub>
