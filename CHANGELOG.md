@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 937 entries, up to version 1.103.879. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 939 entries, up to version 1.103.881. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 937 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 138 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 140 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,16 @@ Every TransitAlert update since the first commit on 13 April 2026: 937 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.881 · Fire danger on your V/Line trip
+<sub>29 December 2026</sub>
+
+- If your trip has a V/Line train through an area CFA rates Catastrophic today, the trip card says V/Line may cancel it or run coaches, so you can check before you go.
+
+### v1.103.880 · A cleaner Delays page
+<sub>29 December 2026</sub>
+
+- Delays drops the coloured stripes down the side of the boxes and rows. A route running late now shows its minutes in amber or red instead.
 
 ### v1.103.879 · V/Line trains drawn as V/Line trains
 <sub>29 December 2026</sub>
