@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 942 entries, up to version 1.103.884. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 943 entries, up to version 1.103.885. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 942 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 143 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 144 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 942 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.885 · Bus signs say what the real ones say
+<sub>29 December 2026</sub>
+
+- A bus's front sign now shows the place the bus itself shows, like ELWOOD on a 630, from the timetable, not the street corner where it stops last.
 
 ### v1.103.884 · Bus signs in four colours, and a lighter map
 <sub>29 December 2026</sub>

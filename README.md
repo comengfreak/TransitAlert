@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.885** | 29 Dec 2026 | Bus signs say what the real ones say |
 | **1.103.884** | 29 Dec 2026 | Bus signs in four colours, and a lighter map |
 | **1.103.883** | 29 Dec 2026 | Less lag on the map, zoomed out |
 | **1.103.882** | 29 Dec 2026 | Buses show their front sign |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.877** | 29 Dec 2026 | Plainer get-off alarms |
 | **1.103.876** | 29 Dec 2026 | How long a line has been on buses |
 | **1.103.875** | 29 Dec 2026 | How your usual trip usually runs |
-| **1.103.874** | 29 Dec 2026 | A smoother live map on phones |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
