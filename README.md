@@ -5,7 +5,7 @@
 <h1 align="center">TransitAlert</h1>
 
 <p align="center">
-  Live Melbourne trains, trams, buses and V/Line. Free, unofficial, made by one train fan.
+  Live Melbourne trains, trams, buses and V/Line. Free, unofficial, made by one train fan.<br>Times and positions come straight from Transport Victoria's live feeds.
 </p>
 
 <p align="center">
@@ -22,15 +22,18 @@
 
 **The live map.** Every Metro train, tram, bus and V/Line service in Melbourne on one map. Tap one to see how late it's running and every stop it has left.
 
-**Departure boards.** Live times, platforms, express runs, cancellations and which train is actually coming in. *Just left* shows when each train really left and whether it went early, so you know if you've missed it.
-
-**Nothing made up.** "Then becomes a Glen Waverley train" only shows when the live feed confirms it, and a train is never called out of service on a guess.
+**Departure boards.** Live times, platforms, express runs, cancellations and which train is actually coming in. *Just left* shows when each train really left and whether it went early, so you know if you've missed it. "Then becomes a Glen Waverley train" only shows when the live feed confirms it, and a train is never called out of service on a guess.
 
 **Trip planner.** Trains, trams, buses, V/Line and coaches in one search. Sort by fastest, fewest changes, least walking, least waiting or step-free. If the wait is long and the walk is short, it tells you to walk. There's a plan B if you miss it, and the myki fare.
 
-**Buses and trams.** Operator, fleet number, rego, model, and whether a bus is electric, hybrid or diesel. Tram class and number. Which bay to stand at in an interchange.
-
 **Alerts that follow the real train.** Reminders use the live time, so a late train reminds you later. Saved trips warn you about delays, platform changes and missed connections. On Catastrophic fire danger days it lists the V/Line lines that might be cancelled.
+
+**For train fans.** Live fleet tracking for every set, including the new X'Trapolis 2.0. Freight on the map, set history and stabling, a push when your favourite set comes out, platform displays, heritage runs and a station passport.
+
+<details>
+<summary>More</summary>
+
+**Buses and trams.** Operator, fleet number, rego, model, and whether a bus is electric, hybrid or diesel. Tram class and number. Which bay to stand at in an interchange.
 
 **Ride Journal.** Every trip you finish in the app gets logged with the real train number. You can also log rides by hand at any Melbourne or interstate station, import a spreadsheet, and track kilometres, stations and line progress.
 
@@ -38,13 +41,13 @@
 
 **Real numbers.** Lines ranked by how late they're running, on-time figures counted trip by trip, and how long trains actually stand at each platform.
 
-**For train fans.** Live fleet tracking for every set, including the new X'Trapolis 2.0. Freight on the map, set history and stabling, a push when your favourite set comes out, platform displays, heritage runs and a station passport.
-
 **Station screens.** Put a copy of a real platform display, tram stop screen or bus stop screen on your TV or phone, for any stop.
 
-**Themes.** 47 of them: train and tram liveries (Comeng, Hitachi, W-class, City Circle, steam, freight, Blue & Gold), older eras, Sydney, Brisbane, Perth and Adelaide, plus every footy club for free.
+**Themes.** Train and tram liveries (Comeng, Hitachi, W-class, City Circle, steam, freight, Blue & Gold), older eras, Sydney, Brisbane, Perth and Adelaide, plus every footy club for free.
 
 **Accessibility.** Step-free routes, lifts that are out, low-floor tram stops, stop details from riders, Simple mode, full keyboard and screen reader support, and nine languages: English, 简体中文, 繁體中文, Tiếng Việt, Ελληνικά, Italiano, हिन्दी, Español and Français.
+
+</details>
 
 ## iPhone and iPad
 
