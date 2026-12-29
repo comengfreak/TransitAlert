@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.907** | 30 Dec 2026 | App icon says why |
 | **1.103.906** | 30 Dec 2026 | Freight loco icons |
 | **1.103.905** | 30 Dec 2026 | Bus icons |
 | **1.103.904** | 30 Dec 2026 | Nine more train icons |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.899** | 30 Dec 2026 | Pick your train as the icon |
 | **1.103.898** | 30 Dec 2026 | Terms screen fits under the iPhone clock |
 | **1.103.897** | 30 Dec 2026 | Perth station screens, two more looks |
-| **1.103.896** | 30 Dec 2026 | Long wait to change? It checks the stops before |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
