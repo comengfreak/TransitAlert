@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 959 entries, up to version 1.103.901. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 960 entries, up to version 1.103.902. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 959 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 160 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 161 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 959 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.902 · Sharper train icons
+<sub>30 December 2026</sub>
+
+- Redrew the 14 train, tram and bus fronts in Settings, App icon as proper pixel art: crisp edges and flat colours, without the glossy shine and blur.
 
 ### v1.103.901 · Hold the icon for shortcuts
 <sub>30 December 2026</sub>
