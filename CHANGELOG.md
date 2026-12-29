@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 955 entries, up to version 1.103.897. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 956 entries, up to version 1.103.898. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 955 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 156 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 157 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 955 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.898 · Terms screen fits under the iPhone clock
+<sub>30 December 2026</sub>
+
+- The first-run terms screen's heading was hidden under the clock and battery on iPhones. It now sits below them. Thanks to the rider who sent the screenshot.
 
 ### v1.103.897 · Perth station screens, two more looks
 <sub>30 December 2026</sub>
