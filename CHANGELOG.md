@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 949 entries, up to version 1.103.891. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 950 entries, up to version 1.103.892. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 949 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 150 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 151 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 949 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.892 · Trip tips name your line, and fire and heat warnings before you leave
+<sub>29 December 2026</sub>
+
+- When one notice covers several lines, the trip tips now name the line you're actually on, not the first one in the notice.
+- On a Catastrophic fire danger day, planning a V/Line trip through that area says the train may be cancelled, before you leave, not just once you start the trip.
+- On hot or high-UV days the trip planner's tips say so too.
+- V/Line trips past Zone 2 link to V/Line's fares page instead of saying the fare isn't available.
+- Tidied a stray full stop in the notice line on trip plans.
 
 ### v1.103.891 · A new app icon
 <sub>29 December 2026</sub>
