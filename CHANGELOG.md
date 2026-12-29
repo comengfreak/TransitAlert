@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 952 entries, up to version 1.103.894. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 953 entries, up to version 1.103.895. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 952 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 153 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 154 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 952 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.895 · Your bus or tram tells you when it's nearly here
+<sub>30 December 2026</sub>
+
+- When you're waiting for a bus or tram on a trip you've started or asked to be reminded about, you get a note once its live GPS shows it about a stop or two away ("🚌 901 is nearly here · 600 m away"). It goes by where the bus really is, so it still comes when there's no live time for it.
 
 ### v1.103.894 · Trip back, one tap from the end of your journey
 <sub>29 December 2026</sub>
