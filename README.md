@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.893** | 29 Dec 2026 | A cancelled train tells you the next one |
 | **1.103.892** | 29 Dec 2026 | Trip tips name your line, and fire and heat warnings before you leave |
 | **1.103.891** | 29 Dec 2026 | A new app icon |
 | **1.103.890** | 29 Dec 2026 | Smoother map, and the menu comes first |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.885** | 29 Dec 2026 | Bus signs say what the real ones say |
 | **1.103.884** | 29 Dec 2026 | Bus signs in four colours, and a lighter map |
 | **1.103.883** | 29 Dec 2026 | Less lag on the map, zoomed out |
-| **1.103.882** | 29 Dec 2026 | Buses show their front sign |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

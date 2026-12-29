@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 950 entries, up to version 1.103.892. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 951 entries, up to version 1.103.893. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 950 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 151 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 152 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 950 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.893 · A cancelled train tells you the next one
+<sub>29 December 2026</sub>
+
+- If the train or bus you started a trip on is cancelled, the alert now names the next one going your way, with its time and platform, instead of just telling you to find another.
 
 ### v1.103.892 · Trip tips name your line, and fire and heat warnings before you leave
 <sub>29 December 2026</sub>
