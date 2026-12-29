@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 941 entries, up to version 1.103.883. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 942 entries, up to version 1.103.884. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 941 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 142 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 143 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 941 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.884 · Bus signs in four colours, and a lighter map
+<sub>29 December 2026</sub>
+
+- Tap a bus's front sign to switch it between yellow, green, orange and white, like the different signs on Melbourne's buses. It remembers the one you like.
+- The map does less work for every vehicle when it redraws, so zoomed out with everything on it should feel quicker on phones.
 
 ### v1.103.883 · Less lag on the map, zoomed out
 <sub>29 December 2026</sub>
