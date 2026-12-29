@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 933 entries, up to version 1.103.875. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 937 entries, up to version 1.103.879. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 933 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 134 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 138 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,26 @@ Every TransitAlert update since the first commit on 13 April 2026: 933 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.879 · V/Line trains drawn as V/Line trains
+<sub>29 December 2026</sub>
+
+- A V/Line service no longer shows a Metro train picture. Swan Hill and Warrnambool trains show an N class, the other lines a VLocity, and a train whose set is known shows that set.
+
+### v1.103.878 · Catastrophic fire danger days
+<sub>29 December 2026</sub>
+
+- On a day CFA rates Catastrophic, Disruptions shows it with the V/Line lines that run through those areas (like Swan Hill, Ararat and Warrnambool today), because V/Line may cancel trains or run coaches. If you turned on weather alerts you get one push that morning.
+
+### v1.103.877 · Plainer get-off alarms
+<sub>29 December 2026</sub>
+
+- The alarms before your stop talk about your train, tram or bus: "Your train gets to Caulfield in about 3 min. Get off there." and then "Your train should be at Caulfield now, your stop."
+
+### v1.103.876 · How long a line has been on buses
+<sub>29 December 2026</sub>
+
+- When buses replace trains until further notice, Disruptions now says when it started and how long it has run, like "Since Fri 25 Dec · 5 days so far", instead of only "Until further notice".
 
 ### v1.103.875 · How your usual trip usually runs
 <sub>29 December 2026</sub>

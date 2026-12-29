@@ -5,65 +5,107 @@
 <h1 align="center">TransitAlert</h1>
 
 <p align="center">
-  <b>Live Melbourne trains, trams, buses and V/Line, with the details other apps leave out.</b>
+  Live Melbourne trains, trams, buses and V/Line. Free, unofficial, made by one train fan.
 </p>
 
 <p align="center">
-  <a href="https://transit-alert.com"><img alt="Open the web app" src="https://img.shields.io/badge/Open%20the%20app-transit--alert.com-34ACE1?style=for-the-badge"></a>
-  <a href="https://transit-alert.com/play?from=github"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Google%20Play-Download-78BE20?style=for-the-badge&logo=googleplay&logoColor=white"></a>
-  <a href="https://apps.apple.com/au/app/id6844410476"><img alt="Download on the App Store" src="https://img.shields.io/badge/App%20Store-Download-FF8200?style=for-the-badge&logo=apple&logoColor=white"></a>
-  <br>
-  <a href="https://testflight.apple.com/join/KkPm6WMd"><img alt="iPhone beta on TestFlight" src="https://img.shields.io/badge/iPhone%20beta-TestFlight-8F1A95?style=for-the-badge&logo=apple&logoColor=white"></a>
-  <a href="https://play.google.com/apps/testing/app.floot.u444d0d60f01f4a67a474ba6f61aabb9f"><img alt="Android beta on Google Play" src="https://img.shields.io/badge/Android%20beta-Google%20Play-FFBE00?style=for-the-badge&logo=googleplay&logoColor=white"></a>
-  <a href="https://www.instagram.com/transit.alert/"><img alt="Instagram" src="https://img.shields.io/badge/Instagram-@transit.alert-F178AF?style=for-the-badge&logo=instagram&logoColor=white"></a>
-  <a href="https://www.tiktok.com/@transit.alert"><img alt="TikTok" src="https://img.shields.io/badge/TikTok-@transit.alert-028430?style=for-the-badge&logo=tiktok&logoColor=white"></a>
+  <a href="https://transit-alert.com">Open the web app</a> · <a href="https://apps.apple.com/au/app/id6844410476">App Store</a> · <a href="https://transit-alert.com/play?from=github">Google Play</a> · <a href="https://www.instagram.com/transit.alert/">Instagram</a> · <a href="https://www.tiktok.com/@transit.alert">TikTok</a>
 </p>
 
 <p align="center">
   <img src="screenshots/01-map.png" width="24%" alt="Live map"> <img src="screenshots/02-station.png" width="24%" alt="Station departures"> <img src="screenshots/03-journey.png" width="24%" alt="Journey planner"> <img src="screenshots/04-alerts.png" width="24%" alt="Service alerts">
   <br>
-  <img src="screenshots/05-bus.png" width="24%" alt="Bus details"> <img src="screenshots/06-glance.png" width="24%" alt="At a glance"> <img src="screenshots/07-delays.png" width="24%" alt="Delays by line"> <img src="screenshots/08-fleet.png" width="24%" alt="Fleet tracking">
+  <img src="screenshots/05-train.png" width="24%" alt="A train with every stop and which side the doors open"> <img src="screenshots/06-glance.png" width="24%" alt="At a glance"> <img src="screenshots/07-delays.png" width="24%" alt="Delays by line"> <img src="screenshots/08-fleet.png" width="24%" alt="Fleet tracking">
 </p>
 
 ## What it does
 
-**🗺️ Every vehicle, live.** Every Metro train, tram, bus and V/Line service on one map, with how late it's running and every stop to come.
+**The live map.** Every Metro train, tram, bus and V/Line service in Melbourne on one map. Tap one to see how late it's running and every stop it has left.
 
-**🚉 Departure boards that tell the truth.** Live times, platforms, express runs, cancellations and the actual train coming in. A **Just left** list shows when each train really left and whether it went early, so you know if you've missed it.
+**Departure boards.** Live times, platforms, express runs, cancellations and which train is actually coming in. *Just left* shows when each train really left and whether it went early, so you know if you've missed it.
 
-**🔁 Only what it can prove.** "Then becomes a Glen Waverley train" is shown only when the live feed confirms it. A train is never called out of service on a guess.
+**Nothing made up.** "Then becomes a Glen Waverley train" only shows when the live feed confirms it, and a train is never called out of service on a guess.
 
-**🧭 Trips your way.** Trains, trams, buses, V/Line and coaches in one planner. Sort by best, fastest, fewest changes, least walking, least waiting or step-free, or favour trains, trams or buses. If the wait is long and the walk is short, it tells you to walk. Plan B if you miss it, and myki fares.
+**Trip planner.** Trains, trams, buses, V/Line and coaches in one search. Sort by fastest, fewest changes, least walking, least waiting or step-free. If the wait is long and the walk is short, it tells you to walk. There's a plan B if you miss it, and the myki fare.
 
-**🚌 Buses and trams, properly.** Operator, fleet number, rego, model and whether it's electric, hybrid or diesel. Tram class and number. Interchange bays, so you know where to stand.
+**Buses and trams.** Operator, fleet number, rego, model, and whether a bus is electric, hybrid or diesel. Tram class and number. Which bay to stand at in an interchange.
 
-**🔔 Alerts that follow the real train.** Reminders use the live time, so a late train reminds you later. Saved trips warn you about delays, platform changes and missed connections.
+**Alerts that follow the real train.** Reminders use the live time, so a late train reminds you later. Saved trips warn you about delays, platform changes and missed connections. On Catastrophic fire danger days it lists the V/Line lines that might be cancelled.
 
-**📓 Ride Journal.** Every trip you finish in the app is logged by itself, with the real train number. Log rides by hand for any Melbourne or interstate station, import your own spreadsheet, and track km, stations collected and line progress.
+**Ride Journal.** Every trip you finish in the app gets logged with the real train number. You can also log rides by hand at any Melbourne or interstate station, import a spreadsheet, and track kilometres, stations and line progress.
 
-**👤 One account, every device.** Sign in and your saved stops, trips, notifications, settings and journal follow you across phone, tablet and web, even after reinstalling.
+**One account.** Sign in and your saved stops, trips, notifications, settings and journal follow you to your phone, tablet and the web, even after a reinstall.
 
-**⏱️ Measured, not guessed.** Delays ranked line by line, on-time figures counted trip by trip, and how long trains really stand at each platform.
+**Real numbers.** Lines ranked by how late they're running, on-time figures counted trip by trip, and how long trains actually stand at each platform.
 
-**🚆 Made for train fans.** Live Fleet tracking for every set (including the new X'Trapolis 2.0), freight on the map, history and stabling, favourites with a push when they come out, platform displays, heritage runs and Station Passport.
+**For train fans.** Live fleet tracking for every set, including the new X'Trapolis 2.0. Freight on the map, set history and stabling, a push when your favourite set comes out, platform displays, heritage runs and a station passport.
 
-**📺 Station and stop screens.** Put a real-looking platform display, tram stop screen or bus stop screen for any stop on your TV or phone.
+**Station screens.** Put a copy of a real platform display, tram stop screen or bus stop screen on your TV or phone, for any stop.
 
-**🎨 47 themes.** Train and tram liveries (Comeng, Hitachi, W-class, City Circle, Steam, Freight, Blue & Gold), retro eras, interstate cities (Sydney, Brisbane, Perth, Adelaide), 80s neon and time-machine steel, plus free footy club colours and Melbourne moments: Grand Final, Boxing Day Test and Melbourne Cup.
+**Themes.** 47 of them: train and tram liveries (Comeng, Hitachi, W-class, City Circle, steam, freight, Blue & Gold), older eras, Sydney, Brisbane, Perth and Adelaide, plus every footy club for free.
 
-**♿ For everyone.** Step-free routes, lift outages, low-floor tram stops, stop details from riders' own reports, Simple mode, full keyboard and screen reader support, large tap targets, and nine languages: English, 简体中文, 繁體中文, Tiếng Việt, Ελληνικά, Italiano, हिन्दी, Español and Français.
+**Accessibility.** Step-free routes, lifts that are out, low-floor tram stops, stop details from riders, Simple mode, full keyboard and screen reader support, and nine languages: English, 简体中文, 繁體中文, Tiếng Việt, Ελληνικά, Italiano, हिन्दी, Español and Français.
 
 ## iPhone and iPad
 
-TransitAlert is free on the [App Store](https://apps.apple.com/au/app/id6844410476). It opens TransitAlert in the app, with the live map, departures, alerts and saved stops. Notifications work in the app (turn them on from the menu, then send yourself a test). It also has Home Screen widgets, your trip as a Live Activity on the Lock Screen and in the Dynamic Island (next station and stops left), and an Apple Watch app.
+TransitAlert is free on the [App Store](https://apps.apple.com/au/app/id6844410476), with the live map, departures, alerts and saved stops. Turn on notifications from the menu, then send yourself a test.
 
-### Apple Watch
+## Lock Screen, Dynamic Island and widgets
 
-The Watch app shows the next services at your saved stops, synced from your iPhone. It loads departures straight from transit-alert.com, so it keeps working on the Watch's own Wi-Fi or cellular when your phone isn't nearby. Watch face complications and the Smart Stack show the next service at a saved stop, and on watchOS the trip Live Activity appears in the Smart Stack too. Tell us if something looks wrong.
+### Your trip on the Lock Screen and in the Dynamic Island
 
-## Android and Wear OS
+Start a trip and it goes on your Lock Screen as a Live Activity, and into the Dynamic Island on iPhones that have one. It keeps counting down on its own, with the app closed.
 
-TransitAlert is free on [Google Play](https://play.google.com/store/apps/details?id=app.floot.u444d0d60f01f4a67a474ba6f61aabb9f) for Android phones and tablets, with a Wear OS app for your watch showing the next services at your saved stops.
+- **Before you board:** when your train leaves, which platform, and how many stops until it reaches you.
+- **On board:** your line as a strip of dots, like the route map over a train door. It fills in as you pass each stop, shows the next stop, and counts the stops left to yours.
+- **Looks like the screen on the train:** amber dot-matrix on a Comeng, white on blue on a Siemens, the dark Metro screen on X'Trapolis and HCMT, and V/Line purple on a regional train.
+- **Changing:** "CHANGE · 11 min wait · Bus 788 at Frankston", in the colour of the line you change to. It turns orange when the change is tight or you'll miss it, and then shows the next one instead.
+- **Getting off:** "Next stop is yours", then "Get off here".
+- It also shows in StandBy, and on an Apple Watch in the Smart Stack.
+
+Alarms go off 3 minutes before your stop and when it's due, even with no signal and the phone asleep: *"Your train gets to Caulfield in about 3 min. Get off there."*
+
+### iPhone and iPad widgets
+
+| Widget | What it shows |
+|---|---|
+| **Next services** | Live departures from a saved stop |
+| **Platform screen** | A saved station's next trains, laid out like the screen on the platform |
+| **My stops** | Your first two saved stops side by side |
+| **Stops grid** | Your saved stops as tiles, each with its next services |
+| **Nearby** | The next services from the stops closest to you, wherever you are |
+| **Near me** | One tap to the stops and services around you |
+| **Line status** | Disruptions on the lines at a saved stop |
+| **Disruptions** | Delays, cancellations and replacement buses across Melbourne, or just trains, trams, buses or V/Line |
+| **My vehicles** | Where your starred trains, trams and buses are right now |
+
+There are Lock Screen widgets too, and each one opens straight to that stop or screen in the app.
+
+## Apple Watch
+
+<p align="center">
+  <img src="screenshots/watch-1-home.png" width="22%" alt="Watch home screen"> <img src="screenshots/watch-2-board.png" width="22%" alt="Southern Cross departures on the Watch"> <img src="screenshots/watch-3-flinders.png" width="22%" alt="Flinders Street departures on the Watch"> <img src="screenshots/watch-4-disruptions.png" width="22%" alt="Disruptions on the Watch">
+</p>
+
+The next services at your saved stops, synced from your iPhone. The Watch loads them straight from transit-alert.com, so it keeps working on its own Wi-Fi or mobile data when your phone isn't with you. Watch face complications and the Smart Stack show the next service at a saved stop, and your trip's Live Activity shows up in the Smart Stack.
+
+## Android
+
+TransitAlert is free on [Google Play](https://transit-alert.com/play?from=github) for Android phones and tablets.
+
+- **Home screen widgets:** *Next departures* from your saved stops, and *Disruptions* across Melbourne. They refresh in the background.
+- **Get-off alarms** the phone sets itself when a trip starts, so they go off with no signal and the screen off.
+- **Notifications** for your saved trips, delays, platform changes, planned works and severe weather. Each kind can be turned on or off.
+
+### Wear OS
+
+A Wear OS app for your watch, synced from your phone:
+
+- **Nearby:** stops within about 500 m, closest first. Tap one for its live board.
+- **Get there:** pick a saved stop and get the quickest trams and buses from where you are, with the walk, the wait, the ride and when you'll arrive.
+- **Live boards:** each saved stop's next services, refreshed every 30 seconds while you're looking.
+- **My vehicles:** where your starred trains, trams and buses are.
+- **Disruptions:** network-wide, filtered by trains, trams, buses or V/Line.
 
 ## Try new versions first
 
@@ -73,6 +115,10 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.879** | 29 Dec 2026 | V/Line trains drawn as V/Line trains |
+| **1.103.878** | 29 Dec 2026 | Catastrophic fire danger days |
+| **1.103.877** | 29 Dec 2026 | Plainer get-off alarms |
+| **1.103.876** | 29 Dec 2026 | How long a line has been on buses |
 | **1.103.875** | 29 Dec 2026 | How your usual trip usually runs |
 | **1.103.874** | 29 Dec 2026 | A smoother live map on phones |
 | **1.103.873** | 29 Dec 2026 | What your trip costs after half-price ends, and an all-clear before you leave |
@@ -80,10 +126,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.871** | 29 Dec 2026 | Bikes on V/Line coaches |
 | **1.103.870** | 29 Dec 2026 | Works dates that match the notice |
 | **1.103.869** | 29 Dec 2026 | The next four weeks on your lines |
-| **1.103.868** | 29 Dec 2026 | Which trams have air-con |
-| **1.103.867** | 28 Dec 2026 | A heads-up the night before |
-| **1.103.866** | 28 Dec 2026 | A countdown to 2027 |
-| **1.103.865** | 28 Dec 2026 | Tuesday’s fire danger V/Line cancellations shown properly |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
