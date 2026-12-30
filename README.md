@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.909** | 30 Dec 2026 | Bus depots |
 | **1.103.908** | 30 Dec 2026 | Wrong tram or bus |
 | **1.103.907** | 30 Dec 2026 | App icon says why |
 | **1.103.906** | 30 Dec 2026 | Freight loco icons |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.901** | 30 Dec 2026 | Hold the icon for shortcuts |
 | **1.103.900** | 30 Dec 2026 | Your train on your home screen |
 | **1.103.899** | 30 Dec 2026 | Pick your train as the icon |
-| **1.103.898** | 30 Dec 2026 | Terms screen fits under the iPhone clock |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
