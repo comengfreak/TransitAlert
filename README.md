@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.914** | 30 Dec 2026 | Bus signs that look like the real thing |
 | **1.103.913** | 30 Dec 2026 | New Year's Eve badge |
 | **1.103.912** | 30 Dec 2026 | Tram stop stamps |
 | **1.103.911** | 30 Dec 2026 | Your fleet in the Passport |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.906** | 30 Dec 2026 | Freight loco icons |
 | **1.103.905** | 30 Dec 2026 | Bus icons |
 | **1.103.904** | 30 Dec 2026 | Nine more train icons |
-| **1.103.903** | 30 Dec 2026 | Tram pile-ups |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

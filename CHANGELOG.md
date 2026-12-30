@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 971 entries, up to version 1.103.913. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 972 entries, up to version 1.103.914. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 971 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 172 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 173 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 971 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.914 · Bus signs that look like the real thing
+<sub>30 December 2026</sub>
+
+- The bus sign now reads the way the real ones do: thin lettering in normal case, on one line when it fits ("North Brighton 823").
+- A bus card says which stop the bus is at or near, instead of the nearest train station.
+- No more yellow heads-up on buses running holiday trips that the operator added to the timetable.
 
 ### v1.103.913 · New Year's Eve badge
 <sub>30 December 2026</sub>
