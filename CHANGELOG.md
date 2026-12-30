@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 968 entries, up to version 1.103.910. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 969 entries, up to version 1.103.911. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 968 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 169 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 170 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 968 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.911 · Your fleet in the Passport
+<sub>30 December 2026</sub>
+
+- The Passport has a new Fleet card: every train, tram and bus you've been on, grouped by class, with Legendary and Rare tags for the ones few riders have caught. Other people only see the classes, never the fleet numbers.
 
 ### v1.103.910 · Five more app icons
 <sub>30 December 2026</sub>

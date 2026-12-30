@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.911** | 30 Dec 2026 | Your fleet in the Passport |
 | **1.103.910** | 30 Dec 2026 | Five more app icons |
 | **1.103.909** | 30 Dec 2026 | Bus depots |
 | **1.103.908** | 30 Dec 2026 | Wrong tram or bus |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.903** | 30 Dec 2026 | Tram pile-ups |
 | **1.103.902** | 30 Dec 2026 | Sharper train icons |
 | **1.103.901** | 30 Dec 2026 | Hold the icon for shortcuts |
-| **1.103.900** | 30 Dec 2026 | Your train on your home screen |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
