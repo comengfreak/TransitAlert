@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 973 entries, up to version 1.103.915. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 978 entries, up to version 1.103.920. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 973 entries, 
 
 | When | Updates |
 | --- | --- |
-| [22–31 December 2026](changelog/2026-12-22.md) | 174 |
+| [22–31 December 2026](changelog/2026-12-22.md) | 179 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
 | [1–7 December 2026](changelog/2026-12-01.md) | 106 |
@@ -35,6 +35,39 @@ Every TransitAlert update since the first commit on 13 April 2026: 973 entries, 
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## 22–31 December 2026
+
+### v1.103.920 · G class icon gets its chin
+<sub>30 December 2026</sub>
+
+- The G class tram icon is redrawn from a photo of the real tram: green roof, black round the tall windscreen and a white lower front.
+- The white D class icon has rounded lower corners, so it no longer looks like a box.
+- The X'Trapolis icon has much more blue across the front.
+
+### v1.103.919 · Tram icons that look like trams
+<sub>30 December 2026</sub>
+
+- The G class and white D class icons now have proper tram noses, lower glass and rails underneath.
+- The X'Trapolis icon has a smaller window and sign, with the lights closer in, as a rider suggested.
+
+### v1.103.918 · Two new trams for your icon
+<sub>30 December 2026</sub>
+
+- New app icons: the green G class tram and an unpainted white D class.
+- Every train icon now has its destination sign set in a proper housing, like the main icon.
+
+### v1.103.917 · A sharper icon
+<sub>30 December 2026</sub>
+
+- The Comeng icon gets a squarer cab and a proper destination sign housing, drawn with help from a rider.
+- Platform 7 at Flinders Street is coloured as V/Line's.
+
+### v1.103.916 · Every track at Flinders Street
+<sub>30 December 2026</sub>
+
+- Zoom in on Flinders Street to see every real track and platform; each line runs on its own platform's track, coloured in.
+- VLocity sets now read "VL SET 45" everywhere.
+- Walking directions are worked out on our server, so your location only goes to us.
+- New link preview picture with the current icon.
 
 ### v1.103.915 · Alerts say when a train is cut short
 <sub>30 December 2026</sub>

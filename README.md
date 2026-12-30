@@ -120,17 +120,17 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.920** | 30 Dec 2026 | G class icon gets its chin |
+| **1.103.919** | 30 Dec 2026 | Tram icons that look like trams |
+| **1.103.918** | 30 Dec 2026 | Two new trams for your icon |
+| **1.103.917** | 30 Dec 2026 | A sharper icon |
+| **1.103.916** | 30 Dec 2026 | Every track at Flinders Street |
 | **1.103.915** | 30 Dec 2026 | Alerts say when a train is cut short |
 | **1.103.914** | 30 Dec 2026 | Bus signs that look like the real thing |
 | **1.103.913** | 30 Dec 2026 | New Year's Eve badge |
 | **1.103.912** | 30 Dec 2026 | Tram stop stamps |
 | **1.103.911** | 30 Dec 2026 | Your fleet in the Passport |
 | **1.103.910** | 30 Dec 2026 | Five more app icons |
-| **1.103.909** | 30 Dec 2026 | Bus depots |
-| **1.103.908** | 30 Dec 2026 | Wrong tram or bus |
-| **1.103.907** | 30 Dec 2026 | App icon says why |
-| **1.103.906** | 30 Dec 2026 | Freight loco icons |
-| **1.103.905** | 30 Dec 2026 | Bus icons |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
