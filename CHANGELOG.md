@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1020 entries, up to version 1.103.962. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1021 entries, up to version 1.103.963. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1020 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 1 |
+| [January 2027](changelog/2027-01.md) | 2 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,11 @@ Every TransitAlert update since the first commit on 13 April 2026: 1020 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.963 · Where the Frankston line buses run
+<sub>1 January 2027</sub>
+
+- The notice for the nights of 3 to 5 January now really does say the buses run between Caulfield and Mordialloc. It was missed in the last update.
 
 ### v1.103.962 · Your trip on the lock screen, even after a dropout
 <sub>1 January 2027</sub>

@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.963** | 1 Jan 2027 | Where the Frankston line buses run |
 | **1.103.962** | 1 Jan 2027 | Your trip on the lock screen, even after a dropout |
 | **1.103.961** | 31 Dec 2026 | A year of where each train was last seen |
 | **1.103.960** | 31 Dec 2026 | Fleet: pick a line |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.955** | 31 Dec 2026 | Destinations back while PTV's feed is down |
 | **1.103.954** | 31 Dec 2026 | V/Line trains show their route too |
 | **1.103.953** | 31 Dec 2026 | Train card screen, after the jury |
-| **1.103.952** | 31 Dec 2026 | Next stop on every train card |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
