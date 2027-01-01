@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1035 entries, up to version 1.103.977. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1036 entries, up to version 1.103.978. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1035 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 16 |
+| [January 2027](changelog/2027-01.md) | 17 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 1035 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.978 · The right town on country buses, and faster boards
+<sub>2 January 2027</sub>
+
+- Country buses show their own route. A Moe to Traralgon bus said it was a Geelong one, because several towns have a route 1.
+- Near me can be your start page, in Settings. It can show just trams or buses, for anyone who rarely catches a train.
+- Train boards stop waiting every few minutes to look up each train's stops again, and trains that have left no longer hold them up.
+- The Sydney map refreshes without waiting for a new download each time.
 
 ### v1.103.977 · Normal fares are back, and quicker widgets
 <sub>2 January 2027</sub>

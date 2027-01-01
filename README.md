@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.978** | 2 Jan 2027 | The right town on country buses, and faster boards |
 | **1.103.977** | 2 Jan 2027 | Normal fares are back, and quicker widgets |
 | **1.103.976** | 1 Jan 2027 | Train screens redrawn from photos of the real ones |
 | **1.103.975** | 1 Jan 2027 | The HCMT line diagram shows the whole trip |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.970** | 1 Jan 2027 | Country stations on the TV, and Back closes the TV menu |
 | **1.103.969** | 1 Jan 2027 | Nothing hidden at the bottom of the station screens |
 | **1.103.968** | 1 Jan 2027 | City Loop trains on the Arrivals board |
-| **1.103.967** | 1 Jan 2027 | Cancelled trains on the station screens say when the next one is |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
