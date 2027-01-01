@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1021 entries, up to version 1.103.963. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1022 entries, up to version 1.103.964. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1021 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 2 |
+| [January 2027](changelog/2027-01.md) | 3 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 1021 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.964 · Onboard screens move on when the train does
+<sub>1 January 2027</sub>
+
+- The screens on a train's card let go of a station when the train leaves it. Underground, where there's no GPS, they could stay on it for up to 3 minutes.
+- As an X'Trapolis 100 leaves a station, its sign says where the train is going first: "Direct service to Flinders Street stopping all stations".
+- The app should freeze less just after an update goes in.
 
 ### v1.103.963 · Where the Frankston line buses run
 <sub>1 January 2027</sub>
