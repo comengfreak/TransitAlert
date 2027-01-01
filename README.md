@@ -120,17 +120,17 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
-| **1.103.964** | 1 Jan 2027 | Onboard screens move on when the train does |
-| **1.103.963** | 1 Jan 2027 | Where the Frankston line buses run |
-| **1.103.962** | 1 Jan 2027 | Your trip on the lock screen, even after a dropout |
-| **1.103.961** | 31 Dec 2026 | A year of where each train was last seen |
-| **1.103.960** | 31 Dec 2026 | Fleet: pick a line |
-| **1.103.959** | 31 Dec 2026 | Fleet history: how many trains we have, and where they are |
-| **1.103.958** | 31 Dec 2026 | Sightings stay with you in the iPhone app |
-| **1.103.957** | 31 Dec 2026 | Clearer notices at stations |
-| **1.103.956** | 31 Dec 2026 | Right destinations for trams, late trains matched |
-| **1.103.955** | 31 Dec 2026 | Destinations back while PTV's feed is down |
-| **1.103.954** | 31 Dec 2026 | V/Line trains show their route too |
+| **1.103.977** | 2 Jan 2027 | Normal fares are back, and quicker widgets |
+| **1.103.976** | 1 Jan 2027 | Train screens redrawn from photos of the real ones |
+| **1.103.975** | 1 Jan 2027 | The HCMT line diagram shows the whole trip |
+| **1.103.974** | 1 Jan 2027 | Collect Perth's stations in your Passport |
+| **1.103.973** | 1 Jan 2027 | HCMT: two screens, one above the other |
+| **1.103.972** | 1 Jan 2027 | Train cancelled? See the next one |
+| **1.103.971** | 1 Jan 2027 | Station screens say when live times are down |
+| **1.103.970** | 1 Jan 2027 | Country stations on the TV, and Back closes the TV menu |
+| **1.103.969** | 1 Jan 2027 | Nothing hidden at the bottom of the station screens |
+| **1.103.968** | 1 Jan 2027 | City Loop trains on the Arrivals board |
+| **1.103.967** | 1 Jan 2027 | Cancelled trains on the station screens say when the next one is |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
