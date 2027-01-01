@@ -120,17 +120,17 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
-| **1.103.920** | 30 Dec 2026 | G class icon gets its chin |
-| **1.103.919** | 30 Dec 2026 | Tram icons that look like trams |
-| **1.103.918** | 30 Dec 2026 | Two new trams for your icon |
-| **1.103.917** | 30 Dec 2026 | A sharper icon |
-| **1.103.916** | 30 Dec 2026 | Every track at Flinders Street |
-| **1.103.915** | 30 Dec 2026 | Alerts say when a train is cut short |
-| **1.103.914** | 30 Dec 2026 | Bus signs that look like the real thing |
-| **1.103.913** | 30 Dec 2026 | New Year's Eve badge |
-| **1.103.912** | 30 Dec 2026 | Tram stop stamps |
-| **1.103.911** | 30 Dec 2026 | Your fleet in the Passport |
-| **1.103.910** | 30 Dec 2026 | Five more app icons |
+| **1.103.962** | 1 Jan 2027 | Your trip on the lock screen, even after a dropout |
+| **1.103.961** | 31 Dec 2026 | A year of where each train was last seen |
+| **1.103.960** | 31 Dec 2026 | Fleet: pick a line |
+| **1.103.959** | 31 Dec 2026 | Fleet history: how many trains we have, and where they are |
+| **1.103.958** | 31 Dec 2026 | Sightings stay with you in the iPhone app |
+| **1.103.957** | 31 Dec 2026 | Clearer notices at stations |
+| **1.103.956** | 31 Dec 2026 | Right destinations for trams, late trains matched |
+| **1.103.955** | 31 Dec 2026 | Destinations back while PTV's feed is down |
+| **1.103.954** | 31 Dec 2026 | V/Line trains show their route too |
+| **1.103.953** | 31 Dec 2026 | Train card screen, after the jury |
+| **1.103.952** | 31 Dec 2026 | Next stop on every train card |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
