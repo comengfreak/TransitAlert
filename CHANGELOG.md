@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1040 entries, up to version 1.103.982. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1042 entries, up to version 1.103.984. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1040 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 21 |
+| [January 2027](changelog/2027-01.md) | 23 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,19 @@ Every TransitAlert update since the first commit on 13 April 2026: 1040 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.984 · X'Trapolis 2.0 and EDi Comeng screens closer to the real ones
+<sub>2 January 2027</sub>
+
+- X'Trapolis 2.0: the screen above the doors shows every stop to the end of the trip and fits your phone, so there's no sideways scrolling.
+- EDi Comeng: at the platform the sign shows the station, then where the train goes. Pulling in, it says where the train runs express to and which lines you can change for. Taken from riders' videos of whole trips.
+
+### v1.103.983 · See where your train goes after the Loop
+<sub>2 January 2027</sub>
+
+- A train with two runs in a row says so at the top of its card: "Via the City Loop, then back to Frankston at 3:04 pm (same train)". It says planned until Metro's live feed confirms it. With run numbers on, they read "Run 4886, then 4389".
+- When the live feed leaves out which train it is just after it turns around, the card takes it from the trip that train has just finished, and says so.
+- Alerts for a favourite saved as only a number say what it is: "X'Trapolis 2.0 Set 8 is now running".
 
 ### v1.103.982 · Pick a platform on the TV
 <sub>2 January 2027</sub>
