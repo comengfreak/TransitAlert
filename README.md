@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.982** | 2 Jan 2027 | Pick a platform on the TV |
 | **1.103.981** | 2 Jan 2027 | A tidier map bar, and screens that keep up when you're on board |
 | **1.103.980** | 2 Jan 2027 | See every type of train, tram and bus running now |
 | **1.103.979** | 2 Jan 2027 | Stamp your train even when Metro's live feed is down |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.974** | 1 Jan 2027 | Collect Perth's stations in your Passport |
 | **1.103.973** | 1 Jan 2027 | HCMT: two screens, one above the other |
 | **1.103.972** | 1 Jan 2027 | Train cancelled? See the next one |
-| **1.103.971** | 1 Jan 2027 | Station screens say when live times are down |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

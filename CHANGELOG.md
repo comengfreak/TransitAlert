@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1039 entries, up to version 1.103.981. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1040 entries, up to version 1.103.982. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1039 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 20 |
+| [January 2027](changelog/2027-01.md) | 21 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 1039 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.982 · Pick a platform on the TV
+<sub>2 January 2027</sub>
+
+- TV screen: press OK, then Platform, to show one platform's trains. From a concourse board it changes to the platform screen, as a concourse board shows the whole station. The TV remembers it.
+- The app's picture on Android TV is the new Comeng. It comes with the next Android update.
 
 ### v1.103.981 · A tidier map bar, and screens that keep up when you're on board
 <sub>2 January 2027</sub>
