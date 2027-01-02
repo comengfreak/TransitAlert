@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1036 entries, up to version 1.103.978. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1037 entries, up to version 1.103.979. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1036 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 17 |
+| [January 2027](changelog/2027-01.md) | 18 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,13 @@ Every TransitAlert update since the first commit on 13 April 2026: 1036 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.979 · Stamp your train even when Metro's live feed is down
+<sub>2 January 2027</sub>
+
+- When Metro's main live feed is down, like all day on New Year's Eve, you can still stamp the train you're on. It said "not live" while the map was showing it from PTV's backup positions.
+- On those days a train keeps its name on the map from one trip to the next.
+- Your usual trip can warn you before you leave if it's late or cancelled. It's easier to find now: on a planned trip, and in Settings under Notifications. The reminder starts at 10 minutes before.
 
 ### v1.103.978 · The right town on country buses, and faster boards
 <sub>2 January 2027</sub>
