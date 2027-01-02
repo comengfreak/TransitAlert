@@ -120,6 +120,8 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.992** | 2 Jan 2027 | Clearer notices and leave times |
+| **1.103.991** | 2 Jan 2027 | TV set-up fixes |
 | **1.103.990** | 2 Jan 2027 | Follow one train on your TV |
 | **1.103.989** | 2 Jan 2027 | Your own stops on the TV, and when to leave home |
 | **1.103.988** | 2 Jan 2027 | Set up your TV from your phone |
@@ -129,8 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.984** | 2 Jan 2027 | X'Trapolis 2.0 and EDi Comeng screens closer to the real ones |
 | **1.103.983** | 2 Jan 2027 | See where your train goes after the Loop |
 | **1.103.982** | 2 Jan 2027 | Pick a platform on the TV |
-| **1.103.981** | 2 Jan 2027 | A tidier map bar, and screens that keep up when you're on board |
-| **1.103.980** | 2 Jan 2027 | See every type of train, tram and bus running now |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**

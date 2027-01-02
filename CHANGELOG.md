@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1048 entries, up to version 1.103.990. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1050 entries, up to version 1.103.992. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1048 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 29 |
+| [January 2027](changelog/2027-01.md) | 31 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,19 @@ Every TransitAlert update since the first commit on 13 April 2026: 1048 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.992 · Clearer notices and leave times
+<sub>2 January 2027</sub>
+
+- Notices: trains that are back but still running with delays, or with buses replacing some of them, stay listed as a disruption.
+- TV: when the next train is over an hour away, it says what time to leave instead of a long count of minutes.
+
+### v1.103.991 · TV set-up fixes
+<sub>2 January 2027</sub>
+
+- TV: once your phone is connected, the code moves to a corner so you can see what you're changing.
+- TV: picking another train to follow changes to it straight away, and a train that has finished for the day says so.
+- Metro Tunnel stations: replacement buses aren't called HCMTs.
 
 ### v1.103.990 · Follow one train on your TV
 <sub>2 January 2027</sub>
