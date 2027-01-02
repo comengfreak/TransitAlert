@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1055 entries, up to version 1.103.997. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1056 entries, up to version 1.103.998. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1055 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 36 |
+| [January 2027](changelog/2027-01.md) | 37 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,12 @@ Every TransitAlert update since the first commit on 13 April 2026: 1055 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.998 · A live map on the TV train screen
+<sub>2 January 2027</sub>
+
+- TV: following one train now has a small live map beside its stops, with the track ahead in its line's colour.
+- TV: on an HCMT the onboard screen moved beside the list, so you can see its next five stops. Only one fitted before.
 
 ### v1.103.997 · TV mornings, afternoons and nights
 <sub>2 January 2027</sub>
