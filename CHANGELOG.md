@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1054 entries, up to version 1.103.996. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1055 entries, up to version 1.103.997. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1054 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 35 |
+| [January 2027](changelog/2027-01.md) | 36 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,14 @@ Every TransitAlert update since the first commit on 13 April 2026: 1054 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.997 · TV mornings, afternoons and nights
+<sub>2 January 2027</sub>
+
+- TV: show one screen in the morning and another from noon, like your station before work and a tram stop after. Press OK on the remote, then Show this.
+- TV: it can dim itself from 10 pm to 5 am. It's in the same menu, and off until you turn it on.
+- Your own trains is in the menu, under For train fans.
+- transit-alert.com/leaderboard goes to the leaderboard.
 
 ### v1.103.996 · TV set-up is easier to find
 <sub>2 January 2027</sub>

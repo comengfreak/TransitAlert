@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.997** | 2 Jan 2027 | TV mornings, afternoons and nights |
 | **1.103.996** | 2 Jan 2027 | TV set-up is easier to find |
 | **1.103.995** | 2 Jan 2027 | The main icon gets its scenery |
 | **1.103.994** | 2 Jan 2027 | Run your own City Circle |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.989** | 2 Jan 2027 | Your own stops on the TV, and when to leave home |
 | **1.103.988** | 2 Jan 2027 | Set up your TV from your phone |
 | **1.103.987** | 2 Jan 2027 | Tap a missing train to see where it went |
-| **1.103.986** | 2 Jan 2027 | V/Line trains' lines follow the track |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
