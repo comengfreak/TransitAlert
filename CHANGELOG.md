@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1046 entries, up to version 1.103.988. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1048 entries, up to version 1.103.990. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1046 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 27 |
+| [January 2027](changelog/2027-01.md) | 29 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,19 @@ Every TransitAlert update since the first commit on 13 April 2026: 1046 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.990 · Follow one train on your TV
+<sub>2 January 2027</sub>
+
+- A notice saying trains have resumed is no longer headed Delays, unless it still warns of some.
+- TV: follow one train, with the screen that's inside it and what it passes next: stations with their times, junctions, tunnel portals and viaducts, and how far away each is. Connect your phone at transit-alert.com/tvset, tap a train on the map, then Follow this train on my TV. It stays on that train from trip to trip.
+
+### v1.103.989 · Your own stops on the TV, and when to leave home
+<sub>2 January 2027</sub>
+
+- TV: show up to four of your own stops, with trains, trams and buses in one list. Connect your phone at transit-alert.com/tvset, then choose My own stops.
+- Station screens and the TV: set your walk to the station in Customise and the screen says when to go, like "Leave in 6 min for the 3:50pm to Flinders Street".
+- Live map: a train's next stop is the one right ahead. PTV's feed leaves some stops out, so a train at Mentone could say its next stop was Moorabbin.
 
 ### v1.103.988 · Set up your TV from your phone
 <sub>2 January 2027</sub>
