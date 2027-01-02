@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1038 entries, up to version 1.103.980. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1039 entries, up to version 1.103.981. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1038 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 19 |
+| [January 2027](changelog/2027-01.md) | 20 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,15 @@ Every TransitAlert update since the first commit on 13 April 2026: 1038 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.981 · A tidier map bar, and screens that keep up when you're on board
+<sub>2 January 2027</sub>
+
+- The Filters button is gone. Trains, V/Line, Trams and Buses each open their own list: pick by type, or by line or route. The button turns yellow and says what you picked, and Show all brings everything back.
+- On a phone the whole row fits without scrolling. Sydney, ferries, freight, parked trains and your own replacement buses are in Layers, on the right of the map.
+- Once you've said you're on a train, the screens on its card go by your phone instead of the train's position, which reaches us late. Your location stays on your phone.
+- Train and V/Line boards show what riders on board say about it, like "Riders say: very crowded", as tram and bus boards already did.
+- EDi Comeng: the sign inside is red, in normal upper and lower case, and says what the real ones say, like "Sunbury train" and "Next station is Williamstown". Redrawn from riders' videos.
 
 ### v1.103.980 · See every type of train, tram and bus running now
 <sub>2 January 2027</sub>
