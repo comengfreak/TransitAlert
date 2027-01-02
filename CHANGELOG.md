@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1042 entries, up to version 1.103.984. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1044 entries, up to version 1.103.986. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1042 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 23 |
+| [January 2027](changelog/2027-01.md) | 25 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,20 @@ Every TransitAlert update since the first commit on 13 April 2026: 1042 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.986 · V/Line trains' lines follow the track
+<sub>2 January 2027</sub>
+
+- Flinders Street up close: platform 10's track is pink all the way out towards Southern Cross. It went grey where the platform ends.
+- Tap a V/Line train and its line follows the rails all the way from the train. It was drawn straight to the next stop, so a Seymour train's cut across from the city to Broadmeadows. Seymour trains go through Essendon, and Albury ones through Albion.
+
+### v1.103.985 · Happy New Year: your 2026, and a fresh 2027 passport
+<sub>2 January 2027</sub>
+
+- Passport: Your 2026 adds up the year, with stations, days out, your best run and the trains, trams and buses you stamped. You can share it.
+- Passport: a 2027 count that starts from 1 January. Going back to a station you already have counts too, and all your older stamps stay.
+- HCMT screen on a train's card: a button for facing the front or the back of the train, so the door arrow points to the right side for you. It remembers.
+- Alstom Comeng: the front sign scrolls "Flinders Street via City Loop", like the real one. Thanks to the rider who told us.
 
 ### v1.103.984 · X'Trapolis 2.0 and EDi Comeng screens closer to the real ones
 <sub>2 January 2027</sub>
