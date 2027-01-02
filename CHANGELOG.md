@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1052 entries, up to version 1.103.994. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1054 entries, up to version 1.103.996. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1052 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 33 |
+| [January 2027](changelog/2027-01.md) | 35 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -37,10 +37,23 @@ Every TransitAlert update since the first commit on 13 April 2026: 1052 entries,
 
 ## January 2027
 
+### v1.103.996 · TV set-up is easier to find
+<sub>2 January 2027</sub>
+
+- Screens, in the menu under More, now starts with setting up your TV from your phone. It works in a TV's web browser too, at transit-alert.com/tv.
+- The Get the app banner no longer covers the TV set-up instructions.
+
+### v1.103.995 · The main icon gets its scenery
+<sub>2 January 2027</sub>
+
+- The yellow Comeng icon now stands on the track with hills and overhead wires behind it, like the other train icons. Its Christmas version is out in the snow.
+- On the website now. Your phone's home screen gets it with the next iPhone and Android app updates.
+
 ### v1.103.994 · Run your own City Circle
 <sub>2 January 2027</sub>
 
 - Your own trains: pick City Circle as the line and your train goes round the City Loop, lap after lap, either way. It shows as City Circle on the map, the platform display and the train screens. Thanks Lachlan for the idea.
+- Platform display: "Leave in 5 min" only counts real trains, never your own pretend ones.
 
 ### v1.103.993 · Leaderboard is easy to find again
 <sub>2 January 2027</sub>
