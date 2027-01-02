@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1037 entries, up to version 1.103.979. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1038 entries, up to version 1.103.980. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1037 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 18 |
+| [January 2027](changelog/2027-01.md) | 19 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,16 @@ Every TransitAlert update since the first commit on 13 April 2026: 1037 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.980 · See every type of train, tram and bus running now
+<sub>2 January 2027</sub>
+
+- Tap Trains, V/Line, Trams or Buses at the top of the live map to see what's running right now: trains and trams by type, buses by who runs them. Tap one to see only those.
+- Fleet PIDS: choose where the outside sign goes and the screens inside go there too, moving along the real line a stop at a time. It works on both Comengs, both Siemens and both X'Trapolises.
+- The X'Trapolis 2.0's outside sign is orange, like the real one. Thanks to the rider who sent the photo.
+- Live map: the line behind the train you tap is always that train's. A Craigieburn train was drawn out to Lilydale when both left Flinders Street in the same minute.
+- Live map on slower phones: the Christmas snow holds still while you move the map, and if the map is struggling the app offers a lighter one, once. You can change it back in Settings.
+- The X'Trapolis 2.0's ceiling screen uses white letters on dark line colours like Belgrave's, so you can read it.
 
 ### v1.103.979 · Stamp your train even when Metro's live feed is down
 <sub>2 January 2027</sub>

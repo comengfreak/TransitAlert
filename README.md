@@ -120,6 +120,7 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 
 | Version | Date | What changed |
 | --- | --- | --- |
+| **1.103.980** | 2 Jan 2027 | See every type of train, tram and bus running now |
 | **1.103.979** | 2 Jan 2027 | Stamp your train even when Metro's live feed is down |
 | **1.103.978** | 2 Jan 2027 | The right town on country buses, and faster boards |
 | **1.103.977** | 2 Jan 2027 | Normal fares are back, and quicker widgets |
@@ -130,7 +131,6 @@ New versions go to beta testers before everyone else. Join on [TestFlight](https
 | **1.103.972** | 1 Jan 2027 | Train cancelled? See the next one |
 | **1.103.971** | 1 Jan 2027 | Station screens say when live times are down |
 | **1.103.970** | 1 Jan 2027 | Country stations on the TV, and Back closes the TV menu |
-| **1.103.969** | 1 Jan 2027 | Nothing hidden at the bottom of the station screens |
 
 📜 **[Full changelog: every version since day one, week by week →](CHANGELOG.md)**<br>
 Or read it all on one page: **[comengfreak.github.io/changelog](https://comengfreak.github.io/changelog.html)**
