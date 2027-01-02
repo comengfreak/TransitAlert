@@ -1,6 +1,6 @@
 # TransitAlert changelog
 
-Every TransitAlert update since the first commit on 13 April 2026: 1050 entries, up to version 1.103.992. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
+Every TransitAlert update since the first commit on 13 April 2026: 1052 entries, up to version 1.103.994. The same notes are in the app at [transit-alert.com/changelog](https://transit-alert.com/changelog).
 
 ## Milestones
 
@@ -19,7 +19,7 @@ Every TransitAlert update since the first commit on 13 April 2026: 1050 entries,
 
 | When | Updates |
 | --- | --- |
-| [January 2027](changelog/2027-01.md) | 31 |
+| [January 2027](changelog/2027-01.md) | 33 |
 | [22–31 December 2026](changelog/2026-12-22.md) | 220 |
 | [15–21 December 2026](changelog/2026-12-15.md) | 98 |
 | [8–14 December 2026](changelog/2026-12-08.md) | 171 |
@@ -36,6 +36,16 @@ Every TransitAlert update since the first commit on 13 April 2026: 1050 entries,
 | [April 2026](changelog/2026-04.md) | 7 |
 
 ## January 2027
+
+### v1.103.994 · Run your own City Circle
+<sub>2 January 2027</sub>
+
+- Your own trains: pick City Circle as the line and your train goes round the City Loop, lap after lap, either way. It shows as City Circle on the map, the platform display and the train screens. Thanks Lachlan for the idea.
+
+### v1.103.993 · Leaderboard is easy to find again
+<sub>2 January 2027</sub>
+
+- The leaderboard has a button at the top of Passport, and its own line in the menu under For train fans. You can look without signing in.
 
 ### v1.103.992 · Clearer notices and leave times
 <sub>2 January 2027</sub>
